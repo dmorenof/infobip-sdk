@@ -192,8 +192,9 @@ final class Documents extends \InfobipSDK\Client
                 'schemaNullable' => false,
             ],
         ],
-        'responseType' => 'string',
-        'responseMediaType' => '*/*',
+        'responseType' => '\\Psr\\Http\\Message\\ResponseInterface',
+        'responseMediaType' => 'application/octet-stream',
+        'responseEncoding' => 'binary',
         'responseHeaders' => [
             200 => [
                 'Content-Disposition' => [
@@ -211,9 +212,9 @@ final class Documents extends \InfobipSDK\Client
      *
      * Download a requirement supporting document (template or sample), a document prefilled by Infobip for your resource request (document type `PREFILLED_DOCUMENT` in the resource request requirements), or a document you have previously uploaded.
      */
-    public function getByDocumentId(string $documentId): string
+    public function getByDocumentId(string $documentId): \Psr\Http\Message\ResponseInterface
     {
-        /** @var string $result */
+        /** @var \Psr\Http\Message\ResponseInterface $result */
         $result = $this->executeArguments(self::operation(self::GET_BY_DOCUMENT_ID), path: ['documentId' => $documentId]);
         return $result;
     }

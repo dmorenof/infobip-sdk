@@ -131,8 +131,9 @@ final class Media extends \InfobipSDK\Client
                 'schemaNullable' => false,
             ],
         ],
-        'responseType' => 'string',
-        'responseMediaType' => '*/*',
+        'responseType' => '\\Psr\\Http\\Message\\ResponseInterface',
+        'responseMediaType' => 'application/octet-stream',
+        'responseEncoding' => 'binary',
         'validation' => [
             'mediaId' => [
                 'minLength' => 1,
@@ -146,9 +147,9 @@ final class Media extends \InfobipSDK\Client
      * Download WhatsApp media sent by end-users.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public function getByMediaId(\InfobipSDK\PathParams\Whatsapp\Resource1\Senders\BySender\Media\ByMediaId $identifier): string
+    public function getByMediaId(\InfobipSDK\PathParams\Whatsapp\Resource1\Senders\BySender\Media\ByMediaId $identifier): \Psr\Http\Message\ResponseInterface
     {
-        /** @var string $result */
+        /** @var \Psr\Http\Message\ResponseInterface $result */
         $result = $this->executeArguments(self::operation(self::GET_BY_MEDIA_ID), path: $identifier);
         return $result;
     }

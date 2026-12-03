@@ -34,7 +34,7 @@ final class Documents extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Download a requirement supporting document (template or sample), a document prefilled by Infobip for your resource request (document type `PREFILLED_DOCUMENT` in the resource request requirements), or a document you have previously uploaded.
      */
-    public static function getByDocumentId(string $documentId): string
+    public static function getByDocumentId(string $documentId): \Psr\Http\Message\ResponseInterface
     {
         return self::client()->resource(\InfobipSDK\Resources\Resources\Resource1\Documents::class)->getByDocumentId($documentId);
     }

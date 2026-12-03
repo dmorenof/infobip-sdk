@@ -7,25 +7,15 @@ namespace InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920
 final class OneOfSubscriptionEvent extends \Dmorenof\SdkRuntime\OneOf
 {
     protected const array TYPES = ['string', \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\FormatAwareEvent::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'string',
+            'json' => [
+                'string',
+            ],
         ],
         [
-            'kind' => 'reference',
-            'ref' => '6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f.FormatAwareEvent',
-        ],
-    ];
-    protected const array SCHEMA_DEFINITIONS = [
-        '6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f.FormatAwareEvent' => [
-            'kind' => 'object',
-            'properties' => [
-                'event' => [
-                    'kind' => 'string',
-                ],
-                'format' => [
-                    'kind' => 'string',
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'event',

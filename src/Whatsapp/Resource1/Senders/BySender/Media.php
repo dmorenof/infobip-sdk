@@ -25,7 +25,7 @@ final class Media extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Download WhatsApp media sent by end-users.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public static function getByMediaId(\InfobipSDK\PathParams\Whatsapp\Resource1\Senders\BySender\Media\ByMediaId $identifier): string
+    public static function getByMediaId(\InfobipSDK\PathParams\Whatsapp\Resource1\Senders\BySender\Media\ByMediaId $identifier): \Psr\Http\Message\ResponseInterface
     {
         return self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource1\Senders\BySender\Media::class)->getByMediaId($identifier);
     }
