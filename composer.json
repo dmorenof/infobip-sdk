@@ -1,9 +1,9 @@
 {
-    "name": "dmorenof/infobip-sdk",
+    "name": "sdk-generator/infobip-sdk",
     "description": "Unofficial PHP SDK for the Infobip platform API (SMS, MMS, WhatsApp, voice, email, RCS, Viber, Line, people and more).",
     "type": "library",
     "license": "MIT",
-    "homepage": "https://github.com/dmorenof/infobip-sdk",
+    "homepage": "https://github.com/sdk-generator/infobip-sdk",
     "keywords": [
         "sdk",
         "api-client",
@@ -18,8 +18,11 @@
         }
     ],
     "require": {
-        "dmorenof/sdk-runtime": "^1.14.1",
+        "sdk-generator/sdk-runtime": "^1.15.0",
         "php": "^8.4"
+    },
+    "replace": {
+        "dmorenof/infobip-sdk": "self.version"
     },
     "require-dev": {
         "phpunit/phpunit": "^11.5",
