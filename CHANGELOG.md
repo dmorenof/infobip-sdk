@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.0] — 2026-12-03
+
+Regenerated with sdk-generator 1.19.0 on `sdk-generator/sdk-runtime` `^1.16.0`: the anyOf/oneOf classes say which branch a value belongs to by its marks (JSON type, required members, members with a few fixed values) instead of carrying the schemas of the models they reach (73 classes, 13.9 → 13.4 MB). **Behavior change:** a declared discriminator with a known tag now decides on its own (before, a value that also satisfied another branch's whole schema was refused with «found 2»). In 27 oneOf unions no mark tells the branches apart (for example the CAMARA 401/403 errors, `SmsTextMessageContent`/`SmsBinaryMessageContent`, the subscription requests): before, any value matching two branches was refused; now it is read as the narrowest branch that declares every member it carries, or as the model the branches extend where there is one, and is refused, naming the branches, only when its members do not decide.
+
+## [0.2.0] — 2026-12-03
+
+Regenerated with sdk-generator 1.19.0 on `sdk-generator/sdk-runtime` `^1.16.0`: the anyOf/oneOf classes say which branch a value belongs to by its marks (JSON type, required members, members with a few fixed values) instead of carrying the schemas of the models they reach (73 classes, 13.9 → 13.4 MB). **Behavior change:** a declared discriminator with a known tag now decides on its own (before, a value that also satisfied another branch's whole schema was refused with «found 2»). In 27 oneOf unions no mark tells the branches apart (for example the CAMARA 401/403 errors, `SmsTextMessageContent`/`SmsBinaryMessageContent`, the subscription requests): before, any value matching two branches was refused; now it is read as the narrowest branch that declares every member it carries, or as the model the branches extend where there is one, and is refused, naming the branches, only when its members do not decide.
+
 ## [0.1.2] — 2026-12-03
 
 New package name: `sdk-generator/infobip-sdk`. The repository moved to the [sdk-generator](https://github.com/sdk-generator) organization; install it with `composer require sdk-generator/infobip-sdk`. The package declares `replace: dmorenof/infobip-sdk`, and `dmorenof/infobip-sdk` is abandoned in favour of the new name. Requires `sdk-generator/sdk-runtime` `^1.15.0` (the new name of `dmorenof/sdk-runtime`). The namespace and the code are unchanged.

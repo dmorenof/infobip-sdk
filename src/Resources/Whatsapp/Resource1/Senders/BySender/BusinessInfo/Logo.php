@@ -57,8 +57,9 @@ final class Logo extends \InfobipSDK\Client
                 'schemaNullable' => false,
             ],
         ],
-        'responseType' => 'string',
-        'responseMediaType' => '*/*',
+        'responseType' => '\\Psr\\Http\\Message\\ResponseInterface',
+        'responseMediaType' => 'application/octet-stream',
+        'responseEncoding' => 'binary',
         'validation' => [
             'sender' => [
                 'minLength' => 1,
@@ -74,9 +75,9 @@ final class Logo extends \InfobipSDK\Client
      * Download WhatsApp sender business logo.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public function get(string $sender): string
+    public function get(string $sender): \Psr\Http\Message\ResponseInterface
     {
-        /** @var string $result */
+        /** @var \Psr\Http\Message\ResponseInterface $result */
         $result = $this->executeArguments(self::operation(self::GET), path: ['sender' => $sender]);
         return $result;
     }

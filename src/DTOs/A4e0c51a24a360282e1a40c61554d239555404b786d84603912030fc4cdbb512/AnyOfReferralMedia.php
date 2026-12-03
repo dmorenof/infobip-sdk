@@ -7,52 +7,27 @@ namespace InfobipSDK\DTOs\A4e0c51a24a360282e1a40c61554d239555404b786d84603912030
 final class AnyOfReferralMedia extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\InfobipSDK\DTOs\A4e0c51a24a360282e1a40c61554d239555404b786d84603912030fc4cdbb512\ReferralMediaImage::class, \InfobipSDK\DTOs\A4e0c51a24a360282e1a40c61554d239555404b786d84603912030fc4cdbb512\ReferralMediaVideo::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'reference',
-            'ref' => 'a4e0c51a24a360282e1a40c61554d239555404b786d84603912030fc4cdbb512.ReferralMediaImage',
-        ],
-        [
-            'kind' => 'reference',
-            'ref' => 'a4e0c51a24a360282e1a40c61554d239555404b786d84603912030fc4cdbb512.ReferralMediaVideo',
-        ],
-    ];
-    protected const array SCHEMA_DEFINITIONS = [
-        'a4e0c51a24a360282e1a40c61554d239555404b786d84603912030fc4cdbb512.MediaType' => [
-            'kind' => 'string',
+            'json' => [
+                'object',
+            ],
             'enum' => [
-                'IMAGE',
-                'VIDEO',
+                'type' => [
+                    'IMAGE',
+                    'VIDEO',
+                ],
             ],
         ],
-        'a4e0c51a24a360282e1a40c61554d239555404b786d84603912030fc4cdbb512.ReferralMediaImage' => [
-            'kind' => 'object',
-            'properties' => [
+        [
+            'json' => [
+                'object',
+            ],
+            'enum' => [
                 'type' => [
-                    'kind' => 'reference',
-                    'ref' => 'a4e0c51a24a360282e1a40c61554d239555404b786d84603912030fc4cdbb512.MediaType',
+                    'IMAGE',
+                    'VIDEO',
                 ],
-                'url' => [
-                    'kind' => 'string',
-                ],
-            ],
-            'writeOnly' => [
-                'url',
-            ],
-        ],
-        'a4e0c51a24a360282e1a40c61554d239555404b786d84603912030fc4cdbb512.ReferralMediaVideo' => [
-            'kind' => 'object',
-            'properties' => [
-                'type' => [
-                    'kind' => 'reference',
-                    'ref' => 'a4e0c51a24a360282e1a40c61554d239555404b786d84603912030fc4cdbb512.MediaType',
-                ],
-                'url' => [
-                    'kind' => 'string',
-                ],
-            ],
-            'writeOnly' => [
-                'url',
             ],
         ],
     ];

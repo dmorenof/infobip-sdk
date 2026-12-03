@@ -111,9 +111,8 @@ final class Documents extends \InfobipSDK\Client
                 'schemaNullable' => false,
             ],
             404 => [
-                'type' => 'string',
+                'type' => 'mixed',
                 'schemaNullable' => false,
-                'mediaType' => '*/*',
             ],
             500 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Exception',

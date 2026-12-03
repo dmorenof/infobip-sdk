@@ -13,7 +13,7 @@ final class Logo extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Download WhatsApp sender business logo.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public static function get(string $sender): string
+    public static function get(string $sender): \Psr\Http\Message\ResponseInterface
     {
         return self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource1\Senders\BySender\BusinessInfo\Logo::class)->get($sender);
     }

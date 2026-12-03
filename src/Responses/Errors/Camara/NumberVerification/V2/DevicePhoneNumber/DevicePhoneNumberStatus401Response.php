@@ -7,61 +7,23 @@ namespace InfobipSDK\Responses\Errors\Camara\NumberVerification\V2\DevicePhoneNu
 final class DevicePhoneNumberStatus401Response extends \Dmorenof\SdkRuntime\OneOf
 {
     protected const array TYPES = [\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\CamaraUnauthenticatedErrorResponse::class, \InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\PlatformErrorResponse::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'reference',
-            'ref' => 'c4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae.CamaraUnauthenticatedErrorResponse',
+            'json' => [
+                'object',
+            ],
+            'members' => [
+                'code',
+                'message',
+                'status',
+            ],
         ],
         [
-            'kind' => 'reference',
-            'ref' => 'c4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae.PlatformErrorResponse',
-        ],
-    ];
-    protected const array SCHEMA_DEFINITIONS = [
-        'c4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae.CamaraUnauthenticatedErrorResponse' => [
-            'kind' => 'object',
-            'properties' => [
-                'code' => [
-                    'kind' => 'string',
-                ],
-                'message' => [
-                    'kind' => 'string',
-                ],
-                'status' => [
-                    'kind' => 'integer',
-                    'rules' => [
-                        'format' => 'int32',
-                    ],
-                ],
+            'json' => [
+                'object',
             ],
-        ],
-        'c4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae.PlatformErrorResponse' => [
-            'kind' => 'object',
-            'properties' => [
-                'requestError' => [
-                    'kind' => 'reference',
-                    'ref' => 'c4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae.RequestError',
-                ],
-            ],
-        ],
-        'c4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae.RequestError' => [
-            'kind' => 'object',
-            'properties' => [
-                'serviceException' => [
-                    'kind' => 'reference',
-                    'ref' => 'c4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae.ServiceException',
-                ],
-            ],
-        ],
-        'c4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae.ServiceException' => [
-            'kind' => 'object',
-            'properties' => [
-                'messageId' => [
-                    'kind' => 'string',
-                ],
-                'text' => [
-                    'kind' => 'string',
-                ],
+            'members' => [
+                'requestError',
             ],
         ],
     ];
