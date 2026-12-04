@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [0.4.0] - 2026-12-04
 
 - Regenerated with SDK Generator 2.0.0 from Infobip Platform OpenAPI 3.275.0.
 - **Breaking:** the previously deprecated voice IVR uploads (GET and POST) and voice masking audio upload (POST) were sunset on 2026-12-02 and removed from the provider's contract. The SDK no longer exposes the corresponding legacy facades. Migrate to the Calls files operations, `InfobipSDK\Calls\Resource1\Files::get()` and `Files::post()`, using their own request parameters and response DTOs.
