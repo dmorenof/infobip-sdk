@@ -9,7 +9,9 @@ final class Recordings extends \SDKGenerator\Runtime\DTO
     public const array OPERATION_FIELDS = [
         'path' => [],
         'query' => [
+            'applicationId' => 'applicationId',
             'callType' => 'callType',
+            'entityId' => 'entityId',
             'identity' => 'identity',
             'location' => 'location',
             'page' => 'page',
@@ -37,7 +39,9 @@ final class Recordings extends \SDKGenerator\Runtime\DTO
         ],
     ];
 
+    public ?string $applicationId;
     public ?\InfobipSDK\Enums\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352e\CallType $callType;
+    public ?string $entityId;
     public ?string $identity;
     public ?\InfobipSDK\Enums\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352e\RecordingLocation $location;
     public ?int $page {

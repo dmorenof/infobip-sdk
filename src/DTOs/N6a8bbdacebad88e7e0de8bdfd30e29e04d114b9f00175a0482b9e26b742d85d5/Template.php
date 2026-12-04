@@ -21,6 +21,10 @@ final class Template extends \SDKGenerator\Runtime\DTO
      */
     public string $displayName;
     /**
+     * Reason the template was rejected. Present only for `REJECT` templates submitted through Infobip.
+     */
+    public string $reason;
+    /**
      * Template status. Possible values: `PENDING_REVIEW`, `DISABLE`, `ENABLE`, `REJECT`.
      */
     public string $status;
@@ -36,6 +40,7 @@ final class Template extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'createdTime' => is_string($value) ? $this->createdTime = $value : parent::assignMember($name, $value),
             'displayName' => is_string($value) ? $this->displayName = $value : parent::assignMember($name, $value),
+            'reason' => is_string($value) ? $this->reason = $value : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = $value : parent::assignMember($name, $value),
             'templateName' => is_int($value) ? $this->templateName = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

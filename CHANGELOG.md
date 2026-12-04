@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.0] - 2026-12-04
+
+- Regenerated with SDK Generator 2.0.0 from Infobip Platform OpenAPI 3.275.0.
+- **Breaking:** the previously deprecated voice IVR uploads (GET and POST) and voice masking audio upload (POST) were sunset on 2026-12-02 and removed from the provider's contract. The SDK no longer exposes the corresponding legacy facades. Migrate to the Calls files operations, `InfobipSDK\Calls\Resource1\Files::get()` and `Files::post()`, using their own request parameters and response DTOs.
+- Review affected DTOs when upgrading. The ringless voicemail reports parameters no longer include `bulkId` or `messageId`; several other request and response shapes also changed.
+
 ## [0.3.0] — 2026-12-04
 
 **Breaking: the runtime namespace is now `SDKGenerator\Runtime`** (it was `Dmorenof\SdkRuntime`). Requires `sdk-generator/sdk-runtime` `^2.0.0`. The SDK's own namespace (`InfobipSDK\`) and its classes are unchanged, so code that only uses them keeps working. Code that names runtime classes directly (for example `ApiException`, `Security\SecurityCredentials` or `Transport\RetryPolicy`) changes `Dmorenof\SdkRuntime\` to `SDKGenerator\Runtime\`. No behavior change. Checked: sdk-generator 2.0.0 generates exactly this `src/` from `contract/`.

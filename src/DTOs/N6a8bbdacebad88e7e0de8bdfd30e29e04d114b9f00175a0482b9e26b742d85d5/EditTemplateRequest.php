@@ -11,7 +11,6 @@ final class EditTemplateRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',
-        'note',
         'templateContent',
         'trackingId',
     ];
@@ -22,7 +21,7 @@ final class EditTemplateRequest extends \SDKGenerator\Runtime\DTO
             'maxLength' => 60,
         ],
         'note' => [
-            'minLength' => 1,
+            'minLength' => 0,
             'maxLength' => 400,
         ],
         'trackingId' => [

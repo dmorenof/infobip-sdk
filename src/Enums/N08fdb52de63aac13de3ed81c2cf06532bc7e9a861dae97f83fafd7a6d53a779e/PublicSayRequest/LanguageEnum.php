@@ -33,8 +33,10 @@ enum LanguageEnum: string
     case Es419 = 'es-419';
     case EsAr = 'es-ar';
     case EsCo = 'es-co';
+    case EsEc = 'es-ec';
     case EsMx = 'es-mx';
     case EsUs = 'es-us';
+    case EsVe = 'es-ve';
     case EtEe = 'et-ee';
     case Fi = 'fi';
     case FilPh = 'fil-ph';

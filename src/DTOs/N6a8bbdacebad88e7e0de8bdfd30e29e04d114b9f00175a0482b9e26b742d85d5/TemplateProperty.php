@@ -53,6 +53,10 @@ final class TemplateProperty extends \SDKGenerator\Runtime\DTO
      */
     public bool $required;
     /**
+     * Sample value as submitted through Infobip. Empty for templates registered outside of Infobip.
+     */
+    public string $sampleValue;
+    /**
      * Property type e.g. STRING.
      */
     public string $type;
@@ -65,6 +69,7 @@ final class TemplateProperty extends \SDKGenerator\Runtime\DTO
             'minLength' => is_int($value) ? $this->minLength = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'required' => is_bool($value) ? $this->required = $value : parent::assignMember($name, $value),
+            'sampleValue' => is_string($value) ? $this->sampleValue = $value : parent::assignMember($name, $value),
             'type' => is_string($value) ? $this->type = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
