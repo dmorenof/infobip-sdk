@@ -15,28 +15,6 @@ final class Security extends \SDKGenerator\Runtime\DTO
         'header' => [],
     ];
 
-    protected const array VALIDATION = [
-        'page' => [
-            'minimum' => 0,
-            'format' => 'int32',
-        ],
-        'size' => [
-            'minimum' => 1,
-            'maximum' => 100,
-            'format' => 'int32',
-        ],
-    ];
-
-    public ?int $page {
-        set {
-            $this->assigning('page', $value);
-            $this->page = $value;
-        }
-    }
-    public ?int $size {
-        set {
-            $this->assigning('size', $value);
-            $this->size = $value;
-        }
-    }
+    public ?string $page;
+    public ?string $size;
 }

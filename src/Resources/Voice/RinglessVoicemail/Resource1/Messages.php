@@ -30,6 +30,7 @@ final class Messages extends \InfobipSDK\Client
             400 => '\\InfobipSDK\\DTOs\\Api\\Error',
             401 => '\\InfobipSDK\\DTOs\\Api\\Error',
             403 => '\\InfobipSDK\\DTOs\\Api\\Error',
+            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
             500 => '\\InfobipSDK\\DTOs\\Api\\Error',
         ],
         'errorResponses' => [
@@ -42,6 +43,10 @@ final class Messages extends \InfobipSDK\Client
                 'schemaNullable' => false,
             ],
             403 => [
+                'type' => '\\InfobipSDK\\DTOs\\Api\\Error',
+                'schemaNullable' => false,
+            ],
+            429 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Error',
                 'schemaNullable' => false,
             ],

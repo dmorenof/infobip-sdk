@@ -12,7 +12,6 @@ namespace InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e
 final class CreateTemplateRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
-        'note',
         'templateContent',
         'templateName',
         'trackingId',
@@ -20,7 +19,7 @@ final class CreateTemplateRequest extends \SDKGenerator\Runtime\DTO
 
     protected const array VALIDATION = [
         'note' => [
-            'minLength' => 1,
+            'minLength' => 0,
             'maxLength' => 400,
         ],
         'templateName' => [

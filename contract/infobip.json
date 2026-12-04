@@ -7,8 +7,8 @@
    "name":"Infobip support",
    "email":"support@infobip.com"
   },
-  "version":"3.271.0",
-  "x-generatedAt":"2026-11-23T09:49:45.746617497Z"
+  "version":"3.275.0",
+  "x-generatedAt":"2026-12-04T12:28:03.554579482Z"
  },
  "tags":[
   {
@@ -766,12 +766,6 @@
    "description":"",
    "x-type":"section",
    "x-displayName":"Retrieve Recorded Files"
-  },
-  {
-   "name":"ivr-uploaded-files",
-   "description":"",
-   "x-type":"section",
-   "x-displayName":"Manage uploaded files"
   },
   {
    "name":"click-to-call",
@@ -55977,8 +55971,8 @@
              },
              "messageId":"43u2ih-6453jbh-897kfs90u2nj",
              "sender":"441134960000",
-             "sentAt":"2026-11-20T14:53:44.635+0000",
-             "doneAt":"2026-11-20T14:53:44.635+0000",
+             "sentAt":"2026-12-03T13:10:35.256+0000",
+             "doneAt":"2026-12-03T13:10:35.256+0000",
              "messageCount":3
             }
            ]
@@ -56240,8 +56234,8 @@
              "destination":"441134960001",
              "bulkId":"3746923784",
              "messageId":"43u2ih-6453jbh-897kfs90u2nj",
-             "sentAt":"2026-11-20T14:53:45.308+0000",
-             "doneAt":"2026-11-20T14:53:45.308+0000",
+             "sentAt":"2026-12-03T13:10:35.702+0000",
+             "doneAt":"2026-12-03T13:10:35.702+0000",
              "messageCount":3,
              "price":{
               "pricePerMessage":1,
@@ -81883,275 +81877,6 @@
     ]
    }
   },
-  "/voice/ivr/1/uploads":{
-   "get":{
-    "tags":[
-     "channels",
-     "voice",
-     "interactive-voice-response",
-     "ivr-uploaded-files"
-    ],
-    "summary":"Get files",
-    "description":"Get files with pagination. Maximum number of pages is 100.",
-    "operationId":"ivr-upload-get-files",
-    "parameters":[
-     {
-      "name":"page",
-      "in":"query",
-      "description":"Results page to retrieve (0..N).",
-      "required":false,
-      "style":"form",
-      "explode":true,
-      "schema":{
-       "type":"integer",
-       "format":"int32",
-       "default":0,
-       "minimum":0
-      }
-     },
-     {
-      "name":"size",
-      "in":"query",
-      "description":"Number of records per page.",
-      "required":false,
-      "style":"form",
-      "explode":true,
-      "schema":{
-       "type":"integer",
-       "format":"int32",
-       "default":20,
-       "maximum":100,
-       "minimum":1
-      }
-     }
-    ],
-    "responses":{
-     "200":{
-      "description":"Success",
-      "content":{
-       "application/json":{
-        "schema":{
-         "$ref":"#/components/schemas/fe7c4f0f74cadd174aef8cfae4332aff0f6a242321909295ef2872307010670d.IvrFileResponsePage"
-        },
-        "examples":{
-         "Uploaded file response page example":{
-          "summary":"Uploaded file response page example",
-          "description":"Example of a page of uploaded files.",
-          "value":{
-           "results":[
-            {
-             "id":"d770d0f2-15b4-43b6-aa09-2ae283a14054",
-             "name":"greeting.wav",
-             "fileFormat":"WAV",
-             "size":292190,
-             "creationTime":"2025-04-25T12:10:45.000+0000",
-             "expirationTime":"2025-07-24T12:10:45.000+0000",
-             "duration":15000
-            },
-            {
-             "id":"3d00d71d-483b-46ca-8cb9-97bd0866bd0d",
-             "name":"bye.wav",
-             "fileFormat":"WAV",
-             "size":108012,
-             "creationTime":"2025-04-25T12:30:00.000+0000",
-             "expirationTime":"2025-07-24T12:30:00.000+0000",
-             "duration":3500
-            }
-           ],
-           "paging":{
-            "page":0,
-            "size":20,
-            "totalPages":1,
-            "totalResults":2
-           }
-          }
-         }
-        }
-       }
-      }
-     },
-     "400":{
-      "description":"Bad Request",
-      "content":{
-       "application/json":{
-        "schema":{
-         "$ref":"#/components/schemas/ApiError"
-        },
-        "examples":{
-         "Error responses":{
-          "summary":"Error responses",
-          "description":"Error responses",
-          "value":{
-           "requestError":{
-            "serviceException":{
-             "messageId":"BAD_REQUEST",
-             "text":"Bad request",
-             "validationErrors":{
-              "field":[
-               "field must not be null"
-              ]
-             }
-            }
-           }
-          }
-         },
-         "Bad request":{
-          "summary":"Bad request",
-          "value":{
-           "errorCode":"E400",
-           "description":"Request cannot be processed.",
-           "action":"Check the syntax, violations and adjust the request.",
-           "violations":[
-            {
-             "property":"property.path",
-             "violation":"Violation message."
-            }
-           ],
-           "resources":[]
-          }
-         }
-        }
-       }
-      }
-     },
-     "401":{
-      "$ref":"#/components/responses/ApiException401"
-     },
-     "403":{
-      "$ref":"#/components/responses/ApiException403"
-     },
-     "429":{
-      "$ref":"#/components/responses/ApiException429"
-     },
-     "500":{
-      "$ref":"#/components/responses/ApiException500"
-     }
-    },
-    "deprecated":true,
-    "security":[
-     {
-      "OAuth2":[]
-     },
-     {
-      "IBSSOTokenHeader":[]
-     },
-     {
-      "APIKeyHeader":[]
-     },
-     {
-      "Basic":[]
-     }
-    ],
-    "x-scopes":[
-     "ivr:manage",
-     "ivr:configuration:manage",
-     "message:send"
-    ],
-    "x-deprecationInformation":{
-     "deprecation":"2026-10-29T00:00:00Z",
-     "sunset":"2026-12-02T00:00:00Z",
-     "successorOperationId":"get-calls-files"
-    },
-    "x-throttling-info":[
-     {
-      "type":"time",
-      "numberOfRequests":100,
-      "numberOfTimeUnits":0,
-      "timeUnit":"s"
-     }
-    ]
-   },
-   "post":{
-    "tags":[
-     "channels",
-     "voice",
-     "interactive-voice-response",
-     "ivr-uploaded-files"
-    ],
-    "summary":"Upload file",
-    "description":"Upload an audio file to be played in IVR calls. The file will be removed if it is not used for 90 days. Supported formats: `.wav` and `.mp3`.",
-    "operationId":"ivr-upload-audio-file",
-    "requestBody":{
-     "description":"Audio file to be uploaded.",
-     "content":{
-      "multipart/form-data":{
-       "schema":{
-        "type":"object",
-        "properties":{
-         "file":{
-          "type":"string",
-          "format":"binary"
-         }
-        },
-        "required":[
-         "file"
-        ]
-       }
-      }
-     }
-    },
-    "responses":{
-     "200":{
-      "description":"Success",
-      "content":{
-       "application/json":{
-        "schema":{
-         "$ref":"#/components/schemas/287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8.File"
-        }
-       }
-      }
-     },
-     "400":{
-      "$ref":"#/components/responses/ApiException400"
-     },
-     "401":{
-      "$ref":"#/components/responses/ApiException401"
-     },
-     "403":{
-      "$ref":"#/components/responses/ApiException403"
-     },
-     "429":{
-      "$ref":"#/components/responses/ApiException429"
-     },
-     "500":{
-      "$ref":"#/components/responses/ApiException500"
-     }
-    },
-    "deprecated":true,
-    "security":[
-     {
-      "OAuth2":[]
-     },
-     {
-      "IBSSOTokenHeader":[]
-     },
-     {
-      "APIKeyHeader":[]
-     },
-     {
-      "Basic":[]
-     }
-    ],
-    "x-scopes":[
-     "ivr:manage",
-     "ivr:configuration:manage",
-     "message:send"
-    ],
-    "x-deprecationInformation":{
-     "deprecation":"2026-10-29T00:00:00Z",
-     "sunset":"2026-12-02T00:00:00Z",
-     "successorOperationId":"upload-calls-audio-file"
-    },
-    "x-throttling-info":[
-     {
-      "type":"time",
-      "numberOfRequests":100,
-      "numberOfTimeUnits":0,
-      "timeUnit":"m"
-     }
-    ]
-   }
-  },
   "/voice/ctc/1/send":{
    "post":{
     "tags":[
@@ -84384,170 +84109,6 @@
     "x-scopes":[
      "numbermasking:manage"
     ]
-   }
-  },
-  "/voice/masking/1/upload":{
-   "post":{
-    "tags":[
-     "channels",
-     "voice",
-     "number-masking",
-     "number-masking-configurations"
-    ],
-    "summary":"Upload audio files",
-    "description":"This method allows uploading audio files that can be used on the Infobip Voice platform. The method accepts either a URL or a Base64-encoded audio file in the request body. Providing both or neither will cause the request to be rejected. The file will be removed if it is not used for 90 days.",
-    "operationId":"upload-audio-files",
-    "requestBody":{
-     "content":{
-      "application/json":{
-       "schema":{
-        "$ref":"#/components/schemas/322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c.UploadBody"
-       },
-       "examples":{
-        "Upload audio file via URL":{
-         "summary":"Upload audio file via URL",
-         "value":{
-          "url":"https://example.com/audio/announcement.mp3"
-         }
-        },
-        "Upload audio file via Base64 content":{
-         "summary":"Upload audio file via Base64 content",
-         "value":{
-          "content":"U1VRekJBQUFBQUFBSTFSVFUwVUFBQUFQQUFBRFZHLi4u"
-         }
-        }
-       }
-      }
-     },
-     "required":true
-    },
-    "responses":{
-     "200":{
-      "description":"OK",
-      "content":{
-       "application/json":{
-        "schema":{
-         "$ref":"#/components/schemas/322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c.UploadResponse"
-        },
-        "examples":{
-         "Successful upload response":{
-          "summary":"Successful upload response",
-          "value":{
-           "fileId":"9b2feebb-a665-4967-82be-25befc9ae3"
-          }
-         }
-        }
-       }
-      }
-     },
-     "400":{
-      "description":"Bad Request",
-      "content":{
-       "application/json":{
-        "schema":{
-         "$ref":"#/components/schemas/1a32a5811401e5289f9edb3a3b051fee21e1ffff7ad179f3aead79d4a871821d.ApiException"
-        },
-        "examples":{
-         "Error responses":{
-          "summary":"Error responses",
-          "description":"Error responses",
-          "value":{
-           "requestError":{
-            "serviceException":{
-             "messageId":"BAD_REQUEST",
-             "text":"Bad request",
-             "validationErrors":{
-              "field":[
-               "field must not be null"
-              ]
-             }
-            }
-           }
-          }
-         },
-         "Bad request":{
-          "summary":"Bad request",
-          "value":{
-           "requestError":{
-            "serviceException":{
-             "messageId":"BAD_REQUEST",
-             "text":"Bad request"
-            }
-           }
-          }
-         }
-        }
-       }
-      }
-     },
-     "401":{
-      "$ref":"#/components/responses/ApiException401"
-     },
-     "403":{
-      "$ref":"#/components/responses/ApiException403"
-     },
-     "429":{
-      "description":"Too Many Requests",
-      "content":{
-       "application/json":{
-        "schema":{
-         "$ref":"#/components/schemas/1a32a5811401e5289f9edb3a3b051fee21e1ffff7ad179f3aead79d4a871821d.ApiException"
-        },
-        "examples":{
-         "Error responses":{
-          "summary":"Error responses",
-          "description":"Error responses",
-          "value":{
-           "requestError":{
-            "serviceException":{
-             "messageId":"TOO_MANY_REQUESTS",
-             "text":"Too many requests"
-            }
-           }
-          }
-         },
-         "Too many requests response":{
-          "summary":"Too many requests response",
-          "value":{
-           "requestError":{
-            "serviceException":{
-             "messageId":"TOO_MANY_REQUESTS",
-             "text":"Too many requests"
-            }
-           }
-          }
-         }
-        }
-       }
-      }
-     },
-     "500":{
-      "$ref":"#/components/responses/ApiException500"
-     }
-    },
-    "deprecated":true,
-    "security":[
-     {
-      "OAuth2":[]
-     },
-     {
-      "IBSSOTokenHeader":[]
-     },
-     {
-      "APIKeyHeader":[]
-     },
-     {
-      "Basic":[]
-     }
-    ],
-    "x-scopes":[
-     "numbermasking:manage"
-    ],
-    "x-deprecationInformation":{
-     "deprecation":"2026-10-29T00:00:00Z",
-     "sunset":"2026-12-02T00:00:00Z",
-     "successorOperationId":"upload-calls-audio-file"
-    }
    }
   },
   "/voice/masking/2/credentials":{
@@ -90128,6 +89689,9 @@
      "403":{
       "$ref":"#/components/responses/ApiError403"
      },
+     "429":{
+      "$ref":"#/components/responses/ApiError429"
+     },
      "500":{
       "$ref":"#/components/responses/ApiError500"
      }
@@ -90149,6 +89713,14 @@
     "x-scopes":[
      "message:send",
      "ringless-voicemail:message:send"
+    ],
+    "x-throttling-info":[
+     {
+      "type":"time",
+      "numberOfRequests":100,
+      "numberOfTimeUnits":0,
+      "timeUnit":"s"
+     }
     ]
    }
   },
@@ -90444,7 +90016,8 @@
       "style":"form",
       "explode":true,
       "schema":{
-       "type":"string"
+       "type":"string",
+       "pattern":"(?s).*\\S.*"
       },
       "example":"my-campaign-001"
      },
@@ -90456,7 +90029,8 @@
       "style":"form",
       "explode":true,
       "schema":{
-       "type":"string"
+       "type":"string",
+       "pattern":"(?s).*\\S.*"
       },
       "example":"2250be2d4219-3af1-78856-aabe-1362af1edfd2"
      },
@@ -92474,6 +92048,30 @@
       "example":"FRANKFURT"
      },
      {
+      "name":"applicationId",
+      "in":"query",
+      "description":"Application ID of the call leg. When specified, only WebRTC recording sessions containing at least one call leg with this application ID are returned.",
+      "required":false,
+      "style":"form",
+      "explode":true,
+      "schema":{
+       "type":"string"
+      },
+      "example":"my-app-cpaasx-123"
+     },
+     {
+      "name":"entityId",
+      "in":"query",
+      "description":"Entity ID of the call leg. When specified, only WebRTC recording sessions containing at least one call leg with this entity ID are returned.",
+      "required":false,
+      "style":"form",
+      "explode":true,
+      "schema":{
+       "type":"string"
+      },
+      "example":"tenant-brand-456"
+     },
+     {
       "name":"page",
       "in":"query",
       "description":"Results page to retrieve (0..N).",
@@ -92548,7 +92146,11 @@
                  "type":"WEBRTC"
                 },
                 "direction":"INBOUND",
-                "status":"SUCCESSFUL"
+                "status":"SUCCESSFUL",
+                "platform":{
+                 "entityId":"tenant-brand-456",
+                 "applicationId":"my-app-cpaasx-123"
+                }
                },
                {
                 "callId":"afe40a7d-5832-4e63-9cd4-d9d3358a9b2a",
@@ -92557,7 +92159,11 @@
                  "type":"WEBRTC"
                 },
                 "direction":"INBOUND",
-                "status":"SUCCESSFUL"
+                "status":"SUCCESSFUL",
+                "platform":{
+                 "entityId":"tenant-brand-789",
+                 "applicationId":"my-app-cpaasx-123"
+                }
                },
                {
                 "callId":"7d92e266-dbaf-4a7b-acda-1648e9bd8a9c",
@@ -125632,13 +125238,20 @@
              "displayName":"Template_2",
              "status":"ENABLE",
              "createdTime":"2023-01-01T08:19:59.000+0000"
+            },
+            {
+             "templateName":900027,
+             "displayName":"Template_3",
+             "status":"REJECT",
+             "createdTime":"2023-01-01T16:39:59.000+0000",
+             "reason":"Content with unclear purpose sent to ZBS."
             }
            ],
            "paging":{
             "page":0,
-            "size":2,
+            "size":3,
             "totalPages":1,
-            "totalResults":2
+            "totalResults":3
            }
           }
          }
@@ -125969,7 +125582,6 @@
         "Voucher template":{
          "summary":"Voucher template",
          "value":{
-          "note":"Promotional voucher template",
           "templateContent":{
            "buttons":{
             "items":[
@@ -126275,7 +125887,6 @@
          "summary":"Edit payment request template",
          "value":{
           "name":"Payment Confirmation",
-          "note":"Updated payment template",
           "templateContent":{
            "buttons":{
             "items":[
@@ -127595,7 +127206,7 @@
               "type":"WEB_VIEW_URL"
              },
              "inboxTopic":"Inbox Topic",
-             "sendAt":"2026-11-19T17:24:36.160+0000",
+             "sendAt":"2026-12-03T09:18:46.161+0000",
              "customPayload":{
               "custom":"payload"
              }
@@ -127640,7 +127251,7 @@
               "type":"WEB_VIEW_URL"
              },
              "inboxTopic":"Inbox Topic",
-             "sendAt":"2026-11-19T17:24:36.160+0000",
+             "sendAt":"2026-12-03T09:18:46.161+0000",
              "customPayload":{
               "custom":"payload"
              }
@@ -127685,7 +127296,7 @@
               "type":"WEB_VIEW_URL"
              },
              "inboxTopic":"Inbox Topic",
-             "sendAt":"2026-11-19T17:24:36.160+0000",
+             "sendAt":"2026-12-03T09:18:46.161+0000",
              "customPayload":{
               "custom":"payload"
              }
@@ -127730,7 +127341,7 @@
               "type":"WEB_VIEW_URL"
              },
              "inboxTopic":"Inbox Topic",
-             "sendAt":"2026-11-19T17:24:36.160+0000",
+             "sendAt":"2026-12-03T09:18:46.161+0000",
              "customPayload":{
               "custom":"payload"
              }
@@ -127790,7 +127401,7 @@
               "type":"WEB_VIEW_URL"
              },
              "inboxTopic":"Inbox Topic",
-             "sendAt":"2026-11-19T17:24:36.160+0000",
+             "sendAt":"2026-12-03T09:18:46.161+0000",
              "customPayload":{
               "custom":"payload"
              }
@@ -127836,7 +127447,7 @@
               "type":"WEB_VIEW_URL"
              },
              "inboxTopic":"Inbox Topic",
-             "sendAt":"2026-11-19T17:24:36.160+0000",
+             "sendAt":"2026-12-03T09:18:46.161+0000",
              "customPayload":{
               "custom":"payload"
              }
@@ -130728,8 +130339,8 @@
               {
                "text":"Example create calendar event",
                "postbackData":"Example postback data",
-               "startTime":"2024-06-14T09:00:00.000+0000",
-               "endTime":"2024-06-14T10:00:00.000+0000",
+               "startTime":"2030-06-14T09:00:00.000+0000",
+               "endTime":"2030-06-14T10:00:00.000+0000",
                "title":"Example title",
                "description":"Example description",
                "type":"CREATE_CALENDAR_EVENT"
@@ -133976,7 +133587,7 @@
              ]
             }
            ],
-           "updatedAt":"2026-11-19T20:19:02.120+0000"
+           "updatedAt":"2026-12-01T22:32:09.914+0000"
           }
          },
          "RCS Sender Launch Status with structured feedback":{
@@ -134024,7 +133635,7 @@
              ]
             }
            ],
-           "updatedAt":"2026-11-19T20:19:02.120+0000"
+           "updatedAt":"2026-12-01T22:32:09.915+0000"
           }
          }
         }
@@ -152608,8 +152219,8 @@
              "allowedIPs":[
               "127.0.0.1"
              ],
-             "validFrom":"2026-11-19T12:40:08.658+00:00",
-             "validTo":"2026-11-19T12:40:08.658+00:00",
+             "validFrom":"2026-12-03T12:54:54.667+00:00",
+             "validTo":"2026-12-03T12:54:54.667+00:00",
              "enabled":true,
              "permissions":[
               "ALL"
@@ -152687,8 +152298,8 @@
           "allowedIPs":[
            "127.0.0.1"
           ],
-          "validTo":"2026-12-19T12:40:08.658+0000",
-          "validFrom":"2026-12-19T12:40:08.658+0000",
+          "validTo":"2027-01-02T12:54:54.667+0000",
+          "validFrom":"2027-01-02T12:54:54.667+0000",
           "enabled":true,
           "permissions":[
            "ALL"
@@ -154269,7 +153880,7 @@
             "id":"80265c56-b644-4fb9-a5ab-83example5b3384",
             "ipAddress":"127.0.0.1",
             "item":"User",
-            "timestamp":"2026-11-23T00:00:00Z",
+            "timestamp":"2026-12-04T00:00:00Z",
             "username":"username"
            }
           ]
@@ -168150,95 +167761,106 @@
      {
       "name":"page",
       "in":"query",
-      "description":"Results page to retrieve (0..N).",
       "required":false,
       "style":"form",
       "explode":true,
       "schema":{
-       "type":"integer",
-       "format":"int32",
-       "default":0,
-       "minimum":0
+       "type":"string"
       }
      },
      {
       "name":"size",
       "in":"query",
-      "description":"Number of records per page.",
       "required":false,
       "style":"form",
       "explode":true,
       "schema":{
-       "type":"integer",
-       "format":"int32",
-       "default":20,
-       "maximum":100,
-       "minimum":1
+       "type":"string"
+      }
+     },
+     {
+      "name":"channel",
+      "in":"query",
+      "required":false,
+      "style":"form",
+      "explode":true,
+      "schema":{
+       "type":"string"
       }
      },
      {
       "name":"applicationId",
       "in":"query",
-      "description":"CPaaS-X application identifier.",
       "required":false,
       "style":"form",
       "explode":true,
       "schema":{
-       "type":"string",
-       "maxLength":255,
-       "minLength":1
+       "type":"array",
+       "items":{
+        "type":"string",
+        "maxLength":255,
+        "minLength":0
+       }
       }
      },
      {
       "name":"entityId",
       "in":"query",
-      "description":"CPaaS-X entity identifier.",
       "required":false,
       "style":"form",
       "explode":true,
       "schema":{
-       "type":"string",
-       "maxLength":255,
-       "minLength":1
+       "type":"array",
+       "items":{
+        "type":"string",
+        "maxLength":255,
+        "minLength":0
+       }
       }
      },
      {
       "name":"callsConfigurationId",
       "in":"query",
-      "description":"Calls configuration identifier.",
       "required":false,
       "style":"form",
       "explode":true,
       "schema":{
-       "type":"string",
-       "maxLength":128,
-       "minLength":1
+       "type":"array",
+       "items":{
+        "type":"string",
+        "maxLength":128,
+        "minLength":0
+       }
       }
      },
      {
       "name":"resource",
       "in":"query",
-      "description":"Resource.",
       "required":false,
       "style":"form",
       "explode":true,
       "schema":{
-       "type":"string",
-       "maxLength":255,
-       "minLength":1
+       "type":"array",
+       "items":{
+        "type":"string",
+        "maxLength":255,
+        "minLength":0
+       }
       }
      },
      {
       "name":"user",
       "in":"query",
-      "description":"User.",
       "required":false,
       "style":"form",
       "explode":true,
       "schema":{
-       "type":"string",
-       "maxLength":255,
-       "minLength":1
+       "type":"array",
+       "items":{
+        "type":"string",
+        "maxLength":255,
+        "minLength":0
+       }
       }
      }
     ],
@@ -169268,30 +168890,21 @@
      {
       "name":"page",
       "in":"query",
-      "description":"Results page to retrieve (0..N).",
       "required":false,
       "style":"form",
       "explode":true,
       "schema":{
-       "type":"integer",
-       "format":"int32",
-       "default":0,
-       "minimum":0
+       "type":"string"
       }
      },
      {
       "name":"size",
       "in":"query",
-      "description":"Number of records per page.",
       "required":false,
       "style":"form",
       "explode":true,
       "schema":{
-       "type":"integer",
-       "format":"int32",
-       "default":20,
-       "maximum":100,
-       "minimum":1
+       "type":"string"
       }
      }
     ],
@@ -170163,30 +169776,21 @@
      {
       "name":"page",
       "in":"query",
-      "description":"Results page to retrieve (0..N).",
       "required":false,
       "style":"form",
       "explode":true,
       "schema":{
-       "type":"integer",
-       "format":"int32",
-       "default":0,
-       "minimum":0
+       "type":"string"
       }
      },
      {
       "name":"size",
       "in":"query",
-      "description":"Number of records per page.",
       "required":false,
       "style":"form",
       "explode":true,
       "schema":{
-       "type":"integer",
-       "format":"int32",
-       "default":20,
-       "maximum":100,
-       "minimum":1
+       "type":"string"
       }
      }
     ],
@@ -171011,30 +170615,21 @@
      {
       "name":"page",
       "in":"query",
-      "description":"Results page to retrieve (0..N).",
       "required":false,
       "style":"form",
       "explode":true,
       "schema":{
-       "type":"integer",
-       "format":"int32",
-       "default":0,
-       "minimum":0
+       "type":"string"
       }
      },
      {
       "name":"size",
       "in":"query",
-      "description":"Number of records per page.",
       "required":false,
       "style":"form",
       "explode":true,
       "schema":{
-       "type":"integer",
-       "format":"int32",
-       "default":20,
-       "maximum":100,
-       "minimum":1
+       "type":"string"
       }
      },
      {
@@ -171664,30 +171259,21 @@
      {
       "name":"page",
       "in":"query",
-      "description":"Results page to retrieve (0..N).",
       "required":false,
       "style":"form",
       "explode":true,
       "schema":{
-       "type":"integer",
-       "format":"int32",
-       "default":0,
-       "minimum":0
+       "type":"string"
       }
      },
      {
       "name":"size",
       "in":"query",
-      "description":"Number of records per page.",
       "required":false,
       "style":"form",
       "explode":true,
       "schema":{
-       "type":"integer",
-       "format":"int32",
-       "default":20,
-       "maximum":100,
-       "minimum":1
+       "type":"string"
       }
      },
      {
@@ -203369,8 +202955,10 @@
          "es-419",
          "es-ar",
          "es-co",
+         "es-ec",
          "es-mx",
          "es-us",
+         "es-ve",
          "et-ee",
          "fi",
          "fil-ph",
@@ -204248,8 +203836,10 @@
        "es-419",
        "es-ar",
        "es-co",
+       "es-ec",
        "es-mx",
        "es-us",
+       "es-ve",
        "et-ee",
        "fi",
        "fil-ph",
@@ -211547,8 +211137,10 @@
        "es-419",
        "es-ar",
        "es-co",
+       "es-ec",
        "es-mx",
        "es-us",
+       "es-ve",
        "et-ee",
        "fi",
        "fil-ph",
@@ -231628,8 +231220,7 @@
     "enum":[
      "STRING",
      "NUMBER",
-     "BOOLEAN",
-     "DATE"
+     "BOOLEAN"
     ],
     "example":"STRING",
     "title":"ApiFactValueType"
@@ -234179,57 +233770,6 @@
      "url"
     ],
     "title":"Fetch"
-   },
-   "287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8.File":{
-    "type":"object",
-    "description":"The list of the results for this page.",
-    "properties":{
-     "id":{
-      "type":"string",
-      "description":"File ID.",
-      "example":"218eceba-c044-430d-9f26-8f1a7f0g2d03"
-     },
-     "name":{
-      "type":"string",
-      "description":"File name.",
-      "example":"Example file",
-      "minLength":1
-     },
-     "fileFormat":{
-      "type":"string",
-      "description":"File format.",
-      "example":"WAV",
-      "minLength":1
-     },
-     "size":{
-      "type":"integer",
-      "format":"int64",
-      "description":"File size in bytes.",
-      "example":292190,
-      "minimum":0
-     },
-     "creationTime":{
-      "type":"string",
-      "format":"date-time",
-      "description":"File creation time."
-     },
-     "expirationTime":{
-      "type":"string",
-      "format":"date-time",
-      "description":"File expiration time."
-     },
-     "duration":{
-      "type":"integer",
-      "format":"int64",
-      "description":"File duration in seconds.",
-      "example":3
-     }
-    },
-    "required":[
-     "fileFormat",
-     "name"
-    ],
-    "title":"File"
    },
    "287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8.FilePlayContent":{
     "type":"object",
@@ -237610,32 +237150,6 @@
      }
     },
     "title":"StatusRequest"
-   },
-   "322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c.UploadBody":{
-    "type":"object",
-    "properties":{
-     "url":{
-      "type":"string",
-      "description":"URL of the audio file to upload. Max size is 4MB. The accepted file format is mp3.",
-      "pattern":""
-     },
-     "content":{
-      "type":"string",
-      "format":"byte",
-      "description":"Base64-encoded audio file content, provided instead of a URL. Max size is 4MB. The accepted file format is mp3."
-     }
-    },
-    "title":"UploadBody"
-   },
-   "322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c.UploadResponse":{
-    "type":"object",
-    "properties":{
-     "fileId":{
-      "type":"string",
-      "description":"Id of the uploaded audio file."
-     }
-    },
-    "title":"UploadResponse"
    },
    "322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c.WebhookCallbackRequest":{
     "type":"object",
@@ -251199,8 +250713,10 @@
        "es-419",
        "es-ar",
        "es-co",
+       "es-ec",
        "es-mx",
        "es-us",
+       "es-ve",
        "et-ee",
        "fi",
        "fil-ph",
@@ -259892,6 +259408,9 @@
       "type":"string",
       "description":"Reason for recording failure."
      },
+     "platform":{
+      "$ref":"#/components/schemas/6a67def771061fe877b7bafa26c22e83ef5c7b44e2a298a70b54e0ed657fe102.Platform"
+     },
      "files":{
       "type":"array",
       "description":"Recording files.",
@@ -259901,6 +259420,25 @@
      }
     },
     "title":"CallRecording"
+   },
+   "6a67def771061fe877b7bafa26c22e83ef5c7b44e2a298a70b54e0ed657fe102.Platform":{
+    "type":"object",
+    "description":"Platform (CPaaS X) application and entity the call was made under.",
+    "properties":{
+     "entityId":{
+      "type":"string",
+      "description":"Entity on whose behalf the call was made.",
+      "maxLength":255,
+      "minLength":0
+     },
+     "applicationId":{
+      "type":"string",
+      "description":"Application on whose behalf the call was made.",
+      "maxLength":255,
+      "minLength":0
+     }
+    },
+    "title":"Platform"
    },
    "6a67def771061fe877b7bafa26c22e83ef5c7b44e2a298a70b54e0ed657fe102.Recording":{
     "type":"object",
@@ -260612,7 +260150,7 @@
       "type":"string",
       "description":"Template note.",
       "maxLength":400,
-      "minLength":1
+      "minLength":0
      },
      "trackingId":{
       "type":"string",
@@ -260622,7 +260160,6 @@
      }
     },
     "required":[
-     "note",
      "templateContent",
      "templateName",
      "trackingId"
@@ -260820,7 +260357,7 @@
       "type":"string",
       "description":"Template note.",
       "maxLength":400,
-      "minLength":1
+      "minLength":0
      },
      "trackingId":{
       "type":"string",
@@ -260831,7 +260368,6 @@
     },
     "required":[
      "name",
-     "note",
      "templateContent",
      "trackingId"
     ],
@@ -261942,6 +261478,10 @@
      },
      "templateContent":{
       "$ref":"#/components/schemas/6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5.ZbsTemplateContent"
+     },
+     "reason":{
+      "type":"string",
+      "description":"Reason the template was rejected. Present only for `REJECT` templates submitted through Infobip."
      }
     },
     "title":"Template"
@@ -262027,6 +261567,14 @@
      },
      "templateContent":{
       "$ref":"#/components/schemas/6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5.ZbsTemplateContent"
+     },
+     "note":{
+      "type":"string",
+      "description":"Template note as submitted through Infobip. Empty for templates registered outside of Infobip."
+     },
+     "trackingId":{
+      "type":"string",
+      "description":"Tracking identifier as submitted through Infobip. Empty for templates registered outside of Infobip."
      }
     },
     "title":"TemplateInfo"
@@ -262110,6 +261658,10 @@
      "acceptNull":{
       "type":"boolean",
       "description":"Indicates if the property value can be null."
+     },
+     "sampleValue":{
+      "type":"string",
+      "description":"Sample value as submitted through Infobip. Empty for templates registered outside of Infobip."
      }
     },
     "title":"TemplateProperty"
@@ -274865,6 +274417,7 @@
      "WEBRTC_CALL",
      "PHONE_CALL",
      "VIBER_CALL",
+     "WHATSAPP_CALL",
      "ROOM_CALL"
     ],
     "title":"CallType"
@@ -288351,12 +287904,7 @@
       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.AddFlowParticipantStatus"
      },
      "errorReason":{
-      "type":"null",
-      "allOf":[
-       {
-        "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.ErrorStatusReason"
-       }
-      ]
+      "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.ErrorStatusReason"
      }
     },
     "required":[
@@ -288388,26 +287936,17 @@
       "maxLength":1000
      },
      "notifyUrl":{
-      "type":[
-       "string",
-       "null"
-      ],
+      "type":"string",
       "description":"The URL on your callback server on which a report of operation results will be sent.",
       "maxLength":1000
      },
      "callbackData":{
-      "type":[
-       "string",
-       "null"
-      ],
+      "type":"string",
       "description":"Additional data will be passed in the request to your callback server along with the operation results report.",
       "maxLength":2000
      },
      "skipMergeDuplicates":{
-      "type":[
-       "boolean",
-       "null"
-      ],
+      "type":"boolean",
       "description":"If identifier refer to multiple existing profiles - set to true to prevent merging to single person. Participant won't be added to campaign."
      }
     },
@@ -288441,33 +287980,6 @@
      }
     ],
     "title":"BadRequestResponse"
-   },
-   "900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.CommonOttContact":{
-    "type":"object",
-    "description":"A list of person's KakaoTalk destinations.",
-    "properties":{
-     "applicationId":{
-      "type":"string",
-      "description":"Application Id on which the user is subscribed.",
-      "readOnly":true
-     },
-     "userId":{
-      "type":"string",
-      "description":"Unique user ID for a person.",
-      "readOnly":true
-     },
-     "systemData":{
-      "type":"object",
-      "additionalProperties":{
-       "type":"object",
-       "readOnly":true
-      },
-      "description":"System data collected from the user's profile.",
-      "readOnly":true
-     }
-    },
-    "readOnly":true,
-    "title":"CommonOttContact"
    },
    "900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.CommonPushContact":{
     "type":"object",
@@ -288583,20 +288095,12 @@
       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.WebhookPersonUniqueField"
      },
      "variables":{
-      "type":[
-       "object",
-       "null"
-      ],
+      "type":"object",
       "additionalProperties":true,
       "description":"Flow variables to assign to the participant when it is added to the flow."
      },
      "person":{
-      "type":"null",
-      "allOf":[
-       {
-        "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.IamPersonV2"
-       }
-      ]
+      "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.IamPersonV2"
      }
     },
     "required":[
@@ -288620,10 +288124,7 @@
       "example":200000000000001
      },
      "callbackData":{
-      "type":[
-       "string",
-       "null"
-      ],
+      "type":"string",
       "description":"Additional data will be passed in the request to your callback server along with the operation results report."
      },
      "participants":{
@@ -288691,18 +288192,10 @@
     },
     "properties":{
      "personData":{
-      "type":"null",
-      "allOf":[
-       {
-        "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.IamPersonV2"
-       }
-      ]
+      "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.IamPersonV2"
      },
      "flowVariables":{
-      "type":[
-       "object",
-       "null"
-      ],
+      "type":"object",
       "additionalProperties":{
        "type":"object"
       }
@@ -288744,6 +288237,33 @@
     "readOnly":true,
     "title":"IamIntegrationsV2"
    },
+   "900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.IamOttContactV2":{
+    "type":"object",
+    "description":"A list of person's KakaoTalk destinations.",
+    "properties":{
+     "applicationId":{
+      "type":"string",
+      "description":"Application Id on which the user is subscribed.",
+      "readOnly":true
+     },
+     "userId":{
+      "type":"string",
+      "description":"Unique user ID for a person.",
+      "readOnly":true
+     },
+     "systemData":{
+      "type":"object",
+      "additionalProperties":{
+       "type":"object",
+       "readOnly":true
+      },
+      "description":"System data collected from the user's profile.",
+      "readOnly":true
+     }
+    },
+    "readOnly":true,
+    "title":"IamOttContactV2"
+   },
    "900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.IamPersonContactsV2":{
     "type":"object",
     "description":"List of phones, emails and other information how a person can be contacted.",
@@ -288774,7 +288294,7 @@
       "type":"array",
       "description":"A list of person's Messenger destinations.",
       "items":{
-       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.CommonOttContact"
+       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.IamOttContactV2"
       },
       "readOnly":true
      },
@@ -288782,7 +288302,7 @@
       "type":"array",
       "description":"A list of person's Line destinations.",
       "items":{
-       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.CommonOttContact"
+       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.IamOttContactV2"
       },
       "readOnly":true
      },
@@ -288790,7 +288310,7 @@
       "type":"array",
       "description":"A list of person's Viber Bots destinations.",
       "items":{
-       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.CommonOttContact"
+       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.IamOttContactV2"
       },
       "readOnly":true
      },
@@ -288798,7 +288318,7 @@
       "type":"array",
       "description":"A list of person's Live Chat destinations.",
       "items":{
-       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.CommonOttContact"
+       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.IamOttContactV2"
       },
       "readOnly":true
      },
@@ -288806,7 +288326,7 @@
       "type":"array",
       "description":"A list of person's Instagram destinations.",
       "items":{
-       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.CommonOttContact"
+       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.IamOttContactV2"
       },
       "readOnly":true
      },
@@ -288814,7 +288334,7 @@
       "type":"array",
       "description":"A list of person's Telegram destinations.",
       "items":{
-       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.CommonOttContact"
+       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.IamOttContactV2"
       },
       "readOnly":true
      },
@@ -288822,7 +288342,7 @@
       "type":"array",
       "description":"A list of person's Apple Business Chat destinations.",
       "items":{
-       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.CommonOttContact"
+       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.IamOttContactV2"
       },
       "readOnly":true
      },
@@ -288838,7 +288358,7 @@
       "type":"array",
       "description":"A list of person's Instagram DM destinations.",
       "items":{
-       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.CommonOttContact"
+       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.IamOttContactV2"
       },
       "readOnly":true
      },
@@ -288846,7 +288366,7 @@
       "type":"array",
       "description":"A list of person's Kakao Sangdam destinations.",
       "items":{
-       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.CommonOttContact"
+       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.IamOttContactV2"
       },
       "readOnly":true
      },
@@ -288854,7 +288374,7 @@
       "type":"array",
       "description":"A list of person's Open Channel destinations.",
       "items":{
-       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.CommonOttContact"
+       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.IamOttContactV2"
       },
       "readOnly":true
      },
@@ -288862,7 +288382,7 @@
       "type":"array",
       "description":"A list of person's Zalo Follower destinations.",
       "items":{
-       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.CommonOttContact"
+       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.IamOttContactV2"
       },
       "readOnly":true
      },
@@ -288870,7 +288390,7 @@
       "type":"array",
       "description":"A list of person's TikTok Business Messaging destinations.",
       "items":{
-       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.CommonOttContact"
+       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.IamOttContactV2"
       },
       "readOnly":true
      },
@@ -288878,7 +288398,7 @@
       "type":"array",
       "description":"A list of person's WhatsApp destinations.",
       "items":{
-       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.CommonOttContact"
+       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.IamOttContactV2"
       },
       "readOnly":true
      },
@@ -288886,7 +288406,7 @@
       "type":"array",
       "description":"A list of person's KakaoTalk destinations.",
       "items":{
-       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.CommonOttContact"
+       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.IamOttContactV2"
       },
       "readOnly":true
      }
@@ -289110,10 +288630,7 @@
       "$ref":"#/components/schemas/900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0.WebhookPersonUniqueFieldType"
      },
      "sender":{
-      "type":[
-       "string",
-       "null"
-      ],
+      "type":"string",
       "description":"Sender or application ID.`sender` is required for all identifier types except `PHONE`, `EMAIL`, `EXTERNAL_ID`"
      }
     },
@@ -335228,23 +334745,6 @@
     },
     "title":"Status"
    },
-   "fe7c4f0f74cadd174aef8cfae4332aff0f6a242321909295ef2872307010670d.IvrFileResponsePage":{
-    "type":"object",
-    "description":"Uploaded files response object.",
-    "properties":{
-     "results":{
-      "type":"array",
-      "description":"The list of the results for this page.",
-      "items":{
-       "$ref":"#/components/schemas/287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8.File"
-      }
-     },
-     "paging":{
-      "$ref":"#/components/schemas/287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8.PageInfo"
-     }
-    },
-    "title":"IvrFileResponsePage"
-   },
    "febb9d147c03fd2fbfd3c2210892c186364d60568040914121c07343344b284b.ApiException":{
     "type":"object",
     "properties":{
@@ -337511,8 +337011,8 @@
             },
             "messageId":"43u2ih-6453jbh-897kfs90u2nj",
             "sender":"441134960000",
-            "sentAt":"2026-11-20T14:53:44.635+0000",
-            "doneAt":"2026-11-20T14:53:44.635+0000",
+            "sentAt":"2026-12-03T13:10:35.256+0000",
+            "doneAt":"2026-12-03T13:10:35.256+0000",
             "messageCount":3
            }
           ]
@@ -337527,7 +337027,7 @@
        "examples":{
         "Delivery reports":{
          "summary":"Delivery reports",
-         "value":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><DeliveryReports>\n  <results>\n    <result>\n      <bulkId>3746923784</bulkId>\n      <price>\n        <pricePerMessage>1</pricePerMessage>\n        <currency>EUR</currency>\n      </price>\n      <status>\n        <groupId>3</groupId>\n        <groupName>DELIVERED</groupName>\n        <id>5</id>\n        <name>DELIVERED_TO_HANDSET</name>\n        <description>Message delivered to handset</description>\n      </status>\n      <messageId>43u2ih-6453jbh-897kfs90u2nj</messageId>\n      <sender>441134960000</sender>\n      <sentAt>2026-11-20T14:53:44.635+0000</sentAt>\n      <doneAt>2026-11-20T14:53:44.635+0000</doneAt>\n      <messageCount>3</messageCount>\n    </result>\n  </results>\n</DeliveryReports>\n"
+         "value":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><DeliveryReports>\n  <results>\n    <result>\n      <bulkId>3746923784</bulkId>\n      <price>\n        <pricePerMessage>1</pricePerMessage>\n        <currency>EUR</currency>\n      </price>\n      <status>\n        <groupId>3</groupId>\n        <groupName>DELIVERED</groupName>\n        <id>5</id>\n        <name>DELIVERED_TO_HANDSET</name>\n        <description>Message delivered to handset</description>\n      </status>\n      <messageId>43u2ih-6453jbh-897kfs90u2nj</messageId>\n      <sender>441134960000</sender>\n      <sentAt>2026-12-03T13:10:35.256+0000</sentAt>\n      <doneAt>2026-12-03T13:10:35.256+0000</doneAt>\n      <messageCount>3</messageCount>\n    </result>\n  </results>\n</DeliveryReports>\n"
         }
        }
       }

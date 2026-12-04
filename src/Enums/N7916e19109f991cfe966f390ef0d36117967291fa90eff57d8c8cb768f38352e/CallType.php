@@ -10,4 +10,5 @@ enum CallType: string
     case ROOMCALL = 'ROOM_CALL';
     case VIBERCALL = 'VIBER_CALL';
     case WEBRTCCALL = 'WEBRTC_CALL';
+    case WHATSAPPCALL = 'WHATSAPP_CALL';
 }
