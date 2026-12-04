@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896
  *
  * Camara Know Your Customer Match request object
  */
-final class CamaraKycMatchRequestDto extends \Dmorenof\SdkRuntime\DTO
+final class CamaraKycMatchRequestDto extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'phoneNumber',

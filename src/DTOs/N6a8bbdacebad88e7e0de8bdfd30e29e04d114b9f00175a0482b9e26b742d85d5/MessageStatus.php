@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e
  *
  * Indicates the [status](https://www.infobip.com/docs/essentials/response-status-and-error-codes#api-status-codes) of the message and how to recover from an error should there be any.
  */
-final class MessageStatus extends \Dmorenof\SdkRuntime\DTO
+final class MessageStatus extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'groupId' => [

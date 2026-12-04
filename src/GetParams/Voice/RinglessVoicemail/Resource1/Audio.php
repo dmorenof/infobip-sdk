@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Voice\RinglessVoicemail\Resource1;
 
-final class Audio extends \Dmorenof\SdkRuntime\DTO
+final class Audio extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

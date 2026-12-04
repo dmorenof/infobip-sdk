@@ -10,7 +10,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  * Endpoint involved in the call delivered to the Markup Language callback.
  * Example: {"type":"PHONE","phoneNumber":"41793026834"}
  */
-class CallbackEndpoint extends \Dmorenof\SdkRuntime\DTO
+class CallbackEndpoint extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

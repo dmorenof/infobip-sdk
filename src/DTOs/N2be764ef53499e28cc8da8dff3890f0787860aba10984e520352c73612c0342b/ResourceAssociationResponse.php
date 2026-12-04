@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c
 /**
  * ResourceAssociationResponse
  */
-final class ResourceAssociationResponse extends \Dmorenof\SdkRuntime\DTO
+final class ResourceAssociationResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'applicationId',

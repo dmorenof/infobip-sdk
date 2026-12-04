@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fd
  *
  * Route request object.
  */
-final class RouteOrderRequest extends \Dmorenof\SdkRuntime\DTO
+final class RouteOrderRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'order',

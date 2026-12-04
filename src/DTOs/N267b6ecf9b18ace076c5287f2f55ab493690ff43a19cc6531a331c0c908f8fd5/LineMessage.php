@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331
  *
  * An array of message objects of a single message or multiple messages sent under one bulk ID.
  */
-final class LineMessage extends \Dmorenof\SdkRuntime\DTO
+final class LineMessage extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'content',
@@ -51,7 +51,7 @@ final class LineMessage extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'destinations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->destinations = new \InfobipSDK\Collections\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\LineMessage\DestinationsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\ToDestination::class)) : parent::assignMember($name, $value),
+            'destinations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->destinations = new \InfobipSDK\Collections\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\LineMessage\DestinationsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\ToDestination::class)) : parent::assignMember($name, $value),
             'options' => $value instanceof \stdClass ? $this->options = new \InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\MsisdnMessageFailoverOptions($value) : parent::assignMember($name, $value),
             'sender' => is_string($value) ? $this->sender = $value : parent::assignMember($name, $value),
             'webhooks' => $value instanceof \stdClass ? $this->webhooks = new \InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Webhooks($value) : parent::assignMember($name, $value),

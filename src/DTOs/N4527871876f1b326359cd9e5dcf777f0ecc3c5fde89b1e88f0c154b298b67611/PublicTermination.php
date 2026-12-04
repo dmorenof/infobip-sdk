@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c15
  *
  * Indicates when to stop the action. The action can be interrupted at any time by the end user when they press any DTMF key.
  */
-class PublicTermination extends \Dmorenof\SdkRuntime\DTO
+class PublicTermination extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'type';

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331
  *
  * Region-specific parameters, often imposed by local laws. Use this, if country or region that you are sending an SMS to requires additional information.
  */
-final class RegionalOptions extends \Dmorenof\SdkRuntime\DTO
+final class RegionalOptions extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\IndiaDltOptions $indiaDlt;
     public \InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\SouthKoreaOptions $southKorea;

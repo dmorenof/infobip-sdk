@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Eb583710b0e1739c1b6da279daf56e71bef92e0a50c90d88ff2c7f
  *
  * Result data object.
  */
-final class EnrollmentWebhookData extends \Dmorenof\SdkRuntime\DTO
+final class EnrollmentWebhookData extends \SDKGenerator\Runtime\DTO
 {
     /**
      * 36-character unique identifier of a biometric vector associated with the end user. Used, if Infobip needs to store the vector.

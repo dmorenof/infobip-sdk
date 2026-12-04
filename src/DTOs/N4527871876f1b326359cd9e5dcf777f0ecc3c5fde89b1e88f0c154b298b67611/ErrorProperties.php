@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c15
  *
  * Detailed error description.
  */
-final class ErrorProperties extends \Dmorenof\SdkRuntime\DTO
+final class ErrorProperties extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ActionType $actionType;
     /**

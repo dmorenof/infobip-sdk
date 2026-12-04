@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c184
  *
  * A time window.
  */
-final class TimeRangeApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class TimeRangeApiResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'from',

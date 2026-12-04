@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c15
 /**
  * AnswerRequest
  */
-final class AnswerRequest extends \Dmorenof\SdkRuntime\DTO
+final class AnswerRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Optional parameter to update a call's custom data.

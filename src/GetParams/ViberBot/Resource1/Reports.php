@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\ViberBot\Resource1;
 
-final class Reports extends \Dmorenof\SdkRuntime\DTO
+final class Reports extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

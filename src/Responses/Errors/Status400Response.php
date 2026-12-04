@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Responses\Errors;
 
-final class Status400Response extends \Dmorenof\SdkRuntime\DTO
+final class Status400Response extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Error code.

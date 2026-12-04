@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1
  *
  * An array of message objects of a single message or multiple messages sent under one bulk ID.
  */
-final class ViberMessage extends \Dmorenof\SdkRuntime\DTO
+final class ViberMessage extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'content',
@@ -51,7 +51,7 @@ final class ViberMessage extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'destinations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->destinations = new \InfobipSDK\Collections\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\ViberMessage\DestinationsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\ToDestination::class)) : parent::assignMember($name, $value),
+            'destinations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->destinations = new \InfobipSDK\Collections\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\ViberMessage\DestinationsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\ToDestination::class)) : parent::assignMember($name, $value),
             'options' => $value instanceof \stdClass ? $this->options = new \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\ViberMessageOptions($value) : parent::assignMember($name, $value),
             'sender' => is_string($value) ? $this->sender = $value : parent::assignMember($name, $value),
             'webhooks' => $value instanceof \stdClass ? $this->webhooks = new \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\AdvancedWebhooksWithSeen($value) : parent::assignMember($name, $value),

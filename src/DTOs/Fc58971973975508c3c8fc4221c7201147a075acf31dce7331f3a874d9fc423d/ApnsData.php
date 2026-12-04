@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Fc58971973975508c3c8fc4221c7201147a075acf31dce7331f3a8
  *
  * APNs data.
  */
-final class ApnsData extends \Dmorenof\SdkRuntime\DTO
+final class ApnsData extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Equals true if sending messages via APNS is enabled for this application.

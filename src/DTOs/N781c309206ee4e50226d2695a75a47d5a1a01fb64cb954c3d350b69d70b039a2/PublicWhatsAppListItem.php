@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b
 /**
  * PublicWhatsAppListItem
  */
-final class PublicWhatsAppListItem extends \Dmorenof\SdkRuntime\DTO
+final class PublicWhatsAppListItem extends \SDKGenerator\Runtime\DTO
 {
     public string $description;
     public string $id;

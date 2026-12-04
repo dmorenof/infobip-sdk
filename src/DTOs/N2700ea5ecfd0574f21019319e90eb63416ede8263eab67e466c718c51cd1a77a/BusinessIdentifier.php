@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * An alternative business identifier for the brand.
  */
-class BusinessIdentifier extends \Dmorenof\SdkRuntime\DTO
+class BusinessIdentifier extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'type';

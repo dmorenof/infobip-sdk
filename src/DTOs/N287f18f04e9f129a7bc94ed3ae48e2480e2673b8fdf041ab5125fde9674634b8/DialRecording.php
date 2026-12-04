@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * Recording configuration for dial actions.
  */
-final class DialRecording extends \Dmorenof\SdkRuntime\DTO
+final class DialRecording extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'recordingStatusCallbackEvents' => [

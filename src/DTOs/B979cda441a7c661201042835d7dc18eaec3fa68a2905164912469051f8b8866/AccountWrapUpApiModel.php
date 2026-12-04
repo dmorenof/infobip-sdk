@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469
  * AccountWrapUpApiModel
  * Example: {"wrapUpSeconds":30,"canExtendWrapUp":true,"enabled":true}
  */
-final class AccountWrapUpApiModel extends \Dmorenof\SdkRuntime\DTO
+final class AccountWrapUpApiModel extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'canExtendWrapUp',

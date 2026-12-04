@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2
  *
  * Specify how many times did the event occur.
  */
-final class OccurrenceConditionDto extends \Dmorenof\SdkRuntime\DTO
+final class OccurrenceConditionDto extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'operation',

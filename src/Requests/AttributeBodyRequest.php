@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Requests;
 
-final class AttributeBodyRequest extends \Dmorenof\SdkRuntime\DTO
+final class AttributeBodyRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

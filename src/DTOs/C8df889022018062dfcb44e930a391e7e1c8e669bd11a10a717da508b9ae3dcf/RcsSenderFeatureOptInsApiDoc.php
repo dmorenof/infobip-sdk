@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da5
  *
  * Opt-in flags for optional features.
  */
-final class RcsSenderFeatureOptInsApiDoc extends \Dmorenof\SdkRuntime\DTO
+final class RcsSenderFeatureOptInsApiDoc extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Opt-in to receive sender information updates on the RCS sender launch flow. When enabled, correct sender info directly through [Update an RCS sender](/docs/api/channels/rcs/rcs-service-management/rcs-sender-management/update-rcs-sender), then update the resource request, instead of submitting a new resource request.

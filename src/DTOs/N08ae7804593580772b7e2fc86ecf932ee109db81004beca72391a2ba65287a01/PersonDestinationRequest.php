@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N08ae7804593580772b7e2fc86ecf932ee109db81004beca72391a
 /**
  * PersonDestinationRequest
  */
-final class PersonDestinationRequest extends \Dmorenof\SdkRuntime\DTO
+final class PersonDestinationRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'contactInformation',

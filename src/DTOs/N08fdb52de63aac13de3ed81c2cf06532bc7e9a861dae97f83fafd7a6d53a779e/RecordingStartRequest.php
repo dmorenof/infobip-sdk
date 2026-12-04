@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N08fdb52de63aac13de3ed81c2cf06532bc7e9a861dae97f83fafd
 /**
  * RecordingStartRequest
  */
-final class RecordingStartRequest extends \Dmorenof\SdkRuntime\DTO
+final class RecordingStartRequest extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\RecordingRequest $recording;
 

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a714
  *
  * Rcs message contents.
  */
-class FreeFormRcsApiMtContent extends \Dmorenof\SdkRuntime\DTO
+class FreeFormRcsApiMtContent extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'type';

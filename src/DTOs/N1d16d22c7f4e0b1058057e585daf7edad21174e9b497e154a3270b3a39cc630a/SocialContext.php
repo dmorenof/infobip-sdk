@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270
  *
  * Available only for the `INBOUND_MESSAGE` event type. Contains social media context for [Facebook Posts](https://www.infobip.com/docs/social-media/facebook-posts) and [Instagram Posts](https://www.infobip.com/docs/social-media/instagram-posts).
  */
-final class SocialContext extends \Dmorenof\SdkRuntime\DTO
+final class SocialContext extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Social media username.

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1
  *
  * An array of messages being sent.
  */
-final class ViberTextMessage extends \Dmorenof\SdkRuntime\DTO
+final class ViberTextMessage extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'content',

@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b
  * InboundTestingRequest
  * Example: {"message":{"content":{"text":"Hello","type":"TEXT"},"channel":"WHATSAPP"},"userDestination":"38595112233"}
  */
-final class InboundTestingRequest extends \Dmorenof\SdkRuntime\DTO
+final class InboundTestingRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'message',

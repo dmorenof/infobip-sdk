@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Bced1b5de5a3082b5f8ce3c272029f66a05beaf3b2db4fdc852bd1
 /**
  * ImageResponse
  */
-final class ImageResponse extends \Dmorenof\SdkRuntime\DTO
+final class ImageResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique ID of an image.

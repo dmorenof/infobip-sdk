@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PostParams\Email\Resource1;
 
-final class Content extends \Dmorenof\SdkRuntime\DTO
+final class Content extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'XContentId',

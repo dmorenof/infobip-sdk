@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
  *
  * User options available when a user opens a call link page before initiating the call. Depending on the fields, certain options for the call will be shown to a user.
  */
-final class InitialOptions extends \Dmorenof\SdkRuntime\DTO
+final class InitialOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * User will be able to initiate the audio call.

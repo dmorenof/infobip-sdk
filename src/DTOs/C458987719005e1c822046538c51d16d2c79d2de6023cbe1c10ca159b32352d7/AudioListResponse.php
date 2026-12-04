@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca1
  *
  * Paginated list of uploaded audio files for the account.
  */
-final class AudioListResponse extends \Dmorenof\SdkRuntime\DTO
+final class AudioListResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'hasNext',
@@ -64,7 +64,7 @@ final class AudioListResponse extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'hasNext' => is_bool($value) ? $this->hasNext = $value : parent::assignMember($name, $value),
             'page' => is_int($value) ? $this->page = $value : parent::assignMember($name, $value),
-            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \InfobipSDK\Collections\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7\AudioListResponse\ResultsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7\AudioListItem::class)) : parent::assignMember($name, $value),
+            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \InfobipSDK\Collections\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7\AudioListResponse\ResultsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7\AudioListItem::class)) : parent::assignMember($name, $value),
             'size' => is_int($value) ? $this->size = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

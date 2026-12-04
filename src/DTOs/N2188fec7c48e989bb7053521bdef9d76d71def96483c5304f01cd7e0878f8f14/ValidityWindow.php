@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
  *
  * Description of a call link validation period and the number of times it can be used within the range.
  */
-final class ValidityWindow extends \Dmorenof\SdkRuntime\DTO
+final class ValidityWindow extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Specify the days a link can be used. It is every day of the week, by default.

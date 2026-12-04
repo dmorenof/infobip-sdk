@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Moments\Resource1\Flows\ByCampaignId\Participants;
 
-final class Report extends \Dmorenof\SdkRuntime\DTO
+final class Report extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'operationId',

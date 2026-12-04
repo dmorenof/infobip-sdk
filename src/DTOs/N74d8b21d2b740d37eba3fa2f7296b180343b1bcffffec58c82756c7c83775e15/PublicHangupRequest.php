@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N74d8b21d2b740d37eba3fa2f7296b180343b1bcffffec58c82756
  *
  * Hangup request.
  */
-final class PublicHangupRequest extends \Dmorenof\SdkRuntime\DTO
+final class PublicHangupRequest extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PublicErrorCode $errorCode;
 

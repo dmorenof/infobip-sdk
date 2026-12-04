@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c25
  *
  * The exact time of the day. The time is expressed in the UTC time zone.
  */
-final class DeliveryTime extends \Dmorenof\SdkRuntime\DTO
+final class DeliveryTime extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'hour',

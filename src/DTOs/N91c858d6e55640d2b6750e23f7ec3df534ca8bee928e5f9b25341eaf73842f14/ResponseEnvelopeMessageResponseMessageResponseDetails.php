@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341
 /**
  * ResponseEnvelopeMessageResponseMessageResponseDetails
  */
-final class ResponseEnvelopeMessageResponseMessageResponseDetails extends \Dmorenof\SdkRuntime\DTO
+final class ResponseEnvelopeMessageResponseMessageResponseDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'messages',
@@ -37,7 +37,7 @@ final class ResponseEnvelopeMessageResponseMessageResponseDetails extends \Dmore
     {
         match ($name) {
             'bulkId' => is_string($value) ? $this->bulkId = $value : parent::assignMember($name, $value),
-            'messages' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->messages = new \InfobipSDK\Collections\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\ResponseEnvelopeMessageResponseMessageResponseDetails\MessagesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\MessageResponseMessageResponseDetails::class)) : parent::assignMember($name, $value),
+            'messages' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->messages = new \InfobipSDK\Collections\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\ResponseEnvelopeMessageResponseMessageResponseDetails\MessagesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\MessageResponseMessageResponseDetails::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

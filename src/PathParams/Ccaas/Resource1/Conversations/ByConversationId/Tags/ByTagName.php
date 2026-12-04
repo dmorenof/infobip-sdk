@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Ccaas\Resource1\Conversations\ByConversationId\Tags;
 
-final class ByTagName extends \Dmorenof\SdkRuntime\DTO
+final class ByTagName extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'conversationId',

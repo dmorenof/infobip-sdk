@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Platform\Resource1;
 
-final class Blocklists extends \Dmorenof\SdkRuntime\DTO
+final class Blocklists extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

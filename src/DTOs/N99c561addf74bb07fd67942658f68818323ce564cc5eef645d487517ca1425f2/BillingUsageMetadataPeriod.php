@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487
  *
  * Metadata for each covered calendar month.
  */
-final class BillingUsageMetadataPeriod extends \Dmorenof\SdkRuntime\DTO
+final class BillingUsageMetadataPeriod extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'month',

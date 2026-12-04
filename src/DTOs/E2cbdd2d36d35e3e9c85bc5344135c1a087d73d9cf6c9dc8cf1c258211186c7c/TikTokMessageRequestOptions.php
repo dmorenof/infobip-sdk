@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c25
  *
  * Options applicable to all messages in the request.
  */
-final class TikTokMessageRequestOptions extends \Dmorenof\SdkRuntime\DTO
+final class TikTokMessageRequestOptions extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Enums\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\ClientPriority $priority;
     public \InfobipSDK\DTOs\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\RequestSchedulingSettings $schedule;

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97
  *
  * Cursor information.
  */
-final class CursorPageInfo extends \Dmorenof\SdkRuntime\DTO
+final class CursorPageInfo extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'limit' => [

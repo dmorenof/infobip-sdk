@@ -7,6 +7,6 @@ namespace InfobipSDK\Requests\People\Resource2\Persons\ByPersonId\Lists\ByListNa
 /**
  * Item fields for replace.<br>Can't be less than 1 and more than 128 fields.<br>If value of a field explicitly passed as NULL, it will delete a current value of the field.
  */
-final class Put extends \Dmorenof\SdkRuntime\DTO
+final class Put extends \SDKGenerator\Runtime\DTO
 {
 }

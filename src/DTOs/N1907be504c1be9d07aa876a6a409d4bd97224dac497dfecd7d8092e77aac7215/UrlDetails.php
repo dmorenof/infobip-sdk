@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1907be504c1be9d07aa876a6a409d4bd97224dac497dfecd7d809
  *
  * Details of a media resource URL.
  */
-final class UrlDetails extends \Dmorenof\SdkRuntime\DTO
+final class UrlDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'url',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * The data related to the speechCapture instruction.
  */
-final class SpeechData extends \Dmorenof\SdkRuntime\DTO
+final class SpeechData extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Confidence of the capture result.

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b00
 /**
  * WhatsAppOutboundEventTypingIndicatorContent
  */
-final class WhatsAppOutboundEventTypingIndicatorContent extends \Dmorenof\SdkRuntime\DTO
+final class WhatsAppOutboundEventTypingIndicatorContent extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the message to be marked as read. This field is deprecated and will be autofilled by the system. Any values supplied by the user will be ignored.

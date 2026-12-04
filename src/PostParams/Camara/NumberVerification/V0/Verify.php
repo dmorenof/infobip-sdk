@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PostParams\Camara\NumberVerification\V0;
 
-final class Verify extends \Dmorenof\SdkRuntime\DTO
+final class Verify extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'body',

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416
 /**
  * DialogCallRequest
  */
-final class DialogCallRequest extends \Dmorenof\SdkRuntime\DTO
+final class DialogCallRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'connectTimeout' => [

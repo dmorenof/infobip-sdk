@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N6ee61eb40f9e4619d309dfe8df9b479488b43bcde7df95f6a044b
  *
  * Recorded file.
  */
-final class RecordedFile extends \Dmorenof\SdkRuntime\DTO
+final class RecordedFile extends \SDKGenerator\Runtime\DTO
 {
     /**
      * File creation time.

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N8bb20f43a591755a249613f66cc72e7e0fcc9b313d81a59f9ca0e
  *
  * Options applicable to all messages in the request.
  */
-final class InstagramDmMessageRequestOptions extends \Dmorenof\SdkRuntime\DTO
+final class InstagramDmMessageRequestOptions extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N8bb20f43a591755a249613f66cc72e7e0fcc9b313d81a59f9ca0e0ff261ac181\RequestSchedulingSettings $schedule;
 

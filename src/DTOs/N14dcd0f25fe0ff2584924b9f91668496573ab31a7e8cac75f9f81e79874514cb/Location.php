@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81
  *
  * Location coordinates
  */
-final class Location extends \Dmorenof\SdkRuntime\DTO
+final class Location extends \SDKGenerator\Runtime\DTO
 {
     public string $address;
     /**

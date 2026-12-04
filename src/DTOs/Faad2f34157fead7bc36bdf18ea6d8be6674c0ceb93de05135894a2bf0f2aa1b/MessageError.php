@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a
  *
  * Indicates whether an [error](https://www.infobip.com/docs/essentials/response-status-and-error-codes#error-codes) occurred during the query execution.
  */
-final class MessageError extends \Dmorenof\SdkRuntime\DTO
+final class MessageError extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'groupId' => [

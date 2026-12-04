@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed944274
 /**
  * NcLogPrice
  */
-final class NcLogPrice extends \Dmorenof\SdkRuntime\DTO
+final class NcLogPrice extends \SDKGenerator\Runtime\DTO
 {
     protected const array READ_ONLY_FIELDS = [
         'currency',

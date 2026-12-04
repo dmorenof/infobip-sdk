@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PutParams\NumberRegistration\Resource1\Brands;
 
-final class ByBrandId extends \Dmorenof\SdkRuntime\DTO
+final class ByBrandId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'body',

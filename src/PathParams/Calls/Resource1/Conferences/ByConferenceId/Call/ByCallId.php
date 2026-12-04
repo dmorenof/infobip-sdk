@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Calls\Resource1\Conferences\ByConferenceId\Call;
 
-final class ByCallId extends \Dmorenof\SdkRuntime\DTO
+final class ByCallId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'callId',

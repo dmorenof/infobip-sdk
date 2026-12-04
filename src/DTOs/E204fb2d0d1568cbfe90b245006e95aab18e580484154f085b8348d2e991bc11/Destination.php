@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348
  *
  * Destinations to which you are sending a message, such as phone number, email address, or unique ID.
  */
-final class Destination extends \Dmorenof\SdkRuntime\DTO
+final class Destination extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID that uniquely identifies the message sent.

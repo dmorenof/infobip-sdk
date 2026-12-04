@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896
  *
  * Check if provided MSISDN is in location defined by provided coordinates.
  */
-final class DeviceLocationRequestDto extends \Dmorenof\SdkRuntime\DTO
+final class DeviceLocationRequestDto extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'accuracy' => [

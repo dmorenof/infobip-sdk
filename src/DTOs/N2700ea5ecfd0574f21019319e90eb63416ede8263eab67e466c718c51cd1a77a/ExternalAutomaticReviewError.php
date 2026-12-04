@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * List of compliance errors found during the AI campaign review. Empty when the review is still processing or the campaign is compliant.
  */
-final class ExternalAutomaticReviewError extends \Dmorenof\SdkRuntime\DTO
+final class ExternalAutomaticReviewError extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The error code identifying the type of compliance issue.

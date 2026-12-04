@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded9
 /**
  * TemplateRequest
  */
-final class TemplatePublicApiRequest extends \Dmorenof\SdkRuntime\DTO
+final class TemplatePublicApiRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'category',

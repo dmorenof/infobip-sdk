@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa
  *
  * URL shortening options. Applicable only if at least one dynamic URL button is present. Modifying this provided URL outside of our company's services may lead to unexpected results.
  */
-final class ShorteningOptionsApiData extends \Dmorenof\SdkRuntime\DTO
+final class ShorteningOptionsApiData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'customDomain',

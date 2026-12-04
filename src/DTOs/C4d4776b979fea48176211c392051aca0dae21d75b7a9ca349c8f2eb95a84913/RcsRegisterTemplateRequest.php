@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2
 /**
  * RcsRegisterTemplateRequest
  */
-final class RcsRegisterTemplateRequest extends \Dmorenof\SdkRuntime\DTO
+final class RcsRegisterTemplateRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'providers',

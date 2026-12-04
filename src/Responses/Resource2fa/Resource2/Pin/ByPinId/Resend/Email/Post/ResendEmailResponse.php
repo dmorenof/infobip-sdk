@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Responses\Resource2fa\Resource2\Pin\ByPinId\Resend\Email\Post;
 
-final class ResendEmailResponse extends \Dmorenof\SdkRuntime\DTO
+final class ResendEmailResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates the [status](https://www.infobip.com/docs/essentials/response-status-and-error-codes#api-status-codes) of the message and how to recover from an error should there be any.

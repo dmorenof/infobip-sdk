@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348
  *
  * WhatsApp-specific data used if the message is sent through a WhatsApp channel.
  */
-final class WhatsAppData extends \Dmorenof\SdkRuntime\DTO
+final class WhatsAppData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'latitude' => [
@@ -138,7 +138,7 @@ final class WhatsAppData extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'address' => is_string($value) ? $this->address = $value : parent::assignMember($name, $value),
             'audioUrl' => is_string($value) ? $this->audioUrl = $value : parent::assignMember($name, $value),
-            'contacts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contacts = new \InfobipSDK\Collections\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\WhatsAppData\ContactsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Contact::class)) : parent::assignMember($name, $value),
+            'contacts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contacts = new \InfobipSDK\Collections\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\WhatsAppData\ContactsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Contact::class)) : parent::assignMember($name, $value),
             'fileUrl' => is_string($value) ? $this->fileUrl = $value : parent::assignMember($name, $value),
             'imageUrl' => is_string($value) ? $this->imageUrl = $value : parent::assignMember($name, $value),
             'language' => is_string($value) ? $this->language = $value : parent::assignMember($name, $value),

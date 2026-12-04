@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\C33580c9fc909cbe636f10f5fddd71adf658d961011f6b0e7df8bb
 /**
  * Object representing SIM swap occurrence.
  */
-final class SimSwapDTO extends \Dmorenof\SdkRuntime\DTO
+final class SimSwapDTO extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N4503c9be2d8553d1e8648e283b9ba9017ae14f51177b500d7b5df7dc4842e4d2\ErrorInfoResponse $error;
     /**

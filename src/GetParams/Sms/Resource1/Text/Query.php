@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Sms\Resource1\Text;
 
-final class Query extends \Dmorenof\SdkRuntime\DTO
+final class Query extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'password',

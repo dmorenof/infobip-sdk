@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270
  *
  * Form field name and value.
  */
-final class FormField extends \Dmorenof\SdkRuntime\DTO
+final class FormField extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Field ID. UUID v4.

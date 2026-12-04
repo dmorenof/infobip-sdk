@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
  *
  * User options available during a call. Depending on the fields, certain options for a call will be shown to a user.
  */
-final class CallOptions extends \Dmorenof\SdkRuntime\DTO
+final class CallOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * User will be able to toggle the video during the call.

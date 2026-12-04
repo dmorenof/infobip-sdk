@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1907be504c1be9d07aa876a6a409d4bd97224dac497dfecd7d809
  *
  * Message content.
  */
-class KakaoSangdamInboundContent extends \Dmorenof\SdkRuntime\DTO
+class KakaoSangdamInboundContent extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'type';

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Supported by APPLE_MB, MMS
  */
-final class MessagesApiMessageMixedMediaItem extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiMessageMixedMediaItem extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'url',

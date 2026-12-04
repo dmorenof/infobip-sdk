@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Requests\AllOfResend2faPinCodeOverEmailBody;
 
-final class EmailBodyRequest extends \Dmorenof\SdkRuntime\DTO
+final class EmailBodyRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array WRITE_ONLY_FIELDS = [
         'landingPagePlaceholders',

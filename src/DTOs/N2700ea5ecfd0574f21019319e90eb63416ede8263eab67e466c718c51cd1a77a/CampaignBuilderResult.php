@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * Response containing the campaign builder job status and result.
  */
-final class CampaignBuilderResult extends \Dmorenof\SdkRuntime\DTO
+final class CampaignBuilderResult extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Error message. Present only when status is FAILED.

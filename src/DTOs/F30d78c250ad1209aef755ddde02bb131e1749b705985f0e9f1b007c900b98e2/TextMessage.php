@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b00
 /**
  * TextMessage
  */
-final class TextMessage extends \Dmorenof\SdkRuntime\DTO
+final class TextMessage extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'content',

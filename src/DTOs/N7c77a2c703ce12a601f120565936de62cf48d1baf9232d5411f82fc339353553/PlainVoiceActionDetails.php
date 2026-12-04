@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82
  *
  * Voice action configuration valid on the `VOICE` channel.
  */
-final class PlainVoiceActionDetails extends \Dmorenof\SdkRuntime\DTO
+final class PlainVoiceActionDetails extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Additional action description.

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0
  *
  * The values of the envelope-from and envelope-to headers of the inbound email.
  */
-final class Envelope extends \Dmorenof\SdkRuntime\DTO
+final class Envelope extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'from',

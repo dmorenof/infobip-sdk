@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c184
  *
  * Request to update an existing fact definition's name and description. The value type is immutable after creation.
  */
-final class UpdateFactApiRequest extends \Dmorenof\SdkRuntime\DTO
+final class UpdateFactApiRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'description',

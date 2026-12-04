@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Af9b8d75feb9ef8fdc8a04b912e3888bebe39d66ecc19747cc1143
  *
  * Number Velocity response object
  */
-final class NumberVelocity extends \Dmorenof\SdkRuntime\DTO
+final class NumberVelocity extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\Af9b8d75feb9ef8fdc8a04b912e3888bebe39d66ecc19747cc114307487c2bbc\VelocitySummary $last24Hours;
     public \InfobipSDK\DTOs\Af9b8d75feb9ef8fdc8a04b912e3888bebe39d66ecc19747cc114307487c2bbc\VelocitySummaryDetailed $last90Days;

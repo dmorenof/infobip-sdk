@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00
  *
  * List of consent update results.
  */
-final class MessengerConsentUpdateResult extends \Dmorenof\SdkRuntime\DTO
+final class MessengerConsentUpdateResult extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'channel',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2a53d681c9399f766b0cfff54e0469d04419b36fc1603e6db03e6
  *
  * Context node details.
  */
-final class NodeDetails extends \Dmorenof\SdkRuntime\DTO
+final class NodeDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

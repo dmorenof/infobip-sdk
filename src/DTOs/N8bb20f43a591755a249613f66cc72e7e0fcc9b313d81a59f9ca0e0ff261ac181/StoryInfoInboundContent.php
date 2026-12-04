@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N8bb20f43a591755a249613f66cc72e7e0fcc9b313d81a59f9ca0e
 /**
  * StoryInfoInboundContent
  */
-final class StoryInfoInboundContent extends \Dmorenof\SdkRuntime\DTO
+final class StoryInfoInboundContent extends \SDKGenerator\Runtime\DTO
 {
     public string $id;
     public string $url;

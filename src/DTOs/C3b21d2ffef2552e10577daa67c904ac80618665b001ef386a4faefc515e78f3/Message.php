@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\C3b21d2ffef2552e10577daa67c904ac80618665b001ef386a4fae
 /**
  * Message
  */
-final class Message extends \Dmorenof\SdkRuntime\DTO
+final class Message extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'pinLength' => [

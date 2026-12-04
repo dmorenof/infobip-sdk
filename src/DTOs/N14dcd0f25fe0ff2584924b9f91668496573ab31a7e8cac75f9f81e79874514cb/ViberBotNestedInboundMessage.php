@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81
 /**
  * ViberBotNestedInboundMessage
  */
-class ViberBotNestedInboundMessage extends \Dmorenof\SdkRuntime\DTO
+class ViberBotNestedInboundMessage extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'type';

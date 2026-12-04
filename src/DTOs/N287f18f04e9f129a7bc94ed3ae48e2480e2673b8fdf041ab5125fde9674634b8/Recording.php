@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * If set, captures the call session from an established call to a given destination.
  */
-final class Recording extends \Dmorenof\SdkRuntime\DTO
+final class Recording extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'recordingType',

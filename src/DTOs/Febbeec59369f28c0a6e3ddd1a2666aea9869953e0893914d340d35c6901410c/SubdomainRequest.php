@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Febbeec59369f28c0a6e3ddd1a2666aea9869953e0893914d340d3
 /**
  * SubdomainRequest
  */
-final class SubdomainRequest extends \Dmorenof\SdkRuntime\DTO
+final class SubdomainRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'name' => [

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba7
  *
  * Indicates whether the email is successfully sent, not sent, delivered, not delivered, waiting for delivery or any other possible status.
  */
-final class EmailStatus extends \Dmorenof\SdkRuntime\DTO
+final class EmailStatus extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'groupId' => [

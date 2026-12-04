@@ -38,7 +38,7 @@ final class MessagesApiMoEventPaymentResponseContent extends \InfobipSDK\DTOs\N8
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'items' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->items = new \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMoEventPaymentResponseContent\ItemsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMoEventPaymentItem::class)) : parent::assignMember($name, $value),
+            'items' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->items = new \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMoEventPaymentResponseContent\ItemsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMoEventPaymentItem::class)) : parent::assignMember($name, $value),
             'paymentId' => is_string($value) ? $this->paymentId = $value : parent::assignMember($name, $value),
             'referenceId' => is_string($value) ? $this->referenceId = $value : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = $value : parent::assignMember($name, $value),

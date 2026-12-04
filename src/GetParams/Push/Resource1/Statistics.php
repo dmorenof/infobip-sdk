@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Push\Resource1;
 
-final class Statistics extends \Dmorenof\SdkRuntime\DTO
+final class Statistics extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'bulkId',

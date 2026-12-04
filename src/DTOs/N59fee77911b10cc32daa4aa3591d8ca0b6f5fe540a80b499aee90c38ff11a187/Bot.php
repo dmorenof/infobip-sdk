@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90
  * Bot
  * Example: {"displayName":"My Whatsapp Bot","webhookUrl":"www.webhookurl.com/link1","destination":"447492263897","channel":"WHATSAPP","messagePersistencePolicy":"PERSIST_ALL","enabled":true,"sessionTimeoutInSec":120}
  */
-final class Bot extends \Dmorenof\SdkRuntime\DTO
+final class Bot extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'channel',

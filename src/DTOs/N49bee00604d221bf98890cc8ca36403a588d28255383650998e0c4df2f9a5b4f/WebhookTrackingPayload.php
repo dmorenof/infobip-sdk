@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N49bee00604d221bf98890cc8ca36403a588d28255383650998e0c
 /**
  * WebhookTrackingPayload
  */
-final class WebhookTrackingPayload extends \Dmorenof\SdkRuntime\DTO
+final class WebhookTrackingPayload extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Used when specifying an application in outbound send requests. It is also returned in notification events. For detailed usage, refer to the [documentation](https://www.infobip.com/docs/cpaas-x/application-and-entity-management).

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Audio content from a URL. Use this when the audio file is hosted at an external URL.
  */
-final class UrlAudioContent extends \Dmorenof\SdkRuntime\DTO
+final class UrlAudioContent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'fileUrl',

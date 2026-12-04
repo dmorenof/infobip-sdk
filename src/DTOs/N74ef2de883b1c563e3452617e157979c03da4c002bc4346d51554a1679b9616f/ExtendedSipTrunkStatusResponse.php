@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554
 /**
  * ExtendedSipTrunkStatusResponse
  */
-final class ExtendedSipTrunkStatusResponse extends \Dmorenof\SdkRuntime\DTO
+final class ExtendedSipTrunkStatusResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'activeCalls' => [

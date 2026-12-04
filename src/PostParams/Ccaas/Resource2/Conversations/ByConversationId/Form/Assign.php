@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PostParams\Ccaas\Resource2\Conversations\ByConversationId\Form;
 
-final class Assign extends \Dmorenof\SdkRuntime\DTO
+final class Assign extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'formId',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DeleteParams\Provisioning\Resource1\Applications;
 
-final class ByApplicationId extends \Dmorenof\SdkRuntime\DTO
+final class ByApplicationId extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

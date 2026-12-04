@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
 /**
  * DtmfOptions
  */
-final class DtmfOptions extends \Dmorenof\SdkRuntime\DTO
+final class DtmfOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'maxInputLength' => [

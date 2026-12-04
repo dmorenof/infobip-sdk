@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2
  *
  * Launch status information for the sender including coverage details by country and provider.
  */
-final class RcsSenderLaunchStatusEvent extends \Dmorenof\SdkRuntime\DTO
+final class RcsSenderLaunchStatusEvent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'coverage',
@@ -42,7 +42,7 @@ final class RcsSenderLaunchStatusEvent extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'coverage' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->coverage = new \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderLaunchStatusEvent\CoverageCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\CountryCoverage::class)) : parent::assignMember($name, $value),
+            'coverage' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->coverage = new \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderLaunchStatusEvent\CoverageCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\CountryCoverage::class)) : parent::assignMember($name, $value),
             'event' => is_string($value) ? $this->event = $value : parent::assignMember($name, $value),
             'platform' => $value instanceof \stdClass ? $this->platform = new \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\PlatformParameters($value) : parent::assignMember($name, $value),
             'senderName' => is_string($value) ? $this->senderName = $value : parent::assignMember($name, $value),

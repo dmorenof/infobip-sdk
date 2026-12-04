@@ -10,7 +10,7 @@ namespace InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82
  * Auto-response action configuration.
  * Example: {"message":"Thank you for your message.","sender":"MyAutoResponseSender","deliveryTimeWindow":{"from":"08:35","to":"16:35","days":["MONDAY","TUESDAY","WEDNESDAY","THURSDAY","FRIDAY"],"deliveryTimeZone":"USER_TIME_ZONE"}}
  */
-final class AutoResponseActionV2Response extends \Dmorenof\SdkRuntime\DTO
+final class AutoResponseActionV2Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'message',

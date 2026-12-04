@@ -35,7 +35,7 @@ final class MessagesApiTemplateCarouselBody extends \InfobipSDK\DTOs\N899caf445a
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'cards' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->cards = new \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiTemplateCarouselBody\CardsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiTemplateCarouselCard::class)) : parent::assignMember($name, $value),
+            'cards' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->cards = new \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiTemplateCarouselBody\CardsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiTemplateCarouselCard::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

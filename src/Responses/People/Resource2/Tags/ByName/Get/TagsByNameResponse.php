@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Responses\People\Resource2\Tags\ByName\Get;
 
-final class TagsByNameResponse extends \Dmorenof\SdkRuntime\DTO
+final class TagsByNameResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

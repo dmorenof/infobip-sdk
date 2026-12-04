@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487
  *
  * Additional billing data metadata included in the response.
  */
-final class BillingUsageMetadata extends \Dmorenof\SdkRuntime\DTO
+final class BillingUsageMetadata extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'billingPeriods',
@@ -28,7 +28,7 @@ final class BillingUsageMetadata extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'billingPeriods' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->billingPeriods = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\BillingUsageMetadata\BillingPeriodsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\BillingUsageMetadataPeriod::class)) : parent::assignMember($name, $value),
+            'billingPeriods' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->billingPeriods = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\BillingUsageMetadata\BillingPeriodsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\BillingUsageMetadataPeriod::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

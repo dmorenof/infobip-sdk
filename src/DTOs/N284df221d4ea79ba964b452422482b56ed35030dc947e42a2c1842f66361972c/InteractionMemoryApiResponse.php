@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c184
  *
  * A single interaction memory derived from one customer interaction.
  */
-final class InteractionMemoryApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class InteractionMemoryApiResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',
@@ -56,7 +56,7 @@ final class InteractionMemoryApiResponse extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
-            'facts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->facts = new \InfobipSDK\Collections\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\InteractionMemoryApiResponse\FactsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\InteractionFactApiResponse::class)) : parent::assignMember($name, $value),
+            'facts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->facts = new \InfobipSDK\Collections\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\InteractionMemoryApiResponse\FactsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\InteractionFactApiResponse::class)) : parent::assignMember($name, $value),
             'interactionId' => is_string($value) ? $this->interactionId = $value : parent::assignMember($name, $value),
             'memoryTopic' => $value instanceof \stdClass ? $this->memoryTopic = new \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\MemoryTopicApiResponse($value) : parent::assignMember($name, $value),
             'sentiment' => $value === null || is_string($value) ? $this->sentiment = $value : parent::assignMember($name, $value),

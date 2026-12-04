@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca1
  *
  * Voice configuration for text-to-speech.
  */
-final class RinglessVoicemailVoice extends \Dmorenof\SdkRuntime\DTO
+final class RinglessVoicemailVoice extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Enums\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7\RinglessVoicemailVoiceGender $gender;
     /**

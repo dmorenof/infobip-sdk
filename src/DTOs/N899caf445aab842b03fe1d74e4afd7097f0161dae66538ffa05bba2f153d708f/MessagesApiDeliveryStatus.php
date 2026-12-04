@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Messaged status.
  */
-final class MessagesApiDeliveryStatus extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiDeliveryStatus extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'description',

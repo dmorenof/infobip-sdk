@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C5d63eb36983d8ea1e54e74166c0e08ea636cff38a55aa9570bd7b
  *
  * Route simulator request object.
  */
-final class RouteSimulatorRequest extends \Dmorenof\SdkRuntime\DTO
+final class RouteSimulatorRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'endpoint',

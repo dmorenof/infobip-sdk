@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Email\Messages\ByMsgId\Put;
 
-final class MessagesByMsgIdResponse extends \Dmorenof\SdkRuntime\DTO
+final class MessagesByMsgIdResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'pinLength' => [

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783cc
  *
  * Primary contact details.
  */
-final class PublicContact extends \Dmorenof\SdkRuntime\DTO
+final class PublicContact extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'email',

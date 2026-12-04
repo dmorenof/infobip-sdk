@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a
 /**
  * Message result as cc
  */
-final class MessageResultCc extends \Dmorenof\SdkRuntime\DTO
+final class MessageResultCc extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The message destination address.

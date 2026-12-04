@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328
  *
  * End user location information.
  */
-final class LocationInfo extends \Dmorenof\SdkRuntime\DTO
+final class LocationInfo extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',

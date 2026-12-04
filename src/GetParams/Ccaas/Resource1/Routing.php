@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Ccaas\Resource1;
 
-final class Routing extends \Dmorenof\SdkRuntime\DTO
+final class Routing extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Requests;
 
-final class TemplateBodyRequest extends \Dmorenof\SdkRuntime\DTO
+final class TemplateBodyRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'emailTemplateId',

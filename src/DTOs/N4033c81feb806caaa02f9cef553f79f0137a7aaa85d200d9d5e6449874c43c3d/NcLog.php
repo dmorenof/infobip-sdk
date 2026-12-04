@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N4033c81feb806caaa02f9cef553f79f0137a7aaa85d200d9d5e64
  *
  * Collection of logs.
  */
-final class NcLog extends \Dmorenof\SdkRuntime\DTO
+final class NcLog extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID that uniquely identifies the request.

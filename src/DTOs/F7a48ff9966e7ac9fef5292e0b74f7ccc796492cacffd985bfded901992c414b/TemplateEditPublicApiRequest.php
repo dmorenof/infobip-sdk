@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded9
 /**
  * TemplateEditRequest
  */
-final class TemplateEditPublicApiRequest extends \Dmorenof\SdkRuntime\DTO
+final class TemplateEditPublicApiRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Category of the template. Approved template category cannot be edited.

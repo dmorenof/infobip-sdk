@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82
  *
  * Voice setup on the `WHATSAPP` channel, addressing the inbound action on the number's WhatsApp Voice capability.
  */
-final class WhatsappChannelSetup extends \Dmorenof\SdkRuntime\DTO
+final class WhatsappChannelSetup extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\WhatsappVoiceActionDetails $action;
     /**

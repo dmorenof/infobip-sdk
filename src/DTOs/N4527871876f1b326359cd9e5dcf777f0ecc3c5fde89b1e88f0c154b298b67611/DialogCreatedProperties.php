@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c15
  *
  * Properties of the event that provide created `Dialog` object.
  */
-final class DialogCreatedProperties extends \Dmorenof\SdkRuntime\DTO
+final class DialogCreatedProperties extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Base URL of API which you should invoke for all actions related to the dialog.

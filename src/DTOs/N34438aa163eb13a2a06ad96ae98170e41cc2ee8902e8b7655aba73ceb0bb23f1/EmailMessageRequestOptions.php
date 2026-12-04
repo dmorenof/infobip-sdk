@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba7
  *
  * Options applicable to all messages in the request.
  */
-final class EmailMessageRequestOptions extends \Dmorenof\SdkRuntime\DTO
+final class EmailMessageRequestOptions extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Enums\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\ClientPriority $clientPriority;
     public \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\EmailRequestSchedulingSettings $schedule;

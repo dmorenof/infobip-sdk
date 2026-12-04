@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f
 /**
  * EmailTemplatePreviewRequest
  */
-final class EmailTemplatePreviewRequest extends \Dmorenof\SdkRuntime\DTO
+final class EmailTemplatePreviewRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * A map of placeholder names and their replacement values.

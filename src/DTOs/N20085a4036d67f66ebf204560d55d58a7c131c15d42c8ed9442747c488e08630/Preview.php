@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed944274
  *
  * Allows for previewing the original message content once additional language configuration has been applied to it.
  */
-final class Preview extends \Dmorenof\SdkRuntime\DTO
+final class Preview extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'charactersRemaining' => [

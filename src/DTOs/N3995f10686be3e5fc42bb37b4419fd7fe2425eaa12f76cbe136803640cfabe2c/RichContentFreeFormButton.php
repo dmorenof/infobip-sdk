@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe13680
  *
  * `BUSINESS_FORM` button must be registered before using.
  */
-class RichContentFreeFormButton extends \Dmorenof\SdkRuntime\DTO
+class RichContentFreeFormButton extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'type';

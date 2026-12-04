@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\C33580c9fc909cbe636f10f5fddd71adf658d961011f6b0e7df8bb
 /**
  * List of query results for attributes provided on number intelligence query request.
  */
-final class NiAttributesDTO extends \Dmorenof\SdkRuntime\DTO
+final class NiAttributesDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Object representing if national identity number and MSISDN matches.

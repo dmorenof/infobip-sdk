@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31
  * AddTagToConversationApiRequest
  * Example: {"tagName":"Tag Name"}
  */
-final class AddTagToConversationApiRequest extends \Dmorenof\SdkRuntime\DTO
+final class AddTagToConversationApiRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'tagName',

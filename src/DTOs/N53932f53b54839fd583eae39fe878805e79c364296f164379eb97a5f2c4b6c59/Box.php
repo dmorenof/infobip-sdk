@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97
  *
  * Footer box of the bubble.
  */
-final class Box extends \Dmorenof\SdkRuntime\DTO
+final class Box extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'contents',
@@ -128,7 +128,7 @@ final class Box extends \Dmorenof\SdkRuntime\DTO
             'backgroundColor' => is_string($value) ? $this->backgroundColor = $value : parent::assignMember($name, $value),
             'borderColor' => is_string($value) ? $this->borderColor = $value : parent::assignMember($name, $value),
             'borderWidth' => is_string($value) ? $this->borderWidth = \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\BorderWidth::from($value) : parent::assignMember($name, $value),
-            'contents' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contents = new \InfobipSDK\Collections\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Box\ContentsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Component::class)) : parent::assignMember($name, $value),
+            'contents' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contents = new \InfobipSDK\Collections\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Box\ContentsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Component::class)) : parent::assignMember($name, $value),
             'cornerRadius' => is_string($value) ? $this->cornerRadius = \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Spacing::from($value) : parent::assignMember($name, $value),
             'flex' => is_int($value) ? $this->flex = $value : parent::assignMember($name, $value),
             'height' => is_string($value) ? $this->height = $value : parent::assignMember($name, $value),

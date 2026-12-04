@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * List of destinations. First destination in the list is the first one to be executed. Subsequent destinations are executed only if the previous one fails.
  */
-class Destination extends \Dmorenof\SdkRuntime\DTO
+class Destination extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

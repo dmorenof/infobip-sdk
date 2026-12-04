@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341
 /**
  * AppleMfbInboundTypingIndicatorContent
  */
-final class AppleMfbInboundTypingIndicatorContent extends \Dmorenof\SdkRuntime\DTO
+final class AppleMfbInboundTypingIndicatorContent extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\Context $context;
     public \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\AppleMfbInboundEventContentType $type;

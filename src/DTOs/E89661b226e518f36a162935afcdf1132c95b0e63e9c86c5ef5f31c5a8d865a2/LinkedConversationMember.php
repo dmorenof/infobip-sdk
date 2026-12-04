@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31
  *
  * A conversation that is linked to another conversation.
  */
-final class LinkedConversationMember extends \Dmorenof\SdkRuntime\DTO
+final class LinkedConversationMember extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the assigned agent.

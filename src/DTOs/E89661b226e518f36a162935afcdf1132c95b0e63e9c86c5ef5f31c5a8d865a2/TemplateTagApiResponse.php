@@ -10,7 +10,7 @@ namespace InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31
  * List of template tags.
  * Example: {"name":"Template tag","createdAt":"2024-01-01T00:00:00.000+00:00","updatedAt":"2024-01-01T00:00:00.000+00:00"}
  */
-final class TemplateTagApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class TemplateTagApiResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Timestamp when template tag was created.

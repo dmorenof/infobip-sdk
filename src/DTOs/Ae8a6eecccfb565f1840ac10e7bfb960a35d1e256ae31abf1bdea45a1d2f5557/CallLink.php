@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Ae8a6eecccfb565f1840ac10e7bfb960a35d1e256ae31abf1bdea4
  *
  * Use the call link feature to enable calls between users that have an Infobip account and users that don't.
  */
-final class CallLink extends \Dmorenof\SdkRuntime\DTO
+final class CallLink extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'destination',

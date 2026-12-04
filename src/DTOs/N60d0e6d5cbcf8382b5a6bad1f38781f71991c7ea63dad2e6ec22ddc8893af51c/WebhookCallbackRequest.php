@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N60d0e6d5cbcf8382b5a6bad1f38781f71991c7ea63dad2e6ec22d
  *
  * Markup language callback request object.
  */
-final class WebhookCallbackRequest extends \Dmorenof\SdkRuntime\DTO
+final class WebhookCallbackRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique identifier of the call.

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00
  *
  * Messenger subscription info.
  */
-final class SubscriptionInfo extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionInfo extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'numSubscribersInvalidEntries' => [

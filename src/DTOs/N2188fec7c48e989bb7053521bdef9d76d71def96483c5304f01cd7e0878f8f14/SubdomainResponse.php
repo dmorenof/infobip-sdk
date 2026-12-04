@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
 /**
  * SubdomainResponse
  */
-final class SubdomainResponse extends \Dmorenof\SdkRuntime\DTO
+final class SubdomainResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $id;
     public string $name;

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97
  *
  * Action triggered when the quick reply item is tapped.
  */
-final class LineQuickReplyAction extends \Dmorenof\SdkRuntime\DTO
+final class LineQuickReplyAction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

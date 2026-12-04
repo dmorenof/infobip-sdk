@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97
  *
  * Optional video played on top of the imagemap.
  */
-final class Video extends \Dmorenof\SdkRuntime\DTO
+final class Video extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'originalContentUrl' => [

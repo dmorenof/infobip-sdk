@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\D1778b306237beb41d9922fd3fd38c085ddcf463c618d1f8ceed14
 /**
  * Content of the event.
  */
-final class ContentDTO extends \Dmorenof\SdkRuntime\DTO
+final class ContentDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array WRITE_ONLY_FIELDS = [
         'description',

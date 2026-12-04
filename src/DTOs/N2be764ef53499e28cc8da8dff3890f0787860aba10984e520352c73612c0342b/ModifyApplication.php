@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c
 /**
  * ModifyApplication
  */
-final class ModifyApplication extends \Dmorenof\SdkRuntime\DTO
+final class ModifyApplication extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'applicationName' => [

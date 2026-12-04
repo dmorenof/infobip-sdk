@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Vocalize\Resource2\Scores;
 
-final class Stats extends \Dmorenof\SdkRuntime\DTO
+final class Stats extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'campaignId',

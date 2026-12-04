@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f662398
  *
  * Response from the markup language callback containing instructions to execute.
  */
-final class WebhookCallbackResponse extends \Dmorenof\SdkRuntime\DTO
+final class WebhookCallbackResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Array of markup language instructions defining the call flow.

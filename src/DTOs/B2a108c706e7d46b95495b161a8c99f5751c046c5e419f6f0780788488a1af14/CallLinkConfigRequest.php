@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f078078
  *
  * Call link configuration.
  */
-final class CallLinkConfigRequest extends \Dmorenof\SdkRuntime\DTO
+final class CallLinkConfigRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

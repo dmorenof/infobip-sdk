@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed944274
  *
  * Sets up [URL shortening](https://www.infobip.com/docs/url-shortening) and tracking feature.
  */
-final class UrlOptions extends \Dmorenof\SdkRuntime\DTO
+final class UrlOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Select a predefined custom domain to use when generating a short URL.

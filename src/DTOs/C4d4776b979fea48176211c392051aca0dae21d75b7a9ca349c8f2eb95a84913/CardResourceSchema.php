@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2
  *
  * Resource object describing the main media of the card.
  */
-final class CardResourceSchema extends \Dmorenof\SdkRuntime\DTO
+final class CardResourceSchema extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'url',

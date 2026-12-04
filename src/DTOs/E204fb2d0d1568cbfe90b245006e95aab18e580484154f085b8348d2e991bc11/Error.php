@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348
  *
  * Indicates whether the error occurred during the query execution.
  */
-final class Error extends \Dmorenof\SdkRuntime\DTO
+final class Error extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'groupId' => [

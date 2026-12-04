@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\GetSenderFlowsResponse;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\InfobipSDK\DTOs\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse> */
-final class FlowsCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\InfobipSDK\DTOs\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse> */
+final class FlowsCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \InfobipSDK\DTOs\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse::class;
 }

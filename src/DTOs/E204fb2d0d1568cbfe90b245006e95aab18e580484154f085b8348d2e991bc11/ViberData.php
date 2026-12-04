@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348
  *
  * Viber-specific data used if the message is sent through a Viber channel. Must be one of: text, image, file, text with button or text with image and button.
  */
-final class ViberData extends \Dmorenof\SdkRuntime\DTO
+final class ViberData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'buttonText' => [

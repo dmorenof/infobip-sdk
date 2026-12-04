@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058
  *
  * List of fields to present if agent input matches condition value.
  */
-final class ConditionalFieldApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class ConditionalFieldApiResponse extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\FieldApiResponse $field;
     /**

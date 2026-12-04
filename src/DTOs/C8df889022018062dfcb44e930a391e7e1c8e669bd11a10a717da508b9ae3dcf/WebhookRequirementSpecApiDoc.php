@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da5
  *
  * Additional requirements for this resource request, on top of the requirements returned by the requirements lookup, for example prefilled documents that need your action. Provide them in `requirements` when updating the resource request.
  */
-final class WebhookRequirementSpecApiDoc extends \Dmorenof\SdkRuntime\DTO
+final class WebhookRequirementSpecApiDoc extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\WebhookAttachmentApiDoc $attachment;
     public \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\Category $category;

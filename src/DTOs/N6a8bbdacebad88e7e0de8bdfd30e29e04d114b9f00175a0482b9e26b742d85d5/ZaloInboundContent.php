@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e
  *
  * Message content.
  */
-class ZaloInboundContent extends \Dmorenof\SdkRuntime\DTO
+class ZaloInboundContent extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'type';

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690
 /**
  * MergePersonV3DocsSchema
  */
-final class MergePersonV3DocsSchema extends \Dmorenof\SdkRuntime\DTO
+final class MergePersonV3DocsSchema extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'address' => [
@@ -223,7 +223,7 @@ final class MergePersonV3DocsSchema extends \Dmorenof\SdkRuntime\DTO
             'address' => is_string($value) ? $this->address = $value : parent::assignMember($name, $value),
             'birthDate' => is_string($value) ? $this->birthDate = $value : parent::assignMember($name, $value),
             'city' => is_string($value) ? $this->city = $value : parent::assignMember($name, $value),
-            'contactInformation' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contactInformation = new \InfobipSDK\Collections\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\MergePersonV3DocsSchema\ContactInformationCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\MergeContactInformationV3DocsSchema::class)) : parent::assignMember($name, $value),
+            'contactInformation' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contactInformation = new \InfobipSDK\Collections\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\MergePersonV3DocsSchema\ContactInformationCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\MergeContactInformationV3DocsSchema::class)) : parent::assignMember($name, $value),
             'country' => is_string($value) ? $this->country = $value : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'createdBy' => is_string($value) ? $this->createdBy = $value : parent::assignMember($name, $value),

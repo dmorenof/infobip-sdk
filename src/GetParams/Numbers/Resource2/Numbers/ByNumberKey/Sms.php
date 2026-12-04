@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Numbers\Resource2\Numbers\ByNumberKey;
 
-final class Sms extends \Dmorenof\SdkRuntime\DTO
+final class Sms extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Responses\People\Resource2\Companies\Patch;
 
-final class Resource2CompaniesResponse extends \Dmorenof\SdkRuntime\DTO
+final class Resource2CompaniesResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

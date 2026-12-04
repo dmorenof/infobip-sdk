@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Sending rate defined in number of messages sent per second, minute, hour or day. You may wish to use this to allow your systems or agents to handle large amounts of incoming traffic. Not setting a send speed limit can overwhelm your resources with incoming traffic. If this parameter is defined, _validityPeriod_ is ignored.
  */
-final class SendingSpeed extends \Dmorenof\SdkRuntime\DTO
+final class SendingSpeed extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'speed' => [

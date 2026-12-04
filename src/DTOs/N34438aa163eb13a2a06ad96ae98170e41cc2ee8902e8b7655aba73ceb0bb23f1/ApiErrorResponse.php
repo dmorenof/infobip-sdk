@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba7
 /**
  * ApiErrorResponse
  */
-final class ApiErrorResponse extends \Dmorenof\SdkRuntime\DTO
+final class ApiErrorResponse extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\Api\RequestError $requestError;
 

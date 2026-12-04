@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daa
 /**
  * Data specified in this object will be applied to the target person upon personalization
  */
-final class AttributesDTO extends \Dmorenof\SdkRuntime\DTO
+final class AttributesDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'tags' => [

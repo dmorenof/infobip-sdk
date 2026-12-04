@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348
  *
  * Specific parameters required for sending SMS to phone numbers registered in Korea.
  */
-final class KoreaOptions extends \Dmorenof\SdkRuntime\DTO
+final class KoreaOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'title' => [

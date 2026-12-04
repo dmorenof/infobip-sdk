@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b9
 /**
  * ErrorDetailsItemResponse
  */
-final class ErrorDetailsItemResponse extends \Dmorenof\SdkRuntime\DTO
+final class ErrorDetailsItemResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'message',

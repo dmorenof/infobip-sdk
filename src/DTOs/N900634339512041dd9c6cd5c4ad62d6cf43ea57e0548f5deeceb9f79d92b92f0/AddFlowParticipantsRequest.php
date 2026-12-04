@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9
  *
  * Request to add given participants to the Flow campaign.
  */
-final class AddFlowParticipantsRequest extends \Dmorenof\SdkRuntime\DTO
+final class AddFlowParticipantsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'participants',
@@ -56,7 +56,7 @@ final class AddFlowParticipantsRequest extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'callbackData' => $value === null || is_string($value) ? $this->callbackData = $value : parent::assignMember($name, $value),
             'notifyUrl' => $value === null || is_string($value) ? $this->notifyUrl = $value : parent::assignMember($name, $value),
-            'participants' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->participants = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\AddFlowParticipantsRequest\ParticipantsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\FlowParticipant::class)) : parent::assignMember($name, $value),
+            'participants' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->participants = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\AddFlowParticipantsRequest\ParticipantsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\FlowParticipant::class)) : parent::assignMember($name, $value),
             'skipMergeDuplicates' => $value === null || is_bool($value) ? $this->skipMergeDuplicates = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

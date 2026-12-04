@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Messages\Post;
 
-final class ByAppIdMessagesResponse extends \Dmorenof\SdkRuntime\DTO
+final class ByAppIdMessagesResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'pinLength' => [

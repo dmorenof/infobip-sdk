@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa
  *
  * Template body.
  */
-final class AuthenticationBodyApiData extends \Dmorenof\SdkRuntime\DTO
+final class AuthenticationBodyApiData extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Set to true if you want the template to include the string, "For your security, do not share this code." Set to false to exclude the string.

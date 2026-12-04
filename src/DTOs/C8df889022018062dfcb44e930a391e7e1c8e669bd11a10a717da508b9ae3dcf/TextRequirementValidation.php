@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da5
  *
  * Validation rules.
  */
-final class TextRequirementValidation extends \Dmorenof\SdkRuntime\DTO
+final class TextRequirementValidation extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'maxLength' => [

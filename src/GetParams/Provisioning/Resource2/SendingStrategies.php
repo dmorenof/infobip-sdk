@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Provisioning\Resource2;
 
-final class SendingStrategies extends \Dmorenof\SdkRuntime\DTO
+final class SendingStrategies extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

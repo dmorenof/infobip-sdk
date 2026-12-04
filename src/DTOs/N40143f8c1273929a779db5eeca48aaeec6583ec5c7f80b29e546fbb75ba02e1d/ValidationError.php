@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N40143f8c1273929a779db5eeca48aaeec6583ec5c7f80b29e546f
 /**
  * ValidationError
  */
-final class ValidationError extends \Dmorenof\SdkRuntime\DTO
+final class ValidationError extends \SDKGenerator\Runtime\DTO
 {
     public ?string $error;
     public ?string $fieldName;

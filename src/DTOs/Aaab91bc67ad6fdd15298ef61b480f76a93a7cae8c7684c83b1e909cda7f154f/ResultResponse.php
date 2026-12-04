@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Aaab91bc67ad6fdd15298ef61b480f76a93a7cae8c7684c83b1e90
  *
  * Advanced silent mobile verification request result
  */
-final class ResultResponse extends \Dmorenof\SdkRuntime\DTO
+final class ResultResponse extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N4503c9be2d8553d1e8648e283b9ba9017ae14f51177b500d7b5df7dc4842e4d2\ErrorInfoResponse $error;
     /**

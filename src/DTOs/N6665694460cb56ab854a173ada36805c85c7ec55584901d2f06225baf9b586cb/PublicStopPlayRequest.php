@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N6665694460cb56ab854a173ada36805c85c7ec55584901d2f0622
 /**
  * PublicStopPlayRequest
  */
-final class PublicStopPlayRequest extends \Dmorenof\SdkRuntime\DTO
+final class PublicStopPlayRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Optional parameter to update a call's custom data.

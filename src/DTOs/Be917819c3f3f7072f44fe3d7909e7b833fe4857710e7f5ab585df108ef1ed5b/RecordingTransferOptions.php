@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Be917819c3f3f7072f44fe3d7909e7b833fe4857710e7f5ab585df
  *
  * Options that control how call recording should behave after the application transfer.
  */
-final class RecordingTransferOptions extends \Dmorenof\SdkRuntime\DTO
+final class RecordingTransferOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Continue recording on the transferred call.

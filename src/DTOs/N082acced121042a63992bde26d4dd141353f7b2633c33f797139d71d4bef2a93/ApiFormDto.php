@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d
 /**
  * ApiFormDto
  */
-final class ApiFormDto extends \Dmorenof\SdkRuntime\DTO
+final class ApiFormDto extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'elements',
@@ -53,7 +53,7 @@ final class ApiFormDto extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'actionAfterSubmission' => $value instanceof \stdClass ? $this->actionAfterSubmission = new \InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\ActionAfterSubmission($value) : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
-            'elements' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->elements = new \InfobipSDK\Collections\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\ApiFormDto\ElementsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\FormElementDto::class)) : parent::assignMember($name, $value),
+            'elements' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->elements = new \InfobipSDK\Collections\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\ApiFormDto\ElementsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\FormElementDto::class)) : parent::assignMember($name, $value),
             'formStatus' => is_string($value) ? $this->formStatus = \InfobipSDK\Enums\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\FormStatus::from($value) : parent::assignMember($name, $value),
             'formType' => is_string($value) ? $this->formType = \InfobipSDK\Enums\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\FormType::from($value) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),

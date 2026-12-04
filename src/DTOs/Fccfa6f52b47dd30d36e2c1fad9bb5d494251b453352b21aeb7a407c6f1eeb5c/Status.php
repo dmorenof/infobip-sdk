@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Fccfa6f52b47dd30d36e2c1fad9bb5d494251b453352b21aeb7a40
  *
  * Indicates whether the message is successfully sent, not sent, delivered, not delivered, waiting for delivery or any other possible status.
  */
-final class Status extends \Dmorenof\SdkRuntime\DTO
+final class Status extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'groupId' => [

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487
 /**
  * Originally requested time period referenced in the response.
  */
-final class RequestedPeriodDTO extends \Dmorenof\SdkRuntime\DTO
+final class RequestedPeriodDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'sentSince',

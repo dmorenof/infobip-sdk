@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N5e0af18dea7a9fe7fc7475b275c0dd721ec8be9556c5d111334ce
 /**
  * EndTagResponse
  */
-final class EndTagResponse extends \Dmorenof\SdkRuntime\DTO
+final class EndTagResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Process key assigned to account ID.

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690
  *
  * List of matches.
  */
-final class MatchAmgModel extends \Dmorenof\SdkRuntime\DTO
+final class MatchAmgModel extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'identifier',

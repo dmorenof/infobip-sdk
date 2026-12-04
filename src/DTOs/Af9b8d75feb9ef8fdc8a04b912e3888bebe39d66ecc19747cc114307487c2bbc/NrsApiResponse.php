@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Af9b8d75feb9ef8fdc8a04b912e3888bebe39d66ecc19747cc1143
  *
  * Number Risk Score success response object
  */
-final class NrsApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class NrsApiResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'requestId',

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81
 /**
  * ViberBotOpenUrlSettings
  */
-final class ViberBotOpenUrlSettings extends \Dmorenof\SdkRuntime\DTO
+final class ViberBotOpenUrlSettings extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'actionPredefinedUrl' => [

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
 /**
  * RecordOptions
  */
-final class RecordOptions extends \Dmorenof\SdkRuntime\DTO
+final class RecordOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'maxSilence' => [

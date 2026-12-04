@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Carousel cards.
  */
-final class MessagesApiMessageCarouselCard extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiMessageCarouselCard extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'body',

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31
 /**
  * ConversationRoutingResultApiResponse
  */
-final class ConversationRoutingResultApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class ConversationRoutingResultApiResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Conversation Id.

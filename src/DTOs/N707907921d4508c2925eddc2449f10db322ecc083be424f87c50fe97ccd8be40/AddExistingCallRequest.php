@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N707907921d4508c2925eddc2449f10db322ecc083be424f87c50f
 /**
  * AddExistingCallRequest
  */
-final class AddExistingCallRequest extends \Dmorenof\SdkRuntime\DTO
+final class AddExistingCallRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates whether to add an existing call on early media. Otherwise, the call will be added after being established. This field is applicable for `OUTBOUND` calls only. Cannot be `true` when `ringbackGeneration` is enabled.

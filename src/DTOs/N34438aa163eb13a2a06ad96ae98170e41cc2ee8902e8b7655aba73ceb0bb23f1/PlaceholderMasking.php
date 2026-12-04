@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba7
  *
  * Options to full or partially mask placeholders.
  */
-final class PlaceholderMasking extends \Dmorenof\SdkRuntime\DTO
+final class PlaceholderMasking extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

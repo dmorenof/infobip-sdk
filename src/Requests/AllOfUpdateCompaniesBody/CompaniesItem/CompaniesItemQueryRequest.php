@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Requests\AllOfUpdateCompaniesBody\CompaniesItem;
 
-final class CompaniesItemQueryRequest extends \Dmorenof\SdkRuntime\DTO
+final class CompaniesItemQueryRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Company domain

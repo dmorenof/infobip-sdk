@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
 /**
  * UpdateScenarioResponse
  */
-final class UpdateScenarioResponse extends \Dmorenof\SdkRuntime\DTO
+final class UpdateScenarioResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Creation timestamp.

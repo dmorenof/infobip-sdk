@@ -98,7 +98,7 @@ final class LineOaInboundThingsEventContent extends \InfobipSDK\DTOs\N53932f53b5
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'actionResults' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->actionResults = new \InfobipSDK\Collections\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\LineOaInboundThingsEventContent\ActionResultsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\ActionResult::class)) : parent::assignMember($name, $value),
+            'actionResults' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->actionResults = new \InfobipSDK\Collections\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\LineOaInboundThingsEventContent\ActionResultsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\ActionResult::class)) : parent::assignMember($name, $value),
             'bleNotificationPayload' => is_string($value) ? $this->bleNotificationPayload = $value : parent::assignMember($name, $value),
             'deviceId' => is_string($value) ? $this->deviceId = $value : parent::assignMember($name, $value),
             'endTime' => is_int($value) ? $this->endTime = $value : parent::assignMember($name, $value),

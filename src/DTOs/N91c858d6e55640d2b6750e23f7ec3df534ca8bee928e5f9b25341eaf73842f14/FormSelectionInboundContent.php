@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341
  *
  * Forms containing user responses.
  */
-class FormSelectionInboundContent extends \Dmorenof\SdkRuntime\DTO
+class FormSelectionInboundContent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

@@ -10,7 +10,7 @@ namespace InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82
  * Forwarding MO action.
  * Example: {"type":"HTTP_FORWARD","url":"https://example.com","format":"MO_OTT_MSISDN"}
  */
-class ZaloFollowerMoActionDocs extends \Dmorenof\SdkRuntime\DTO
+class ZaloFollowerMoActionDocs extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoActionType $type;
 

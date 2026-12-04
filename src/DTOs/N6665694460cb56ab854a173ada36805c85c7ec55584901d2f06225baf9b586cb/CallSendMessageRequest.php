@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N6665694460cb56ab854a173ada36805c85c7ec55584901d2f0622
 /**
  * CallSendMessageRequest
  */
-final class CallSendMessageRequest extends \Dmorenof\SdkRuntime\DTO
+final class CallSendMessageRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'message',

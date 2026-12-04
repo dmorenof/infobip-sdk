@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920
  *
  * Application and Entity pair to match. You can set the rule to match only Application or only Entity if necessary, omitting the other item.
  */
-final class ApplicationEntityPair extends \Dmorenof\SdkRuntime\DTO
+final class ApplicationEntityPair extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'applicationId' => [

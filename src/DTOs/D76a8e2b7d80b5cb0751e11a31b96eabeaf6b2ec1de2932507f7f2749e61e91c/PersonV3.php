@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2
  *
  * The list of the results for this page.
  */
-final class PersonV3 extends \Dmorenof\SdkRuntime\DTO
+final class PersonV3 extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'address' => [
@@ -226,7 +226,7 @@ final class PersonV3 extends \Dmorenof\SdkRuntime\DTO
             'address' => is_string($value) ? $this->address = $value : parent::assignMember($name, $value),
             'birthDate' => is_string($value) ? $this->birthDate = $value : parent::assignMember($name, $value),
             'city' => is_string($value) ? $this->city = $value : parent::assignMember($name, $value),
-            'contactInformation' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contactInformation = new \InfobipSDK\Collections\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\PersonV3\ContactInformationCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\ContactInformationV3::class)) : parent::assignMember($name, $value),
+            'contactInformation' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contactInformation = new \InfobipSDK\Collections\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\PersonV3\ContactInformationCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\ContactInformationV3::class)) : parent::assignMember($name, $value),
             'country' => is_string($value) ? $this->country = $value : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'createdBy' => is_string($value) ? $this->createdBy = $value : parent::assignMember($name, $value),

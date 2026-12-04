@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920
 /**
  * Event with format
  */
-final class FormatAwareMobileIdentityEvents extends \Dmorenof\SdkRuntime\DTO
+final class FormatAwareMobileIdentityEvents extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'event',

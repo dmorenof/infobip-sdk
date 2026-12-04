@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Dial to Conversations action performs a call redirection to the [Infobip Conversations platform](https://www.infobip.com/docs/conversations), joining the user’s call with an agent. Dial to Conversations must be the last action.
  */
-final class DialToConversations extends \Dmorenof\SdkRuntime\DTO
+final class DialToConversations extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'dialToConversations',

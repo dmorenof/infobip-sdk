@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\A012797e45a148c14a09b350fd3670874eb3f365931c630a0c2efc
 /**
  * TokenResponseModel
  */
-final class TokenResponseModel extends \Dmorenof\SdkRuntime\DTO
+final class TokenResponseModel extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Time point until which token is valid. The default value is 8h. If it expires, the user must be provided with the new valid token in order to continue using Infobip WebRTC platform. There is no notification about token expiry, you must track that by yourself.

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e1
 /**
  * UploadResponse
  */
-final class UploadResponse extends \Dmorenof\SdkRuntime\DTO
+final class UploadResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Id of the uploaded audio file.

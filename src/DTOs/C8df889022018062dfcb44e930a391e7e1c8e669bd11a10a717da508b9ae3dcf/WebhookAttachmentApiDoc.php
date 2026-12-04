@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da5
  *
  * Attachment. Present only for the DOCUMENT requirement type.
  */
-final class WebhookAttachmentApiDoc extends \Dmorenof\SdkRuntime\DTO
+final class WebhookAttachmentApiDoc extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID of the document.

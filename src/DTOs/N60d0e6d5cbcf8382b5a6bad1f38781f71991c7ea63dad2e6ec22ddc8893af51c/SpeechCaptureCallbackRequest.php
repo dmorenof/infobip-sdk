@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N60d0e6d5cbcf8382b5a6bad1f38781f71991c7ea63dad2e6ec22d
  *
  * Markup Language speechCapture callback request object. Sent to the callback URL configured on the SpeechCapture instruction. Extends the instructions callback payload with the speech capture result.
  */
-final class SpeechCaptureCallbackRequest extends \Dmorenof\SdkRuntime\DTO
+final class SpeechCaptureCallbackRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique identifier of the call.

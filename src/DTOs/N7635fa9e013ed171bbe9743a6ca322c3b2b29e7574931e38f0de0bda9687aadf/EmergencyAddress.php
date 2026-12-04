@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0
 /**
  * EmergencyAddress
  */
-final class EmergencyAddress extends \Dmorenof\SdkRuntime\DTO
+final class EmergencyAddress extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address',

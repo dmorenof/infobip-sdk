@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331
  *
  * Component that lays out other components horizontally, vertically or along a baseline.
  */
-final class Box extends \Dmorenof\SdkRuntime\DTO
+final class Box extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'layout',
@@ -116,7 +116,7 @@ final class Box extends \Dmorenof\SdkRuntime\DTO
             'backgroundColor' => is_string($value) ? $this->backgroundColor = $value : parent::assignMember($name, $value),
             'borderColor' => is_string($value) ? $this->borderColor = $value : parent::assignMember($name, $value),
             'borderWidth' => is_string($value) ? $this->borderWidth = $value : parent::assignMember($name, $value),
-            'contents' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contents = new \InfobipSDK\Collections\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Box\ContentsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Component::class)) : parent::assignMember($name, $value),
+            'contents' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contents = new \InfobipSDK\Collections\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Box\ContentsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Component::class)) : parent::assignMember($name, $value),
             'cornerRadius' => is_string($value) ? $this->cornerRadius = $value : parent::assignMember($name, $value),
             'flex' => is_int($value) ? $this->flex = $value : parent::assignMember($name, $value),
             'height' => is_string($value) ? $this->height = $value : parent::assignMember($name, $value),

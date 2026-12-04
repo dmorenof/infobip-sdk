@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PostParams\Calls\Resource1\Recordings\Conferences\ByConferenceId;
 
-final class Compose extends \Dmorenof\SdkRuntime\DTO
+final class Compose extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

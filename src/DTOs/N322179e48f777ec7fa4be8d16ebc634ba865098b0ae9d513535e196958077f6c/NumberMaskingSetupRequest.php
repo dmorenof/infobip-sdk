@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e1
 /**
  * NumberMaskingSetupRequest
  */
-final class NumberMaskingSetupRequest extends \Dmorenof\SdkRuntime\DTO
+final class NumberMaskingSetupRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'callbackUrl',

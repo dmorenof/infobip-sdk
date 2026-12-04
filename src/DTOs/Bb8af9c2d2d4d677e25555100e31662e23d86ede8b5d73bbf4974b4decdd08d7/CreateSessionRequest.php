@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b
 /**
  * CreateSessionRequest
  */
-final class CreateSessionRequest extends \Dmorenof\SdkRuntime\DTO
+final class CreateSessionRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'password',

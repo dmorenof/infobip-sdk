@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270
  *
  * Information about the user that triggered the event.
  */
-final class InvokerInfo extends \Dmorenof\SdkRuntime\DTO
+final class InvokerInfo extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Email address of the invoker.

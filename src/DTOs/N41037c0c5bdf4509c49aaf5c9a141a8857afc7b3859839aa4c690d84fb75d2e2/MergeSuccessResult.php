@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690
  *
  * Successful result for a person merge operation.
  */
-final class MergeSuccessResult extends \Dmorenof\SdkRuntime\DTO
+final class MergeSuccessResult extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

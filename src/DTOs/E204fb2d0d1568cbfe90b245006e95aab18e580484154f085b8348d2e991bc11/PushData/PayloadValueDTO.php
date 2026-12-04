@@ -4,6 +4,6 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\PushData;
 
-final class PayloadValueDTO extends \Dmorenof\SdkRuntime\DTO
+final class PayloadValueDTO extends \SDKGenerator\Runtime\DTO
 {
 }

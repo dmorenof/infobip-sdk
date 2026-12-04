@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2
  *
  * Terms and conditions associated with the sender.
  */
-final class TermsWebAddress extends \Dmorenof\SdkRuntime\DTO
+final class TermsWebAddress extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'url',

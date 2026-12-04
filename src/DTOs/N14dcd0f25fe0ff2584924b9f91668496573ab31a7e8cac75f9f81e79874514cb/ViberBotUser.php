@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81
 /**
  * ViberBotUser
  */
-final class ViberBotUser extends \Dmorenof\SdkRuntime\DTO
+final class ViberBotUser extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The maximal Viber version that is supported by all of the user’s devices

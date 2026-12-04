@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N8a2ea8872469b182f7474a94d4bf931da42a6e2a1d1ba07898b1b
  *
  * Contact information. Exists in case of WhatsApp Message.
  */
-final class Contact extends \Dmorenof\SdkRuntime\DTO
+final class Contact extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Contact name.

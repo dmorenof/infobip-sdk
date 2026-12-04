@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487
 /**
  * QueryAggregateDataResult
  */
-final class QueryAggregateDataResult extends \Dmorenof\SdkRuntime\DTO
+final class QueryAggregateDataResult extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'requestId',

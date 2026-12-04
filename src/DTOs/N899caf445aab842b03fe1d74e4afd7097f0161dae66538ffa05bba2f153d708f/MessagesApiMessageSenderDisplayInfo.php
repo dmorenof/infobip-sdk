@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Sender display info (name and avatar). Used only for Viber Bot messages.
  */
-final class MessagesApiMessageSenderDisplayInfo extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiMessageSenderDisplayInfo extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'avatarUrl' => [

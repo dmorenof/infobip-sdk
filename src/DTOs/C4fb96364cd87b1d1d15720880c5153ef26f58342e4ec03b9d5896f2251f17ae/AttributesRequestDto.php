@@ -12,7 +12,7 @@ namespace InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896
  * In some cases where attribute value has no parameters it <strong>NEEDS TO BE</strong> an empty object.
  * Example: {"simSwap":{"period":24},"nationalIdentityNumber":{"nationalId":"123.456.789-10"}}
  */
-final class AttributesRequestDto extends \Dmorenof\SdkRuntime\DTO
+final class AttributesRequestDto extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\DeviceLocationRequestDto $deviceLocation;
     public \InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\NationalIdentityNumberDto $nationalIdentityNumber;

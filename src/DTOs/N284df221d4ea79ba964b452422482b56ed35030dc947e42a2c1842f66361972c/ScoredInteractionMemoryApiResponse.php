@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c184
  *
  * An interaction memory with its relevance score.
  */
-final class ScoredInteractionMemoryApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class ScoredInteractionMemoryApiResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'memory',

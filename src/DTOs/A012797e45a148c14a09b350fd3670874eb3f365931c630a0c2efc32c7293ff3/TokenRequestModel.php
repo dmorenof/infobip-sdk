@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\A012797e45a148c14a09b350fd3670874eb3f365931c630a0c2efc
 /**
  * TokenRequestModel
  */
-final class TokenRequestModel extends \Dmorenof\SdkRuntime\DTO
+final class TokenRequestModel extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'identity',

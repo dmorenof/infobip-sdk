@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a714
  *
  * The sync response from the RCS capability checker for the specified phone numbers. Represents the current status of the requests.
  */
-final class CapabilityCheckRequestState extends \Dmorenof\SdkRuntime\DTO
+final class CapabilityCheckRequestState extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'messageId',

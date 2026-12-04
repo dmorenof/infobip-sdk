@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c25
  *
  * Use case dependent parameters for sending SMS to phone numbers registered in South Korea.
  */
-final class SouthKoreaOptions extends \Dmorenof\SdkRuntime\DTO
+final class SouthKoreaOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'resellerCode' => [

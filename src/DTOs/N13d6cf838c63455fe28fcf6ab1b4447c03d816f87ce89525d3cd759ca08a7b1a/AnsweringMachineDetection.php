@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * This action detects answering machines at the beginning of a call. It allows for detailed configuration of actions to be executed at various stages of the detection process.
  */
-final class AnsweringMachineDetection extends \Dmorenof\SdkRuntime\DTO
+final class AnsweringMachineDetection extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'answeringMachineDetection',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N747c7e4c0b03b254cdcbef02225bbd858a3bba6d956caa5ac2689
  *
  * Template buttons, in the order the template declares them. A template can declare at most three. Buttons are rendered even when left out, so set this only to fill in a URL suffix or a payload.
  */
-class UtilityButtonParameter extends \Dmorenof\SdkRuntime\DTO
+class UtilityButtonParameter extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

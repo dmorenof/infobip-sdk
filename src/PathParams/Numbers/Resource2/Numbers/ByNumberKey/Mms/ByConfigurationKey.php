@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Numbers\Resource2\Numbers\ByNumberKey\Mms;
 
-final class ByConfigurationKey extends \Dmorenof\SdkRuntime\DTO
+final class ByConfigurationKey extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'configurationKey',

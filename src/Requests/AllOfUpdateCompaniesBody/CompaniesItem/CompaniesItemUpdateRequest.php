@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Requests\AllOfUpdateCompaniesBody\CompaniesItem;
 
-final class CompaniesItemUpdateRequest extends \Dmorenof\SdkRuntime\DTO
+final class CompaniesItemUpdateRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

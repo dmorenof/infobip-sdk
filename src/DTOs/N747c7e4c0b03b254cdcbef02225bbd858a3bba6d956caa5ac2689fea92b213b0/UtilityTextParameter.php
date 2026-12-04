@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N747c7e4c0b03b254cdcbef02225bbd858a3bba6d956caa5ac2689
  *
  * Values for the placeholders in the template body. Each value names the placeholder it fills. May be empty when the body has no placeholders.
  */
-final class UtilityTextParameter extends \Dmorenof\SdkRuntime\DTO
+final class UtilityTextParameter extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'parameterName',

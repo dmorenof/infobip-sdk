@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Voice\Ivr\Resource1;
 
-final class Uploads extends \Dmorenof\SdkRuntime\DTO
+final class Uploads extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

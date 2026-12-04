@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N6423f137d264daaaab4ca521d6dfeb19cab29b6b25c3d2da0c1c3
  *
  * SIP trunk status request.
  */
-final class SipTrunkStatusRequest extends \Dmorenof\SdkRuntime\DTO
+final class SipTrunkStatusRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'adminStatus',

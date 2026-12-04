@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N8bb20f43a591755a249613f66cc72e7e0fcc9b313d81a59f9ca0e
  *
  * Message options.
  */
-final class DefaultMessageOptions extends \Dmorenof\SdkRuntime\DTO
+final class DefaultMessageOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'campaignReferenceId' => [

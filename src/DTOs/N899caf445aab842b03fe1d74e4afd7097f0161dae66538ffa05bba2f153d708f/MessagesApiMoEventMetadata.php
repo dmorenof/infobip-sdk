@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Additional information associated with the message
  */
-final class MessagesApiMoEventMetadata extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiMoEventMetadata extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Correlation data included in the outbound message. Auto-generated if not set explicitly.

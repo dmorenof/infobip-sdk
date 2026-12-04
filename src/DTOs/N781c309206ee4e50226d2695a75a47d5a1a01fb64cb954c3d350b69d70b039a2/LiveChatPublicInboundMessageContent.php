@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b
 /**
  * LiveChatPublicInboundMessageContent
  */
-class LiveChatPublicInboundMessageContent extends \Dmorenof\SdkRuntime\DTO
+class LiveChatPublicInboundMessageContent extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'type';

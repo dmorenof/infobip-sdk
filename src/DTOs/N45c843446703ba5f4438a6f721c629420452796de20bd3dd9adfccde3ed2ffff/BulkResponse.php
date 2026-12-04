@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfc
  *
  * Validations response
  */
-final class BulkResponse extends \Dmorenof\SdkRuntime\DTO
+final class BulkResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'validationRequestId',

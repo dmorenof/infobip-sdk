@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97
  *
  * External link shown after the video finishes playing.
  */
-final class ExternalLink extends \Dmorenof\SdkRuntime\DTO
+final class ExternalLink extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'label' => [

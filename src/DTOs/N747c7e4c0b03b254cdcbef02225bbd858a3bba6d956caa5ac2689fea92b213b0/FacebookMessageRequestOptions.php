@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N747c7e4c0b03b254cdcbef02225bbd858a3bba6d956caa5ac2689
  *
  * Options applicable to all messages in the request.
  */
-final class FacebookMessageRequestOptions extends \Dmorenof\SdkRuntime\DTO
+final class FacebookMessageRequestOptions extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N747c7e4c0b03b254cdcbef02225bbd858a3bba6d956caa5ac2689fea92b213b0\RequestSchedulingSettings $schedule;
 

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82
  *
  * Voice setup on a number. `channel` selects which channel the setup applies to and which action types are available.
  */
-final class ChannelVoiceSetup extends \Dmorenof\SdkRuntime\DTO
+final class ChannelVoiceSetup extends \SDKGenerator\Runtime\DTO
 {
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;

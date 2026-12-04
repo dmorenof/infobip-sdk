@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N033803db88cada38464c4e86c919c67cee20aa369072ec632b1c6
  *
  * Product information included in the incoming message.
  */
-final class ReferredProduct extends \Dmorenof\SdkRuntime\DTO
+final class ReferredProduct extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'catalogId' => [

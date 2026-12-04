@@ -10,7 +10,7 @@ namespace InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a80
  * Request to add trusted phone numbers to a blocking configuration.
  * Example: {"phoneNumbers":["385991234567","385991234568"]}
  */
-final class AddTrustedNumbersRequest extends \Dmorenof\SdkRuntime\DTO
+final class AddTrustedNumbersRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'phoneNumbers',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Omni\Resource1;
 
-final class Scenarios extends \Dmorenof\SdkRuntime\DTO
+final class Scenarios extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Set of alignment options for the Card.
  */
-final class MessagesApiMessageCardOptions extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiMessageCardOptions extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageCardOptionsAlignmentEnum $alignment;
     public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageCardOptionsHeightEnum $height;

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N0797f98960a9d1f4df946ffe53c3c4e3e5cdc1dc56732cd123c79
 /**
  * IamCustomAttribute
  */
-final class IamCustomAttribute extends \Dmorenof\SdkRuntime\DTO
+final class IamCustomAttribute extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

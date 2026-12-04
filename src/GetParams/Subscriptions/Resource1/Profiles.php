@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Subscriptions\Resource1;
 
-final class Profiles extends \Dmorenof\SdkRuntime\DTO
+final class Profiles extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

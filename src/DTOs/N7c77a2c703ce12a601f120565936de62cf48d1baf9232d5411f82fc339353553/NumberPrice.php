@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82
  *
  * The price object indicating pricing details for the number.
  */
-final class NumberPrice extends \Dmorenof\SdkRuntime\DTO
+final class NumberPrice extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Currency of the number's fees.

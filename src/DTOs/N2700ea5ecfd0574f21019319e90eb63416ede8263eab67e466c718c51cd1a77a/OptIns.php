@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
 /**
  * OptIns
  */
-final class OptIns extends \Dmorenof\SdkRuntime\DTO
+final class OptIns extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\InteractiveVoiceResponseOptIn $interactiveVoiceResponse;
     public \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\KeywordOptIn $keyword;

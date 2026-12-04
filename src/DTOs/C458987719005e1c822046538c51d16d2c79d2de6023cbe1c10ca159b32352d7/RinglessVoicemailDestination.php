@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca1
  *
  * Recipient phone number.
  */
-final class RinglessVoicemailDestination extends \Dmorenof\SdkRuntime\DTO
+final class RinglessVoicemailDestination extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'to',

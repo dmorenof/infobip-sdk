@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348
  *
  * Line-specific data used if the message is sent through a Line channel.
  */
-final class LineData extends \Dmorenof\SdkRuntime\DTO
+final class LineData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'validityPeriod' => [

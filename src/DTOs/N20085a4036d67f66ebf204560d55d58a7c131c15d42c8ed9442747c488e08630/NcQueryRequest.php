@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed944274
 /**
  * NcQueryRequest
  */
-final class NcQueryRequest extends \Dmorenof\SdkRuntime\DTO
+final class NcQueryRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'to',

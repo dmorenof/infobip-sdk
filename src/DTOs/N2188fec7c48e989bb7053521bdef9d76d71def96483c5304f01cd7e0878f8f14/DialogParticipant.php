@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
 /**
  * DialogParticipant
  */
-final class DialogParticipant extends \Dmorenof\SdkRuntime\DTO
+final class DialogParticipant extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'state',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Responses\Errors\Camara\Location\V0\Verify;
 
-final class PostStatus303Response extends \Dmorenof\SdkRuntime\DTO
+final class PostStatus303Response extends \SDKGenerator\Runtime\DTO
 {
     /**
      * URL to redirect user for consent. A blank/empty consentUrl means the consent form has already been delivered to the end user through another channel (e.g. SMS or the MNO app), so no redirect URL is provided.

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N999e23a63911c41e6f288f288564c4bc2e6a35a6f2a9edba53eca
  *
  * Delivery information about the bulk sending of messages.
  */
-final class DeliveryInfo extends \Dmorenof\SdkRuntime\DTO
+final class DeliveryInfo extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'rate',

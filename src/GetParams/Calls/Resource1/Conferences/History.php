@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Calls\Resource1\Conferences;
 
-final class History extends \Dmorenof\SdkRuntime\DTO
+final class History extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058
 /**
  * Pagination
  */
-final class Pagination extends \Dmorenof\SdkRuntime\DTO
+final class Pagination extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'limit' => [

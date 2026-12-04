@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469
  * TransferStrategyApiModel
  * Example: {"id":"642bf5f4ff5dd177aeb00889","musicOnHold":{"enabled":true,"useDefault":false,"fileAudioSource":{"fileDescriptor":"f829e911-8439-4321-aa25-23b321e1a9cb"}},"announcementMessage":{"enabled":true,"audioSourceType":"TTS","ttsAudioSource":{"text":"You're are being transferred...","language":"en","voice":{"name":"Joanna","gender":"FEMALE"},"speechRate":1},"fileAudioSource":null,"repeatInterval":{"unit":"SECONDS","value":5}},"createdAt":"2023-04-04T10:03:32.729Z","updatedAt":"2023-04-06T11:22:18.149Z"}
  */
-final class TransferStrategyApiModel extends \Dmorenof\SdkRuntime\DTO
+final class TransferStrategyApiModel extends \SDKGenerator\Runtime\DTO
 {
     protected const array READ_ONLY_FIELDS = [
         'createdAt',

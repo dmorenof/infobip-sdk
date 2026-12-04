@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331
  *
  * Options applicable to all messages in the request.
  */
-final class LineMessageRequestOptions extends \Dmorenof\SdkRuntime\DTO
+final class LineMessageRequestOptions extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\RequestSchedulingSettings $schedule;
 

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
  *
  * List of call recordings.
  */
-final class CallRecording extends \Dmorenof\SdkRuntime\DTO
+final class CallRecording extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'callId' => [
@@ -53,7 +53,7 @@ final class CallRecording extends \Dmorenof\SdkRuntime\DTO
             'callId' => is_string($value) ? $this->callId = $value : parent::assignMember($name, $value),
             'direction' => is_string($value) ? $this->direction = \InfobipSDK\Enums\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\CallRecording\DirectionEnum::from($value) : parent::assignMember($name, $value),
             'endpoint' => is_string($value) ? $this->endpoint = $value : parent::assignMember($name, $value),
-            'files' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->files = new \InfobipSDK\Collections\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\CallRecording\FilesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\RecordingFile::class)) : parent::assignMember($name, $value),
+            'files' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->files = new \InfobipSDK\Collections\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\CallRecording\FilesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\RecordingFile::class)) : parent::assignMember($name, $value),
             'reason' => is_string($value) ? $this->reason = $value : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\CallRecording\StatusEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b09
 /**
  * PushConfigurationRequest
  */
-final class PushConfigurationRequest extends \Dmorenof\SdkRuntime\DTO
+final class PushConfigurationRequest extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\AndroidPushNotificationConfig $android;
     public \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\IosPushNotificationConfig $ios;

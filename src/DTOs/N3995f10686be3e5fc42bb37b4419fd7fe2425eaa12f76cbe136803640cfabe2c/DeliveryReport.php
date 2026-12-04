@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe13680
  *
  * Collection of reports, one per every message.
  */
-final class DeliveryReport extends \Dmorenof\SdkRuntime\DTO
+final class DeliveryReport extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'messageCount' => [

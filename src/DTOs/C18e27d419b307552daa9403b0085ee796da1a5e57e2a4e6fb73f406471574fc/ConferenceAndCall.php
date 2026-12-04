@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\C18e27d419b307552daa9403b0085ee796da1a5e57e2a4e6fb73f4
 /**
  * ConferenceAndCall
  */
-final class ConferenceAndCall extends \Dmorenof\SdkRuntime\DTO
+final class ConferenceAndCall extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N431fb79b0e816230968e14ba1e1c6fadb75cfde9cb3c381f4217b2777f48153f\Call $call;
     public \InfobipSDK\DTOs\C18e27d419b307552daa9403b0085ee796da1a5e57e2a4e6fb73f406471574fc\Conference $conference;

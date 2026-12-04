@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe13680
  *
  * Message options.
  */
-final class KakaoMessageOptions extends \Dmorenof\SdkRuntime\DTO
+final class KakaoMessageOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'campaignReferenceId' => [

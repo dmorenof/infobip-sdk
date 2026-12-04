@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa
  *
  * Structure of the created authentication template. Must consist of body, footer and button.
  */
-final class AuthenticationTemplateStructureApiData extends \Dmorenof\SdkRuntime\DTO
+final class AuthenticationTemplateStructureApiData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'body',

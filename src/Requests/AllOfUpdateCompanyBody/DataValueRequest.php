@@ -4,6 +4,6 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Requests\AllOfUpdateCompanyBody;
 
-final class DataValueRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataValueRequest extends \SDKGenerator\Runtime\DTO
 {
 }

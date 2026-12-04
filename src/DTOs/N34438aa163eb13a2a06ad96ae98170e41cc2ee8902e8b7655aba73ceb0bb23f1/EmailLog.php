@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba7
  *
  * Array of email logs, one object per each email request.
  */
-final class EmailLog extends \Dmorenof\SdkRuntime\DTO
+final class EmailLog extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'messageCount' => [

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N245a74e48cd7ce0a3e2f108689f6fc8d5a08a4d75c5aeb1883fc9
  *
  * Card buttons.
  */
-final class LiveChatOutboundButtonPayload extends \Dmorenof\SdkRuntime\DTO
+final class LiveChatOutboundButtonPayload extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'payload',

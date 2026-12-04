@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Email\Resource1\Templates\ByTemplateId\Attachments;
 
-final class ByAttachmentId extends \Dmorenof\SdkRuntime\DTO
+final class ByAttachmentId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'attachmentId',

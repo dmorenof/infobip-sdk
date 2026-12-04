@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270
  *
  * Contains the event-specific data.
  */
-final class PersonTagAddedPayload extends \Dmorenof\SdkRuntime\DTO
+final class PersonTagAddedPayload extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The tag that was added to the person. Learn more about [tags](https://www.infobip.com/docs/people/get-started#attributes-tags-and-events-person-profile).

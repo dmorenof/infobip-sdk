@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341
  *
  * Event from roadside assistance satellite communication.
  */
-class RoadsideAssistanceInboundContent extends \Dmorenof\SdkRuntime\DTO
+class RoadsideAssistanceInboundContent extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'type';

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * Machine detection configuration for the dial.
  */
-final class MachineDetection extends \Dmorenof\SdkRuntime\DTO
+final class MachineDetection extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'detectionTime' => [

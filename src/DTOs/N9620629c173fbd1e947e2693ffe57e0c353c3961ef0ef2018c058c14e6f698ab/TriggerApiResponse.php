@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058
  * TriggerApiResponse
  * Example: {"id":"b3695d3c-6415-4bdd-82fc-07f9309933ec","title":"AJ Queue","expression":{"$neq":{"queue":"AJ Queue"}},"orderIndex":0,"isEnabled":true,"formId":"75f57446-1d65-478a-87ed-22d17dc3d077","timesTriggered":0}
  */
-final class TriggerApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class TriggerApiResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'orderIndex' => [

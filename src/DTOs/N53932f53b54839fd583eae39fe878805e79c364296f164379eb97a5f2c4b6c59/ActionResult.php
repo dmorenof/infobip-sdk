@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97
  *
  * Action results from the Things scenario, when provided.
  */
-final class ActionResult extends \Dmorenof\SdkRuntime\DTO
+final class ActionResult extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Action result data.

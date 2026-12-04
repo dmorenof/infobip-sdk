@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270
  *
  * Contains the event-specific data. The SDK automatically collects [some mobile system data](https://www.infobip.com/docs/mobile-push/mobile-audience-profiling#installation-information-person-installation-attributes) that defines an installation.
  */
-final class EventPayloadMobileAppRawPayload extends \Dmorenof\SdkRuntime\DTO
+final class EventPayloadMobileAppRawPayload extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Application code identifier.

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe13680
  *
  * List of 3-5 item list elements. First item title: maximum 25 characters. Remaining items: maximum 30 characters.
  */
-final class ItemListElement extends \Dmorenof\SdkRuntime\DTO
+final class ItemListElement extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'title',

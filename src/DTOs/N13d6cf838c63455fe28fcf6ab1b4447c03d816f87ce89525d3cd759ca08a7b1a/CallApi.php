@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Call API Action performs an HTTP request to a client’s endpoint, and (if told to) processes the response data. If collectResponse is set, the system will attempt to parse the response from the server. Our platform needs to be able to make HTTP requests to the specified endpoint.
  */
-final class CallApi extends \Dmorenof\SdkRuntime\DTO
+final class CallApi extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'options',

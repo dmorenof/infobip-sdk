@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896
  *
  * SIM swap check parameters. In case this field is null, no SIM swap checks will be done.
  */
-final class SimSwapCheckDto extends \Dmorenof\SdkRuntime\DTO
+final class SimSwapCheckDto extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'period',

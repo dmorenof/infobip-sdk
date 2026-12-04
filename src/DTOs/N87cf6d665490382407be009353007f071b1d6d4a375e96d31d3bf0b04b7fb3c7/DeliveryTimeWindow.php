@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N87cf6d665490382407be009353007f071b1d6d4a375e96d31d3bf
  *
  * Sets specific SMS delivery window outside of which messages won't be delivered. Often, used when there are restrictions on when messages can be sent.
  */
-final class DeliveryTimeWindow extends \Dmorenof\SdkRuntime\DTO
+final class DeliveryTimeWindow extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'days',

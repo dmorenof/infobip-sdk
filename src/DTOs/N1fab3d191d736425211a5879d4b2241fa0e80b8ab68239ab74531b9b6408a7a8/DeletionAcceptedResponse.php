@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1fab3d191d736425211a5879d4b2241fa0e80b8ab68239ab74531
  *
  * Response to an accepted request.
  */
-final class DeletionAcceptedResponse extends \Dmorenof\SdkRuntime\DTO
+final class DeletionAcceptedResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'message',

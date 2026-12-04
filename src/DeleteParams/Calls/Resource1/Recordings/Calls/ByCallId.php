@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DeleteParams\Calls\Resource1\Recordings\Calls;
 
-final class ByCallId extends \Dmorenof\SdkRuntime\DTO
+final class ByCallId extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

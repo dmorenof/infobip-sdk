@@ -10,7 +10,7 @@ namespace InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b7
  * List of working hours work days.
  * It must contain all days of the week with 3 parameters each: `startTime`, `endTime` and `enabled`.
  */
-final class DailyWorkingHoursApiModel extends \Dmorenof\SdkRuntime\DTO
+final class DailyWorkingHoursApiModel extends \SDKGenerator\Runtime\DTO
 {
     protected const array MODEL_VALIDATION = [
         'jsonSchema' => '{"enum":["FRIDAY","MONDAY","SATURDAY","SUNDAY","THURSDAY","TUESDAY","WEDNESDAY"]}',

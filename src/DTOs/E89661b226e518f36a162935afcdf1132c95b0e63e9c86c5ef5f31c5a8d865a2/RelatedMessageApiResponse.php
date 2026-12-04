@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31
  *
  * Returns up to 50 comments created after the specified inbound comment, at the same level of the conversation.
  */
-final class RelatedMessageApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class RelatedMessageApiResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Facebook or Instagram username.

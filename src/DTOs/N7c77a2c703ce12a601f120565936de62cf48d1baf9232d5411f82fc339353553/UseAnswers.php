@@ -10,7 +10,7 @@ namespace InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82
  * Used for forwarding messages to Answers service.
  * Documentation: https://www.infobip.com/docs/answers
  */
-final class UseAnswers extends \Dmorenof\SdkRuntime\DTO
+final class UseAnswers extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

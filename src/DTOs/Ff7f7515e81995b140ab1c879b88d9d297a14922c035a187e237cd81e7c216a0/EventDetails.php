@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Ff7f7515e81995b140ab1c879b88d9d297a14922c035a187e237cd
  *
  * Email platform event data.
  */
-class EventDetails extends \Dmorenof\SdkRuntime\DTO
+class EventDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

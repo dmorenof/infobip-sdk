@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9
  *
  * Integrations.
  */
-final class IamIntegrationsV2 extends \Dmorenof\SdkRuntime\DTO
+final class IamIntegrationsV2 extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamSalesforceV2 $salesforce;
 

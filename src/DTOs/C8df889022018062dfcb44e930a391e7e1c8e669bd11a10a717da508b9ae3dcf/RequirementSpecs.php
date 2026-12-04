@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da5
 /**
  * RequirementSpecs
  */
-final class RequirementSpecs extends \Dmorenof\SdkRuntime\DTO
+final class RequirementSpecs extends \SDKGenerator\Runtime\DTO
 {
     /**
      * List of requirements needed for the resource request.

@@ -16,7 +16,7 @@ namespace InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487
  * [CPaaSX overview](https://www.infobip.com/docs/cpaas-x/application-and-entity-management).
  *
  */
-final class Platform extends \Dmorenof\SdkRuntime\DTO
+final class Platform extends \SDKGenerator\Runtime\DTO
 {
     /**
      *

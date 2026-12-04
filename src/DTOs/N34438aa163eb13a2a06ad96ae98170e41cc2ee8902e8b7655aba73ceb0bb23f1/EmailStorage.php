@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba7
  *
  * [Email storage options](https://www.infobip.com/docs/email/email-storage-and-retrieval) per message.
  */
-final class EmailStorage extends \Dmorenof\SdkRuntime\DTO
+final class EmailStorage extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Set to true to skip [active email storage](https://www.infobip.com/docs/email/email-storage-and-retrieval/active-email-storage) (short-term storage used for troubleshooting or support).

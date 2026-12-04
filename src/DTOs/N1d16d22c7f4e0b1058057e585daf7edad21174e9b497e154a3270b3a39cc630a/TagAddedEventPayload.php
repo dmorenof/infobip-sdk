@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270
  *
  * Contains the conversation event-specific data.
  */
-final class TagAddedEventPayload extends \Dmorenof\SdkRuntime\DTO
+final class TagAddedEventPayload extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'addedTag',
@@ -113,7 +113,7 @@ final class TagAddedEventPayload extends \Dmorenof\SdkRuntime\DTO
             'shortId' => is_string($value) ? $this->shortId = $value : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\TagAddedEventPayload\StatusEnum::from($value) : parent::assignMember($name, $value),
             'summary' => is_string($value) ? $this->summary = $value : parent::assignMember($name, $value),
-            'tags' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tags = new \InfobipSDK\Collections\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ClosedConversationEventPayload\TagsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\Tag::class)) : parent::assignMember($name, $value),
+            'tags' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tags = new \InfobipSDK\Collections\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ClosedConversationEventPayload\TagsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\Tag::class)) : parent::assignMember($name, $value),
             'timestamp' => is_string($value) ? $this->timestamp = $value : parent::assignMember($name, $value),
             'topic' => is_string($value) ? $this->topic = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

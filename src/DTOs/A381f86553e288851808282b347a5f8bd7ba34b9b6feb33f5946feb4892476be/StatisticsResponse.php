@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\A381f86553e288851808282b347a5f8bd7ba34b9b6feb33f5946fe
 /**
  * StatisticsResponse
  */
-final class StatisticsResponse extends \Dmorenof\SdkRuntime\DTO
+final class StatisticsResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'delivered',

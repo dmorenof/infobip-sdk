@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * SIP headers. To meet the criteria, all of the provided headers must match.
  */
-final class SipHeader extends \Dmorenof\SdkRuntime\DTO
+final class SipHeader extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'headerName',

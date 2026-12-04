@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.3.0] — 2026-12-04
+
+**Breaking: the runtime namespace is now `SDKGenerator\Runtime`** (it was `Dmorenof\SdkRuntime`). Requires `sdk-generator/sdk-runtime` `^2.0.0`. The SDK's own namespace (`InfobipSDK\`) and its classes are unchanged, so code that only uses them keeps working. Code that names runtime classes directly (for example `ApiException`, `Security\SecurityCredentials` or `Transport\RetryPolicy`) changes `Dmorenof\SdkRuntime\` to `SDKGenerator\Runtime\`. No behavior change. Checked: sdk-generator 2.0.0 generates exactly this `src/` from `contract/`.
+
 ## [0.2.0] — 2026-12-03
 
 Regenerated with sdk-generator 1.19.0 on `sdk-generator/sdk-runtime` `^1.16.0`: the anyOf/oneOf classes say which branch a value belongs to by its marks (JSON type, required members, members with a few fixed values) instead of carrying the schemas of the models they reach (73 classes, 13.9 → 13.4 MB). **Behavior change:** a declared discriminator with a known tag now decides on its own (before, a value that also satisfied another branch's whole schema was refused with «found 2»). In 27 oneOf unions no mark tells the branches apart (for example the CAMARA 401/403 errors, `SmsTextMessageContent`/`SmsBinaryMessageContent`, the subscription requests): before, any value matching two branches was refused; now it is read as the narrowest branch that declares every member it carries, or as the model the branches extend where there is one, and is refused, naming the branches, only when its members do not decide.

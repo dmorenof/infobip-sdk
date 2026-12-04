@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PostParams\Forms\Resource1\Forms\ById;
 
-final class Data extends \Dmorenof\SdkRuntime\DTO
+final class Data extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'body',

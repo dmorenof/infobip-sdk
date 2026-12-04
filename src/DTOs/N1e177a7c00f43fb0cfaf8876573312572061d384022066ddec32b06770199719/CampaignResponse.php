@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b
 /**
  * CampaignResponse
  */
-final class CampaignResponse extends \Dmorenof\SdkRuntime\DTO
+final class CampaignResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'accountId',

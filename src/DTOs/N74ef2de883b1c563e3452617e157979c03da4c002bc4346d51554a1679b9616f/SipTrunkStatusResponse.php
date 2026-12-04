@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554
 /**
  * SipTrunkStatusResponse
  */
-final class SipTrunkStatusResponse extends \Dmorenof\SdkRuntime\DTO
+final class SipTrunkStatusResponse extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\SipTrunkAdminStatus $adminStatus;
 

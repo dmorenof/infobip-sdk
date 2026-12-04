@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b5066028
  *
  * Provides options for configuring the delivery report behavior.
  */
-final class MessageDeliveryReporting extends \Dmorenof\SdkRuntime\DTO
+final class MessageDeliveryReporting extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The real-time intermediate delivery report containing GSM error codes, messages status, pricing, network and country codes, etc., which will be sent on your callback server. Defaults to `false`.

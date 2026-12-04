@@ -10,7 +10,7 @@ namespace InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a80
  * Phone numbers that were added to or removed from the trusted phone numbers list.
  * Example: {"phoneNumbers":["385991234567","385991234568"]}
  */
-final class TrustedNumbersResponse extends \Dmorenof\SdkRuntime\DTO
+final class TrustedNumbersResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'phoneNumbers',

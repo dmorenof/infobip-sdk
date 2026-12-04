@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Set variable action makes it possible to set a variable defined inside the IVR scenario to a specified value.
  */
-final class SetVariable extends \Dmorenof\SdkRuntime\DTO
+final class SetVariable extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'setVariable',

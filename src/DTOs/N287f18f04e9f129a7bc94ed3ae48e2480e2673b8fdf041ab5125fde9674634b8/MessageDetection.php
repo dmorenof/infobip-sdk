@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * Message detection configuration
  */
-final class MessageDetection extends \Dmorenof\SdkRuntime\DTO
+final class MessageDetection extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'timeout' => [

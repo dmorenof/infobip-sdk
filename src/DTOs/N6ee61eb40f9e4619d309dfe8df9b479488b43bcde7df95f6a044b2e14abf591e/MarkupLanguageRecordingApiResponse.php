@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N6ee61eb40f9e4619d309dfe8df9b479488b43bcde7df95f6a044b
  *
  * Calls Markup Language recording API response.
  */
-final class MarkupLanguageRecordingApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class MarkupLanguageRecordingApiResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'application',

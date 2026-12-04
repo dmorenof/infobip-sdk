@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C8cb45a488f0d2ea03cc082d0f61afb1c3b35cdd297a9f7abb6df8
  *
  * List of MO report results.
  */
-final class MoReportResult extends \Dmorenof\SdkRuntime\DTO
+final class MoReportResult extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'applicationCode',

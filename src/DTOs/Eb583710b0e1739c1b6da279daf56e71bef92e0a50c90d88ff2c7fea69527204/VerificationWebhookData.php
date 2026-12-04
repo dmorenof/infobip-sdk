@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Eb583710b0e1739c1b6da279daf56e71bef92e0a50c90d88ff2c7f
  *
  * Result data object.
  */
-final class VerificationWebhookData extends \Dmorenof\SdkRuntime\DTO
+final class VerificationWebhookData extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Confidence score between face images from a document and a selfie. Possible values are numbers between `0.00` and `100.00`. The closer the number is to `100.00`, the more likely it is that the images match.

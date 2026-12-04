@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Total amount of the payment.
  */
-final class MessagesApiMoEventPaymentTotal extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiMoEventPaymentTotal extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMoEventPaymentCurrency $currency;
     /**

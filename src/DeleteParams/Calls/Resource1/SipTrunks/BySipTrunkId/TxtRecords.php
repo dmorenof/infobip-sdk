@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DeleteParams\Calls\Resource1\SipTrunks\BySipTrunkId;
 
-final class TxtRecords extends \Dmorenof\SdkRuntime\DTO
+final class TxtRecords extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'fqdn',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328
  *
  * JSON containing information about the new session.
  */
-final class CreatedSessionResponse extends \Dmorenof\SdkRuntime\DTO
+final class CreatedSessionResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * URL with `sessionId` to be sent to the end user which would then directly apply the scenario.

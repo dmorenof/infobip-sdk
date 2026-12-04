@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270
  *
  * Contains the event-specific data.
  */
-final class CustomEventPayload extends \Dmorenof\SdkRuntime\DTO
+final class CustomEventPayload extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Contains custom event data.

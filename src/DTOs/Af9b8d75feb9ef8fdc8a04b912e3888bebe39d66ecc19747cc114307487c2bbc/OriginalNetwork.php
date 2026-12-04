@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Af9b8d75feb9ef8fdc8a04b912e3888bebe39d66ecc19747cc1143
  *
  * Information about phone number original network.
  */
-final class OriginalNetwork extends \Dmorenof\SdkRuntime\DTO
+final class OriginalNetwork extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Optional name of the country the network operates in.

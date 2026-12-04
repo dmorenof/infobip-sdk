@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * Campaign message flow for Toll Free Number campaigns
  */
-final class TollFreeCampaignBuilderResultMessageFlow extends \Dmorenof\SdkRuntime\DTO
+final class TollFreeCampaignBuilderResultMessageFlow extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Example message

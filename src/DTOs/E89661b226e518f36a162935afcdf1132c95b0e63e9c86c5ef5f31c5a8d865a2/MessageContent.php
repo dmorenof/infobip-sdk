@@ -9,6 +9,6 @@ namespace InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31
  *
  * Message content depending on content type.
  */
-final class MessageContent extends \Dmorenof\SdkRuntime\DTO
+final class MessageContent extends \SDKGenerator\Runtime\DTO
 {
 }

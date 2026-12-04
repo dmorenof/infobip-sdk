@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba7
  *
  * List of BCC recipient email addresses.
  */
-final class EmailToDestination extends \Dmorenof\SdkRuntime\DTO
+final class EmailToDestination extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'destination',

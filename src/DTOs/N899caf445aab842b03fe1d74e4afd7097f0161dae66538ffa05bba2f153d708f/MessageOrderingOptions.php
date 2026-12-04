@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Message ordering options.
  */
-final class MessageOrderingOptions extends \Dmorenof\SdkRuntime\DTO
+final class MessageOrderingOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * If set to `true`, messages will be sent in the same order as they are provided in the request.

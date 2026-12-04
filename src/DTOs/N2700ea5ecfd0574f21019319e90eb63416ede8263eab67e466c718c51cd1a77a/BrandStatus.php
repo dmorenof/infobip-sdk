@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
 /**
  * BrandStatus
  */
-final class BrandStatus extends \Dmorenof\SdkRuntime\DTO
+final class BrandStatus extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The status of brand authentication applicable for TENDLC_PUBLIC_COMPANY brand type.

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * The preview of brand details to use with the campaign. This property is read-only and ignored in POST/PUT calls.
  */
-final class BrandPreview extends \Dmorenof\SdkRuntime\DTO
+final class BrandPreview extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID of the brand.

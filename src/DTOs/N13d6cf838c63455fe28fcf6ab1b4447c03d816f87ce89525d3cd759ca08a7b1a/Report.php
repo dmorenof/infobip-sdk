@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Arrays of delivery reports, one object for every message.
  */
-final class Report extends \Dmorenof\SdkRuntime\DTO
+final class Report extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID that uniquely identifies the bulk of messages.

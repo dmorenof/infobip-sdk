@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97
  *
  * Area on the imagemap where the video is displayed. Required by LINE for the video to render.
  */
-final class Area extends \Dmorenof\SdkRuntime\DTO
+final class Area extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'height',

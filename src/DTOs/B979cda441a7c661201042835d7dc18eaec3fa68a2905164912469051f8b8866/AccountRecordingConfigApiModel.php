@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469
  * AccountRecordingConfigApiModel
  * Example: {"inbound":true,"outbound":true,"autoCompose":false,"mediaType":"AUDIO_AND_VIDEO","videoDownloadPreparation":false,"enabled":true,"enabledChangedAt":1622024333000}
  */
-final class AccountRecordingConfigApiModel extends \Dmorenof\SdkRuntime\DTO
+final class AccountRecordingConfigApiModel extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'mediaType',

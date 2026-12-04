@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\KnowledgeBase\Resource1\Articles\ByArticleId\Comments;
 
-final class ByCommentId extends \Dmorenof\SdkRuntime\DTO
+final class ByCommentId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'articleId',

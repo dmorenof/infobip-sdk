@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Settings\Resource1\Accounts\ByAccountKey;
 
-final class ApiKeys extends \Dmorenof\SdkRuntime\DTO
+final class ApiKeys extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

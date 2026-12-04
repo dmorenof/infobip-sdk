@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c184
  *
  * Request to search a person's interaction memories by meaning and keywords.
  */
-final class SearchPersonMemoriesApiRequest extends \Dmorenof\SdkRuntime\DTO
+final class SearchPersonMemoriesApiRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'identifier',

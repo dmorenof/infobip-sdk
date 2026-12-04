@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348
 /**
  * ImageComponent
  */
-final class ImageComponent extends \Dmorenof\SdkRuntime\DTO
+final class ImageComponent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'url',

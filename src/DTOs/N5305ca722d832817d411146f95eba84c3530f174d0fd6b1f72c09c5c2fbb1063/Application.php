@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N5305ca722d832817d411146f95eba84c3530f174d0fd6b1f72c09
  *
  * Application data for the recording.
  */
-class Application extends \Dmorenof\SdkRuntime\DTO
+class Application extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

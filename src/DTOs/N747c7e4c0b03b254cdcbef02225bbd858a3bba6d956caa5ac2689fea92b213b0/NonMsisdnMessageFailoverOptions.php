@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N747c7e4c0b03b254cdcbef02225bbd858a3bba6d956caa5ac2689
  *
  * Message options.
  */
-final class NonMsisdnMessageFailoverOptions extends \Dmorenof\SdkRuntime\DTO
+final class NonMsisdnMessageFailoverOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'campaignReferenceId' => [

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
 /**
  * Numbers
  */
-final class Numbers extends \Dmorenof\SdkRuntime\DTO
+final class Numbers extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'number',

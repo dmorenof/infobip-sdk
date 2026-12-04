@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * List of buttons of a template message. Supported `type` values depend on `channel`: `WHATSAPP` supports QUICK_REPLY, OPEN_URL, PHONE_NUMBER, FLOW, COPY_CODE, CATALOG, MULTI_PRODUCT; `KAKAO_ALIM` supports URL_WITH_TEXT, APP_LINK, BOT_KEYWORD, CHATBOT_SWITCH, DELIVERY_TRACKING, MESSAGE_DELIVERY, ADD_CHANNEL.
  */
-class MessagesApiTemplateButton extends \Dmorenof\SdkRuntime\DTO
+class MessagesApiTemplateButton extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

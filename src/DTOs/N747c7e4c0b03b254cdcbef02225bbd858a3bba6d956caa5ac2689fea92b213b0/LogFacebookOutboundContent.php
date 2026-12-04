@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N747c7e4c0b03b254cdcbef02225bbd858a3bba6d956caa5ac2689
  *
  * An array of message log results, one object per each message log entry.
  */
-final class LogFacebookOutboundContent extends \Dmorenof\SdkRuntime\DTO
+final class LogFacebookOutboundContent extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'messageCount' => [

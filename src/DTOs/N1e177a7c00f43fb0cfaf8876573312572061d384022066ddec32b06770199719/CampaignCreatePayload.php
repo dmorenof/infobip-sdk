@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b
 /**
  * CampaignCreatePayload
  */
-final class CampaignCreatePayload extends \Dmorenof\SdkRuntime\DTO
+final class CampaignCreatePayload extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'activeFrom',

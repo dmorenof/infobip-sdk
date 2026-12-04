@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Array of voice message logs, one object per each message.
  */
-final class LogsReport extends \Dmorenof\SdkRuntime\DTO
+final class LogsReport extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'duration' => [

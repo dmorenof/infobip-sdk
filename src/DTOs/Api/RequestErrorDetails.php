@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Api;
 /**
  * ApiRequestErrorDetails
  */
-final class RequestErrorDetails extends \Dmorenof\SdkRuntime\DTO
+final class RequestErrorDetails extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Identifier of the error.

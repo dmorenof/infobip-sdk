@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Event with possible occurrences and location.
  */
-final class MessagesApiMessageTimePickerEvent extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiMessageTimePickerEvent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'timeslots',
@@ -62,7 +62,7 @@ final class MessagesApiMessageTimePickerEvent extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'imageUrl' => is_string($value) ? $this->imageUrl = $value : parent::assignMember($name, $value),
             'location' => $value instanceof \stdClass ? $this->location = new \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageTimePickerLocation($value) : parent::assignMember($name, $value),
-            'timeslots' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->timeslots = new \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageTimePickerEvent\TimeslotsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageTimePickerTimeslot::class)) : parent::assignMember($name, $value),
+            'timeslots' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->timeslots = new \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageTimePickerEvent\TimeslotsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageTimePickerTimeslot::class)) : parent::assignMember($name, $value),
             'title' => is_string($value) ? $this->title = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

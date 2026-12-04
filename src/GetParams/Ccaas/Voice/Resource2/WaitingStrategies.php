@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Ccaas\Voice\Resource2;
 
-final class WaitingStrategies extends \Dmorenof\SdkRuntime\DTO
+final class WaitingStrategies extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

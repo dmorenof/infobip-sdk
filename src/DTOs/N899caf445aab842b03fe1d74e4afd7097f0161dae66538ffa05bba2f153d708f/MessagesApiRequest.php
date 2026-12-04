@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
 /**
  * MessagesApiRequest
  */
-final class MessagesApiRequest extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'messages',

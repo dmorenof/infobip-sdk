@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a
  *
  * Message content.
  */
-final class MmsOutboundContent extends \Dmorenof\SdkRuntime\DTO
+final class MmsOutboundContent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'messageSegments',

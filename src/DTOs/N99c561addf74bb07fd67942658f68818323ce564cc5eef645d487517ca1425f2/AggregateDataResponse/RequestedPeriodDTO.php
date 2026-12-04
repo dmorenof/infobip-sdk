@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487
 /**
  * The actual time period used for data filtering, expressed as a date range. May differ from the requested range because the requested range may be aligned to the aggregation granularity, and, where applicable, trimmed to finalized periods only.
  */
-final class RequestedPeriodDTO extends \Dmorenof\SdkRuntime\DTO
+final class RequestedPeriodDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'sentSince',

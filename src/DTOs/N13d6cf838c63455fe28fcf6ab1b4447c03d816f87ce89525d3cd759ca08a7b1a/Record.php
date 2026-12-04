@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Record action records a portion of the call. The recording starts at the moment where the Record action is added in the IVR.
  */
-final class Record extends \Dmorenof\SdkRuntime\DTO
+final class Record extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'record',

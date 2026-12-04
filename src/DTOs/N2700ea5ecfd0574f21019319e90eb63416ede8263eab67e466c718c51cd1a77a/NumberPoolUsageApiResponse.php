@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * The list of the results for this page.
  */
-final class NumberPoolUsageApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class NumberPoolUsageApiResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique identifier of the campaign currently associated with this number pool. If the number pool is unassigned, this field will be empty.

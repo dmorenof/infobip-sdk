@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * Response returned after successfully submitting a brand identity appeal.
  */
-final class BrandAppealResponse extends \Dmorenof\SdkRuntime\DTO
+final class BrandAppealResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique identifier assigned to the submitted appeal.

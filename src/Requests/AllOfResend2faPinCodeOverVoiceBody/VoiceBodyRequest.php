@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Requests\AllOfResend2faPinCodeOverVoiceBody;
 
-final class VoiceBodyRequest extends \Dmorenof\SdkRuntime\DTO
+final class VoiceBodyRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array WRITE_ONLY_FIELDS = [
         'placeholders',

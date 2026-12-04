@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226
 /**
  * CatalogDto
  */
-final class CatalogDto extends \Dmorenof\SdkRuntime\DTO
+final class CatalogDto extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'description',

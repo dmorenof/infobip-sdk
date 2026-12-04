@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b09
  *
  * Optional. Required if android is not set. Configuration used to enable iOS push notifications.
  */
-final class IosPushNotificationConfig extends \Dmorenof\SdkRuntime\DTO
+final class IosPushNotificationConfig extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'apnsCertificateFileContent',

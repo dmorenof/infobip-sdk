@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00
  *
  * A user identified by a hashed phone number, a hashed email address, or both.
  */
-final class AudienceUser extends \Dmorenof\SdkRuntime\DTO
+final class AudienceUser extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'email' => [

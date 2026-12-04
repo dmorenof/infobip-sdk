@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348
  *
  * Options on how to alert the user when the Push message is received.
  */
-final class NotificationOptions extends \Dmorenof\SdkRuntime\DTO
+final class NotificationOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'badge' => [

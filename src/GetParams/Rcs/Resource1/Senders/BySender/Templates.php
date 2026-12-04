@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Rcs\Resource1\Senders\BySender;
 
-final class Templates extends \Dmorenof\SdkRuntime\DTO
+final class Templates extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

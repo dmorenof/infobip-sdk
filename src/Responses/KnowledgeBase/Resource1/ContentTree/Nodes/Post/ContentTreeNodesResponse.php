@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Responses\KnowledgeBase\Resource1\ContentTree\Nodes\Post;
 
-final class ContentTreeNodesResponse extends \Dmorenof\SdkRuntime\DTO
+final class ContentTreeNodesResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'articleCount',
@@ -88,7 +88,7 @@ final class ContentTreeNodesResponse extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'articleCount' => is_int($value) ? $this->articleCount = $value : parent::assignMember($name, $value),
-            'childList' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->childList = $value === null ? null : new \InfobipSDK\Collections\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\PageTreeNodeResponse\ResultsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TreeNodeResponse::class)) : parent::assignMember($name, $value),
+            'childList' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->childList = $value === null ? null : new \InfobipSDK\Collections\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\PageTreeNodeResponse\ResultsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TreeNodeResponse::class)) : parent::assignMember($name, $value),
             'hasChildren' => is_bool($value) ? $this->hasChildren = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),

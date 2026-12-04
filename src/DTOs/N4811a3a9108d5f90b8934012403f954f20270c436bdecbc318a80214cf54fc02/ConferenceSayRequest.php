@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N4811a3a9108d5f90b8934012403f954f20270c436bdecbc318a80
 /**
  * ConferenceSayRequest
  */
-final class ConferenceSayRequest extends \Dmorenof\SdkRuntime\DTO
+final class ConferenceSayRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'language',

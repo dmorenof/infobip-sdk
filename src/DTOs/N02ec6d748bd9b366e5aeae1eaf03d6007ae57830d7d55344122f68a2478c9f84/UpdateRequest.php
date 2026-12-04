@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N02ec6d748bd9b366e5aeae1eaf03d6007ae57830d7d55344122f6
 /**
  * UpdateRequest
  */
-final class UpdateRequest extends \Dmorenof\SdkRuntime\DTO
+final class UpdateRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates whether to blind or unblind the end user. This action prevents the user from seeing any remote video in the call. Only applicable for WebRTC endpoints.

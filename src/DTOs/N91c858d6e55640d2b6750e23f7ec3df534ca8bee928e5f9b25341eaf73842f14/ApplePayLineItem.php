@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341
  *
  * Line item that represents the total for the payment.
  */
-final class ApplePayLineItem extends \Dmorenof\SdkRuntime\DTO
+final class ApplePayLineItem extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

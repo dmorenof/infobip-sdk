@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Play action performs playback of audio provided by the client’s URL. Supported formats of the provided file are aac, aiff, m4a, mp2, mp3, mp4 (audio only), ogg, wav and wma. Our platform needs to have permission to make GET and HEAD HTTP requests on the provided URL. Standard http ports (like 80, 8080, etc.) are advised.
  */
-final class Play extends \Dmorenof\SdkRuntime\DTO
+final class Play extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'playFromUrl',

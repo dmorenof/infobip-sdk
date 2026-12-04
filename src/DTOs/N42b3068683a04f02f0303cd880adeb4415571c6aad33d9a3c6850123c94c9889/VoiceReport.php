@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N42b3068683a04f02f0303cd880adeb4415571c6aad33d9a3c6850
 /**
  * VoiceReport
  */
-final class VoiceReport extends \Dmorenof\SdkRuntime\DTO
+final class VoiceReport extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'duration' => [

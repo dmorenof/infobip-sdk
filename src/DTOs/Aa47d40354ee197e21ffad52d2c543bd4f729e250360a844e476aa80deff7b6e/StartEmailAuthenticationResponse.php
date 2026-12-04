@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Aa47d40354ee197e21ffad52d2c543bd4f729e250360a844e476aa
 /**
  * StartEmailAuthenticationResponse
  */
-final class StartEmailAuthenticationResponse extends \Dmorenof\SdkRuntime\DTO
+final class StartEmailAuthenticationResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates the [status](https://www.infobip.com/docs/essentials/response-status-and-error-codes#api-status-codes) of the message and how to recover from an error should there be any.

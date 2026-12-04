@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Aa47d40354ee197e21ffad52d2c543bd4f729e250360a844e476aa
 /**
  * EmailStatus
  */
-final class EmailStatus extends \Dmorenof\SdkRuntime\DTO
+final class EmailStatus extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Human-readable description of the status.

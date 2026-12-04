@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b00
  *
  * The order details.
  */
-final class InteractiveOrderDetailsOrder extends \Dmorenof\SdkRuntime\DTO
+final class InteractiveOrderDetailsOrder extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'items',
@@ -48,7 +48,7 @@ final class InteractiveOrderDetailsOrder extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'catalogId' => is_string($value) ? $this->catalogId = $value : parent::assignMember($name, $value),
             'discount' => $value instanceof \stdClass ? $this->discount = new \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InteractiveOrderDetailsDiscount($value) : parent::assignMember($name, $value),
-            'items' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->items = new \InfobipSDK\Collections\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InteractiveOrderDetailsOrder\ItemsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InteractiveOrderDetailsOrderItem::class)) : parent::assignMember($name, $value),
+            'items' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->items = new \InfobipSDK\Collections\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InteractiveOrderDetailsOrder\ItemsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InteractiveOrderDetailsOrderItem::class)) : parent::assignMember($name, $value),
             'orderDetailsType' => is_string($value) ? $this->orderDetailsType = \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\OrderDetailsType::from($value) : parent::assignMember($name, $value),
             'orderExpiration' => $value instanceof \stdClass ? $this->orderExpiration = new \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InteractiveOrderDetailsOrderExpiration($value) : parent::assignMember($name, $value),
             'shipping' => $value instanceof \stdClass ? $this->shipping = new \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InteractiveOrderDetailsDescriptiveAmount($value) : parent::assignMember($name, $value),

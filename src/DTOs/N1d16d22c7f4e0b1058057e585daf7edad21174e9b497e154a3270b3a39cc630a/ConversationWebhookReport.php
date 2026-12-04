@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270
 /**
  * ConversationWebhookReport
  */
-class ConversationWebhookReport extends \Dmorenof\SdkRuntime\DTO
+class ConversationWebhookReport extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'timestamp',

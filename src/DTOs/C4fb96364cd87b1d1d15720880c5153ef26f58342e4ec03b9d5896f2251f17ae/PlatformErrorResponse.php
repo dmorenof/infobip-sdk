@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896
  *
  * Platform error response for authentication and authorization errors.
  */
-final class PlatformErrorResponse extends \Dmorenof\SdkRuntime\DTO
+final class PlatformErrorResponse extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\RequestError $requestError;
 

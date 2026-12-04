@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b00
  *
  * Sent message price.
  */
-final class MessagePrice extends \Dmorenof\SdkRuntime\DTO
+final class MessagePrice extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The currency in which the price is expressed.

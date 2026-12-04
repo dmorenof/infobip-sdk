@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N5929f45c31f06c29ab1bc6e26caa01575484225e5ef99a2512bee
 /**
  * SendingStrategyId
  */
-final class SendingStrategyId extends \Dmorenof\SdkRuntime\DTO
+final class SendingStrategyId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'sendingStrategyId',

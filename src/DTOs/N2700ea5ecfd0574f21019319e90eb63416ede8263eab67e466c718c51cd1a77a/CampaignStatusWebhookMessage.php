@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * Incoming events
  */
-final class CampaignStatusWebhookMessage extends \Dmorenof\SdkRuntime\DTO
+final class CampaignStatusWebhookMessage extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignStatusWebhookContent $content;
     /**

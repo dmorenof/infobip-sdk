@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed944274
  *
  * Sets up additional configuration that changes the original message content you can preview with this call.
  */
-final class LanguageConfiguration extends \Dmorenof\SdkRuntime\DTO
+final class LanguageConfiguration extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\Language $language;
     /**

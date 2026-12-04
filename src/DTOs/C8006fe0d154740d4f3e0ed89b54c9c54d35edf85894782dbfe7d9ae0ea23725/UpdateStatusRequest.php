@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\C8006fe0d154740d4f3e0ed89b54c9c54d35edf85894782dbfe7d9
 /**
  * UpdateStatusRequest
  */
-final class UpdateStatusRequest extends \Dmorenof\SdkRuntime\DTO
+final class UpdateStatusRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

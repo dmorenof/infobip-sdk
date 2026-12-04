@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * Call transfers object enables transferring the ongoing call to another recipient(s) and establish a communication between your original recipient and additional one.
  */
-final class CallTransfer extends \Dmorenof\SdkRuntime\DTO
+final class CallTransfer extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'if_',

@@ -10,7 +10,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  * Call endpoint. Represents a caller for the inbound calls and a callee for the outbound calls.
  * Example: {"phoneNumber":"41792030000","type":"PHONE"}
  */
-class CallEndpoint extends \Dmorenof\SdkRuntime\DTO
+class CallEndpoint extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallEndpointType $type;
 

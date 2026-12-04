@@ -7,6 +7,6 @@ namespace InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270
 /**
  * Message content in various formats (text, image, etc.).
  */
-final class ContentDTO extends \Dmorenof\SdkRuntime\DTO
+final class ContentDTO extends \SDKGenerator\Runtime\DTO
 {
 }

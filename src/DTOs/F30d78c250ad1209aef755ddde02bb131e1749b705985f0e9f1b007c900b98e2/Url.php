@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b00
  *
  * Array of urls information.
  */
-final class Url extends \Dmorenof\SdkRuntime\DTO
+final class Url extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Type of the url. Can be `HOME` or `WORK`.

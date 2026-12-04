@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N17363474057d152577564d8587b079aa7bdd070a3f49746aea331
 /**
  * ApplicationResponse
  */
-final class ApplicationResponse extends \Dmorenof\SdkRuntime\DTO
+final class ApplicationResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array READ_ONLY_FIELDS = [
         'applicationId',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N245a74e48cd7ce0a3e2f108689f6fc8d5a08a4d75c5aeb1883fc9
  *
  * List of buttons displayed on the card.
  */
-class CardAction extends \Dmorenof\SdkRuntime\DTO
+class CardAction extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'type';

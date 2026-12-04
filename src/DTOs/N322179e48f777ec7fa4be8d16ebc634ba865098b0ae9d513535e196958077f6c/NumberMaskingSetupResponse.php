@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e1
 /**
  * NumberMaskingSetupResponse
  */
-final class NumberMaskingSetupResponse extends \Dmorenof\SdkRuntime\DTO
+final class NumberMaskingSetupResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * If callbackUrl is unavailable this one will be called instead.

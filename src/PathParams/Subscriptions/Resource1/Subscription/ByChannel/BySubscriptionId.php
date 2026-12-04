@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Subscriptions\Resource1\Subscription\ByChannel;
 
-final class BySubscriptionId extends \Dmorenof\SdkRuntime\DTO
+final class BySubscriptionId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'channel',

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Aa47d40354ee197e21ffad52d2c543bd4f729e250360a844e476aa
 /**
  * ResendPinRequestViaEmail
  */
-final class ResendPinRequestViaEmail extends \Dmorenof\SdkRuntime\DTO
+final class ResendPinRequestViaEmail extends \SDKGenerator\Runtime\DTO
 {
     protected const array WRITE_ONLY_FIELDS = [
         'landingPagePlaceholders',

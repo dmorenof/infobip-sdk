@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Context\Resource1\Memories\Person;
 
-final class ByPersonId extends \Dmorenof\SdkRuntime\DTO
+final class ByPersonId extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * Event content.
  */
-final class CampaignStatusWebhookContent extends \Dmorenof\SdkRuntime\DTO
+final class CampaignStatusWebhookContent extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID of campaign.
@@ -44,7 +44,7 @@ final class CampaignStatusWebhookContent extends \Dmorenof\SdkRuntime\DTO
             'campaignId' => is_string($value) ? $this->campaignId = $value : parent::assignMember($name, $value),
             'campaignStatus' => is_string($value) ? $this->campaignStatus = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\WebhookCampaignStage::from($value) : parent::assignMember($name, $value),
             'rejectionDate' => is_string($value) ? $this->rejectionDate = $value : parent::assignMember($name, $value),
-            'rejectionDetails' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->rejectionDetails = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignStatusWebhookContent\RejectionDetailsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\RejectionReasonPayload::class)) : parent::assignMember($name, $value),
+            'rejectionDetails' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->rejectionDetails = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignStatusWebhookContent\RejectionDetailsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\RejectionReasonPayload::class)) : parent::assignMember($name, $value),
             'rejectionReasons' => is_string($value) ? $this->rejectionReasons = $value : parent::assignMember($name, $value),
             'tcrId' => is_string($value) ? $this->tcrId = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

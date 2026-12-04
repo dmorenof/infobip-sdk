@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469
  * TransferToQueueRequest
  * Example: {"queueId":"FAC58F4117D439CF6F0A1A1A3AEA6123"}
  */
-final class TransferToQueueRequest extends \Dmorenof\SdkRuntime\DTO
+final class TransferToQueueRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Id of the queue to which a call should be transferred.

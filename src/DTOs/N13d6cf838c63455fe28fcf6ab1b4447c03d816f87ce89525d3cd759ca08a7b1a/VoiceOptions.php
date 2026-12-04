@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
 /**
  * VoiceOptions
  */
-final class VoiceOptions extends \Dmorenof\SdkRuntime\DTO
+final class VoiceOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Gender in which the text would be synthesized. The parameter can be constructed using variables.

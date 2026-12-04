@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b7
  * WorkingHoursApiRequest
  * Example: {"timezone":"Etc/UTC","message":"We're out of office, come back another time, thank you!","workWeek":{"MONDAY":{"startTime":0,"endTime":1440,"enabled":true},"TUESDAY":{"startTime":0,"endTime":1440,"enabled":true},"WEDNESDAY":{"startTime":0,"endTime":1440,"enabled":true},"THURSDAY":{"startTime":0,"endTime":1440,"enabled":true},"FRIDAY":{"startTime":0,"endTime":1440,"enabled":true},"SATURDAY":{"startTime":0,"endTime":1440,"enabled":true},"SUNDAY":{"startTime":0,"endTime":1440,"enabled":true}},"name":"My Working Hours","enabled":true,"isDefault":true,"closeConversations":false,"holidays":[{"name":"New Year's Day","startDate":"2021-01-01","endDate":"2021-01-01","enabled":true},{"name":"My Holiday","startDate":"2021-06-09","endDate":"2021-06-09","enabled":false}]}
  */
-final class WorkingHoursApiRequest extends \Dmorenof\SdkRuntime\DTO
+final class WorkingHoursApiRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'message',
@@ -99,7 +99,7 @@ final class WorkingHoursApiRequest extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'closeConversations' => is_bool($value) ? $this->closeConversations = $value : parent::assignMember($name, $value),
             'enabled' => is_bool($value) ? $this->enabled = $value : parent::assignMember($name, $value),
-            'holidays' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->holidays = new \InfobipSDK\Collections\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursApiRequest\HolidaysCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\HolidaysApiModel::class)) : parent::assignMember($name, $value),
+            'holidays' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->holidays = new \InfobipSDK\Collections\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursApiRequest\HolidaysCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\HolidaysApiModel::class)) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'isDefault' => is_bool($value) ? $this->isDefault = $value : parent::assignMember($name, $value),
             'message' => is_string($value) ? $this->message = $value : parent::assignMember($name, $value),

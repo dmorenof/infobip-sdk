@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * Recording configuration of a Number Masking call.
  */
-final class NumberMaskingRecording extends \Dmorenof\SdkRuntime\DTO
+final class NumberMaskingRecording extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates whether call recording is enabled from the callee perspective.

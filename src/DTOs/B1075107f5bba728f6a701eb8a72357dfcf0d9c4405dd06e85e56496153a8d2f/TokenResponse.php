@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\B1075107f5bba728f6a701eb8a72357dfcf0d9c4405dd06e85e564
  *
  * Successful response that indicates OAuth2 token was created.
  */
-final class TokenResponse extends \Dmorenof\SdkRuntime\DTO
+final class TokenResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'expires_in' => [

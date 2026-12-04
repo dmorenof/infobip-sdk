@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N655eaf80f7479f4a18447865649b33bdb754aaa97779726ffb725
 /**
  * MediaStreamConfigResponse
  */
-class MediaStreamConfigResponse extends \Dmorenof\SdkRuntime\DTO
+class MediaStreamConfigResponse extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'type';

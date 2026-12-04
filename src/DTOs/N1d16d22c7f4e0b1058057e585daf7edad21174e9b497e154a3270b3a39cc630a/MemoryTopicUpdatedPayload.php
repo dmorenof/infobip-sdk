@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270
  *
  * Contains the context event-specific data.
  */
-final class MemoryTopicUpdatedPayload extends \Dmorenof\SdkRuntime\DTO
+final class MemoryTopicUpdatedPayload extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'interaction',
@@ -49,7 +49,7 @@ final class MemoryTopicUpdatedPayload extends \Dmorenof\SdkRuntime\DTO
             'outcome' => is_string($value) ? $this->outcome = $value : parent::assignMember($name, $value),
             'outcomeReason' => is_string($value) ? $this->outcomeReason = $value : parent::assignMember($name, $value),
             'person' => $value instanceof \stdClass ? $this->person = new \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\Person($value) : parent::assignMember($name, $value),
-            'topics' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->topics = new \InfobipSDK\Collections\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\MemoryTopicUpdatedPayload\TopicsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\TopicPayload::class)) : parent::assignMember($name, $value),
+            'topics' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->topics = new \InfobipSDK\Collections\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\MemoryTopicUpdatedPayload\TopicsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\TopicPayload::class)) : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

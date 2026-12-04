@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists;
 
-final class ByListName extends \Dmorenof\SdkRuntime\DTO
+final class ByListName extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'listName',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2
  *
  * The list of the results for this page.
  */
-final class CountryProviders extends \Dmorenof\SdkRuntime\DTO
+final class CountryProviders extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'countryCode',

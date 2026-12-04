@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a714
 /**
  * RcsOutboundCarouselContent
  */
-final class RcsOutboundCarouselContent extends \Dmorenof\SdkRuntime\DTO
+final class RcsOutboundCarouselContent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'cardWidth',
@@ -51,7 +51,7 @@ final class RcsOutboundCarouselContent extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'cardWidth' => is_string($value) ? $this->cardWidth = \InfobipSDK\Enums\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\Width::from($value) : parent::assignMember($name, $value),
-            'contents' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contents = new \InfobipSDK\Collections\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\CarouselRcsApiMtContent\ContentsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\CardContent::class)) : parent::assignMember($name, $value),
+            'contents' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contents = new \InfobipSDK\Collections\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\CarouselRcsApiMtContent\ContentsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\CardContent::class)) : parent::assignMember($name, $value),
             'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\RcsOutboundMessageContentType::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

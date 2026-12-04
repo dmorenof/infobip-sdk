@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896
  *
  * SIM swap check response object.
  */
-final class CamaraSimSwapCheckResponseDto extends \Dmorenof\SdkRuntime\DTO
+final class CamaraSimSwapCheckResponseDto extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates whether the SIM card has been swapped during the period.

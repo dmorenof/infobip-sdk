@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Rcs\Resource1\Senders;
 
-final class Providers extends \Dmorenof\SdkRuntime\DTO
+final class Providers extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

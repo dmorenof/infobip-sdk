@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469
 /**
  * WaitingStrategyApiRequest
  */
-final class WaitingStrategyApiRequest extends \Dmorenof\SdkRuntime\DTO
+final class WaitingStrategyApiRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'condition',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Responses\People\Resource2\CustomAttributes\ByName\Get;
 
-final class CustomAttributesByNameResponse extends \Dmorenof\SdkRuntime\DTO
+final class CustomAttributesByNameResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

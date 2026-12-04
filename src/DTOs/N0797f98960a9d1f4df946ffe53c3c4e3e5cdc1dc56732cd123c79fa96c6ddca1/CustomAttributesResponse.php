@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N0797f98960a9d1f4df946ffe53c3c4e3e5cdc1dc56732cd123c79
 /**
  * CustomAttributesResponse
  */
-final class CustomAttributesResponse extends \Dmorenof\SdkRuntime\DTO
+final class CustomAttributesResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'limit' => [
@@ -59,7 +59,7 @@ final class CustomAttributesResponse extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'customAttributes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->customAttributes = new \InfobipSDK\Collections\N0797f98960a9d1f4df946ffe53c3c4e3e5cdc1dc56732cd123c79fa96c6ddca1\CustomAttributesResponse\CustomAttributesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N0797f98960a9d1f4df946ffe53c3c4e3e5cdc1dc56732cd123c79fa96c6ddca1\IamCustomAttribute::class)) : parent::assignMember($name, $value),
+            'customAttributes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->customAttributes = new \InfobipSDK\Collections\N0797f98960a9d1f4df946ffe53c3c4e3e5cdc1dc56732cd123c79fa96c6ddca1\CustomAttributesResponse\CustomAttributesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N0797f98960a9d1f4df946ffe53c3c4e3e5cdc1dc56732cd123c79fa96c6ddca1\IamCustomAttribute::class)) : parent::assignMember($name, $value),
             'limit' => is_int($value) ? $this->limit = $value : parent::assignMember($name, $value),
             'orderBy' => is_string($value) ? $this->orderBy = $value : parent::assignMember($name, $value),
             'page' => is_int($value) ? $this->page = $value : parent::assignMember($name, $value),

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1907be504c1be9d07aa876a6a409d4bd97224dac497dfecd7d809
  *
  * Options applicable to all messages in the request.
  */
-final class KakaoSangdamMessageRequestOptions extends \Dmorenof\SdkRuntime\DTO
+final class KakaoSangdamMessageRequestOptions extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N1907be504c1be9d07aa876a6a409d4bd97224dac497dfecd7d8092e77aac7215\RequestSchedulingSettings $schedule;
 

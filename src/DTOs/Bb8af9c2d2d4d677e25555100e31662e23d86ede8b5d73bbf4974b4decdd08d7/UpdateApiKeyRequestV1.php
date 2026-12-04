@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b
 /**
  * UpdateApiKeyRequestV1
  */
-final class UpdateApiKeyRequestV1 extends \Dmorenof\SdkRuntime\DTO
+final class UpdateApiKeyRequestV1 extends \SDKGenerator\Runtime\DTO
 {
     /**
      * List of allowed IP addresses from which this API key can be used

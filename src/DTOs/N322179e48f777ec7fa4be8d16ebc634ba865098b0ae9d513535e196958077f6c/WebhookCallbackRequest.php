@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e1
  *
  * Callback request.
  */
-final class WebhookCallbackRequest extends \Dmorenof\SdkRuntime\DTO
+final class WebhookCallbackRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique identifier of the call record, available for both Callback and Status requests.

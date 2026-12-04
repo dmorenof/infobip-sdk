@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
 /**
  * DocumentUploadMetadata
  */
-final class DocumentUploadMetadata extends \Dmorenof\SdkRuntime\DTO
+final class DocumentUploadMetadata extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'contentType',

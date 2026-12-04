@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896
  *
  * Silent Mobile Verification zero rated request verification.
  */
-final class VerifyZeroRatedRequestDto extends \Dmorenof\SdkRuntime\DTO
+final class VerifyZeroRatedRequestDto extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique request ID.<br>

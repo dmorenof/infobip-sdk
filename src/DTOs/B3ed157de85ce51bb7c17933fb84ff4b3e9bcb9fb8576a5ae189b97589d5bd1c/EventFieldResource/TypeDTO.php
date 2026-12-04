@@ -7,6 +7,6 @@ namespace InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b9
 /**
  * Field data type.
  */
-final class TypeDTO extends \Dmorenof\SdkRuntime\DTO
+final class TypeDTO extends \SDKGenerator\Runtime\DTO
 {
 }

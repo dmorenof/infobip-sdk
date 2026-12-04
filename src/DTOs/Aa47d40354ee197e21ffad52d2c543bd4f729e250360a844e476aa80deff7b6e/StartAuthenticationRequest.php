@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Aa47d40354ee197e21ffad52d2c543bd4f729e250360a844e476aa
 /**
  * StartAuthenticationRequest
  */
-final class StartAuthenticationRequest extends \Dmorenof\SdkRuntime\DTO
+final class StartAuthenticationRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'applicationId',

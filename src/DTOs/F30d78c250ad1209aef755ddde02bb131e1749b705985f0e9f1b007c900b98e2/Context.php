@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b00
  *
  * Information about the message to which the end user responded.
  */
-final class Context extends \Dmorenof\SdkRuntime\DTO
+final class Context extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Phone number or Business Scoped User ID (BSUID) of the end user.

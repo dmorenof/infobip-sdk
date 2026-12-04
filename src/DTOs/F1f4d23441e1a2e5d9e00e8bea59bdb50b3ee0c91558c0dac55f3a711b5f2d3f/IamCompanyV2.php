@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\F1f4d23441e1a2e5d9e00e8bea59bdb50b3ee0c91558c0dac55f3a
 /**
  * IamCompanyV2
  */
-final class IamCompanyV2 extends \Dmorenof\SdkRuntime\DTO
+final class IamCompanyV2 extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

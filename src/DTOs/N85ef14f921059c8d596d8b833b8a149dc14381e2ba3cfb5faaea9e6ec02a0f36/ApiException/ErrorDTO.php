@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\N85ef14f921059c8d596d8b833b8a149dc14381e2ba3cfb5faaea9e6ec02a0f36\ApiException;
 
-final class ErrorDTO extends \Dmorenof\SdkRuntime\DTO
+final class ErrorDTO extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N85ef14f921059c8d596d8b833b8a149dc14381e2ba3cfb5faaea9e6ec02a0f36\ApiException\AllOfRequestError\ServiceExceptionDTO $serviceException;
 }

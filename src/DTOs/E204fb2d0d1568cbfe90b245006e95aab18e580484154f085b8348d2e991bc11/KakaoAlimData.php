@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348
  *
  * Kakao AlimTalk-specific data used if the message is sent through a Kakao AlimTalk channel.
  */
-final class KakaoAlimData extends \Dmorenof\SdkRuntime\DTO
+final class KakaoAlimData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'validityPeriod' => [

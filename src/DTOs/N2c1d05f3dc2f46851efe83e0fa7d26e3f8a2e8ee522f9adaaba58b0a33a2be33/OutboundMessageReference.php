@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58
  *
  * Outbound message reference, if matched by the Infobip platform.
  */
-final class OutboundMessageReference extends \Dmorenof\SdkRuntime\DTO
+final class OutboundMessageReference extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the bulk of outgoing messages.

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
  *
  * Webhook triggered when there is a call event.
  */
-final class Webhook extends \Dmorenof\SdkRuntime\DTO
+final class Webhook extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'url',

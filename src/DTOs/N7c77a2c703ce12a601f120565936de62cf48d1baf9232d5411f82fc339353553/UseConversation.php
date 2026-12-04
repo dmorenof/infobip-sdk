@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82
  *
  * Used for forwarding messages to Conversations service.
  */
-final class UseConversation extends \Dmorenof\SdkRuntime\DTO
+final class UseConversation extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Flag which indicates if action is enabled.

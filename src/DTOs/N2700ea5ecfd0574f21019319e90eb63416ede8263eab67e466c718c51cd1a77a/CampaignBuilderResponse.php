@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * Response containing the request UUID for tracking the started campaign builder
  */
-final class CampaignBuilderResponse extends \Dmorenof\SdkRuntime\DTO
+final class CampaignBuilderResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique identifier for this campaign builder.

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Items information included in the incoming message.
  */
-final class MessagesApiMoEventPaymentItem extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiMoEventPaymentItem extends \SDKGenerator\Runtime\DTO
 {
     /**
      * (Apple specific) The monetary amount of the item.

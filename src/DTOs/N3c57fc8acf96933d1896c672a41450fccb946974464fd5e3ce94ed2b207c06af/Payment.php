@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N3c57fc8acf96933d1896c672a41450fccb946974464fd5e3ce94e
 /**
  * Payment
  */
-final class Payment extends \Dmorenof\SdkRuntime\DTO
+final class Payment extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'currency',
@@ -79,7 +79,7 @@ final class Payment extends \Dmorenof\SdkRuntime\DTO
             'referenceId' => is_string($value) ? $this->referenceId = $value : parent::assignMember($name, $value),
             'totalAmountOffset' => is_int($value) ? $this->totalAmountOffset = $value : parent::assignMember($name, $value),
             'totalAmountValue' => is_int($value) ? $this->totalAmountValue = $value : parent::assignMember($name, $value),
-            'transactions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->transactions = new \InfobipSDK\Collections\N3c57fc8acf96933d1896c672a41450fccb946974464fd5e3ce94ed2b207c06af\Payment\TransactionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N43838506232bad6c43fa70e5764e200c02c98fad735eeaad33d3b47abc8da5d2\PaymentTransaction::class)) : parent::assignMember($name, $value),
+            'transactions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->transactions = new \InfobipSDK\Collections\N3c57fc8acf96933d1896c672a41450fccb946974464fd5e3ce94ed2b207c06af\Payment\TransactionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N43838506232bad6c43fa70e5764e200c02c98fad735eeaad33d3b47abc8da5d2\PaymentTransaction::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

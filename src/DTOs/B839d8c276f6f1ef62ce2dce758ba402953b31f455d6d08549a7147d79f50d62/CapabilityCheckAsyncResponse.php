@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a714
 /**
  * CapabilityCheckAsyncResponse
  */
-final class CapabilityCheckAsyncResponse extends \Dmorenof\SdkRuntime\DTO
+final class CapabilityCheckAsyncResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'bulkId',
@@ -27,7 +27,7 @@ final class CapabilityCheckAsyncResponse extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'bulkId' => is_string($value) ? $this->bulkId = $value : parent::assignMember($name, $value),
-            'capabilityCheckRequestStates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->capabilityCheckRequestStates = new \InfobipSDK\Collections\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\CapabilityCheckAsyncResponse\CheckStatesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\CapabilityCheckRequestState::class)) : parent::assignMember($name, $value),
+            'capabilityCheckRequestStates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->capabilityCheckRequestStates = new \InfobipSDK\Collections\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\CapabilityCheckAsyncResponse\CheckStatesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\CapabilityCheckRequestState::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

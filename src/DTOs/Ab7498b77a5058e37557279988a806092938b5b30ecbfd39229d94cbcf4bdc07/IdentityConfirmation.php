@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Ab7498b77a5058e37557279988a806092938b5b30ecbfd39229d94
 /**
  * IdentityConfirmation
  */
-final class IdentityConfirmation extends \Dmorenof\SdkRuntime\DTO
+final class IdentityConfirmation extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'hash',

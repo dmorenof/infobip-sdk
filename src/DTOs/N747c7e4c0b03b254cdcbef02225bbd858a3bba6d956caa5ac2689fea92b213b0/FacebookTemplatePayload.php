@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N747c7e4c0b03b254cdcbef02225bbd858a3bba6d956caa5ac2689
 /**
  * FacebookTemplatePayload
  */
-class FacebookTemplatePayload extends \Dmorenof\SdkRuntime\DTO
+class FacebookTemplatePayload extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'type';

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Responses\Errors\Camara\KycMatch\V03\MatchResource;
 
-final class PostStatus404Response extends \Dmorenof\SdkRuntime\DTO
+final class PostStatus404Response extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Error code.

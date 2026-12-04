@@ -7,7 +7,7 @@ namespace InfobipSDK\Requests\SendCustomEventsBodyItem;
 /**
  * Used to match the event to an existing person profile using the provided identifier.<br> If no matching profile is found, a new profile will be automatically created.<br>**Note**: New profiles can only be created for the following identifier types: `PHONE`, `EMAIL`, or `EXTERNAL_ID`.
  */
-final class EventsBodyItemIdentifierRequest extends \Dmorenof\SdkRuntime\DTO
+final class EventsBodyItemIdentifierRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Af9b8d75feb9ef8fdc8a04b912e3888bebe39d66ecc19747cc1143
  *
  * Number Risk Score API request object
  */
-final class NrsApiRequest extends \Dmorenof\SdkRuntime\DTO
+final class NrsApiRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'consentGranted',

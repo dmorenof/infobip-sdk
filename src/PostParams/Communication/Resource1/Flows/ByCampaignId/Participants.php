@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PostParams\Communication\Resource1\Flows\ByCampaignId;
 
-final class Participants extends \Dmorenof\SdkRuntime\DTO
+final class Participants extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

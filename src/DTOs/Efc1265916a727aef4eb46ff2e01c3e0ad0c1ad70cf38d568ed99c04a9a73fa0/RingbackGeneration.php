@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Efc1265916a727aef4eb46ff2e01c3e0ad0c1ad70cf38d568ed99c
  *
  * Option to generate a consistent local ringback tone, overriding remote ringing tones. If enabled, the ringback will be generated for existing conference participants, if present, provided the new participant is added to the conference before its remote ringback starts. If the remote ringback has already started or finished, local ringback generation will not be applied.
  */
-final class RingbackGeneration extends \Dmorenof\SdkRuntime\DTO
+final class RingbackGeneration extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Flag indicating whether ringback generation is enabled. Cannot be `true` when `connectOnEarlyMedia` is `true`.

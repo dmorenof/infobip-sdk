@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Sms\Resource1\Inbox;
 
-final class Reports extends \Dmorenof\SdkRuntime\DTO
+final class Reports extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81
 /**
  * ViberBotButtonMedia
  */
-final class ViberBotButtonMedia extends \Dmorenof\SdkRuntime\DTO
+final class ViberBotButtonMedia extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Enums\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotMediaScaleType $imageScaleType;
     public string $imageUrl;

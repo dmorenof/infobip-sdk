@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Array of event objects of a single event or multiple events sent
  */
-class MessagesApiOutboundEvent extends \Dmorenof\SdkRuntime\DTO
+class MessagesApiOutboundEvent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'event',

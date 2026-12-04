@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9
  *
  * Summary of processing status for participants in a given operation.
  */
-final class FlowParticipantsReportResponse extends \Dmorenof\SdkRuntime\DTO
+final class FlowParticipantsReportResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'campaignId',
@@ -43,7 +43,7 @@ final class FlowParticipantsReportResponse extends \Dmorenof\SdkRuntime\DTO
             'callbackData' => $value === null || is_string($value) ? $this->callbackData = $value : parent::assignMember($name, $value),
             'campaignId' => is_int($value) ? $this->campaignId = $value : parent::assignMember($name, $value),
             'operationId' => is_string($value) ? $this->operationId = $value : parent::assignMember($name, $value),
-            'participants' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->participants = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\FlowParticipantsReportResponse\ParticipantsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\AddFlowParticipantResult::class)) : parent::assignMember($name, $value),
+            'participants' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->participants = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\FlowParticipantsReportResponse\ParticipantsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\AddFlowParticipantResult::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00
 /**
  * CreateAudienceRequest
  */
-final class CreateAudienceRequest extends \Dmorenof\SdkRuntime\DTO
+final class CreateAudienceRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'adAccountId',

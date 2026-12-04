@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9
  *
  * A list of person's KakaoTalk destinations.
  */
-final class CommonOttContact extends \Dmorenof\SdkRuntime\DTO
+final class CommonOttContact extends \SDKGenerator\Runtime\DTO
 {
     protected const array READ_ONLY_FIELDS = [
         'applicationId',

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348
 /**
  * BaselineComponent
  */
-class BaselineComponent extends \Dmorenof\SdkRuntime\DTO
+class BaselineComponent extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'type';

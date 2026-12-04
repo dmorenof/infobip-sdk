@@ -7,6 +7,6 @@ namespace InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226
 /**
  * Results on a current page.
  */
-final class ResultsDTO extends \Dmorenof\SdkRuntime\DTO
+final class ResultsDTO extends \SDKGenerator\Runtime\DTO
 {
 }

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Go-To action is used to go back to some specified action that was already executed in the scenario and continue the execution from that point.
  */
-final class GoToN13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a extends \Dmorenof\SdkRuntime\DTO
+final class GoToN13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'goTo_',

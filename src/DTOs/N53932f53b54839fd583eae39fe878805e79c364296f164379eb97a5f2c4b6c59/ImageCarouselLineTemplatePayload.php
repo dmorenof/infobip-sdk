@@ -36,7 +36,7 @@ final class ImageCarouselLineTemplatePayload extends \InfobipSDK\DTOs\N53932f53b
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'columns' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->columns = new \InfobipSDK\Collections\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\ImageCarouselLineTemplatePayload\ColumnsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\ImageCarouselColumn::class)) : parent::assignMember($name, $value),
+            'columns' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->columns = new \InfobipSDK\Collections\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\ImageCarouselLineTemplatePayload\ColumnsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\ImageCarouselColumn::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

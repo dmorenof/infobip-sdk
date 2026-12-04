@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Af9b8d75feb9ef8fdc8a04b912e3888bebe39d66ecc19747cc1143
  *
  * Detailed information about velocity.
  */
-final class VelocitySummaryDetailed extends \Dmorenof\SdkRuntime\DTO
+final class VelocitySummaryDetailed extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'count' => [

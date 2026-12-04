@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N0b5f1ca361e90fa0a3f8b907dc53fa34f06ccd85fde4d07f80394
 /**
  * whatsappPaymentNotification
  */
-final class PaymentNotification extends \Dmorenof\SdkRuntime\DTO
+final class PaymentNotification extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'callbackData' => [
@@ -128,7 +128,7 @@ final class PaymentNotification extends \Dmorenof\SdkRuntime\DTO
             'referenceId' => is_string($value) ? $this->referenceId = $value : parent::assignMember($name, $value),
             'totalAmountOffset' => is_int($value) ? $this->totalAmountOffset = $value : parent::assignMember($name, $value),
             'totalAmountValue' => is_int($value) ? $this->totalAmountValue = $value : parent::assignMember($name, $value),
-            'transactions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->transactions = new \InfobipSDK\Collections\N0b5f1ca361e90fa0a3f8b907dc53fa34f06ccd85fde4d07f80394e60f5f23c99\PaymentNotification\TransactionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N0b5f1ca361e90fa0a3f8b907dc53fa34f06ccd85fde4d07f80394e60f5f23c99\PaymentTransactionNotification::class)) : parent::assignMember($name, $value),
+            'transactions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->transactions = new \InfobipSDK\Collections\N0b5f1ca361e90fa0a3f8b907dc53fa34f06ccd85fde4d07f80394e60f5f23c99\PaymentNotification\TransactionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N0b5f1ca361e90fa0a3f8b907dc53fa34f06ccd85fde4d07f80394e60f5f23c99\PaymentTransactionNotification::class)) : parent::assignMember($name, $value),
             'type' => is_string($value) ? $this->type = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N60d0e6d5cbcf8382b5a6bad1f38781f71991c7ea63dad2e6ec22d
  *
  * Markup Language record callback request object. Sent to the callback URL configured on the Record instruction when a recording is started, stopped, or fully processed. Extends the instructions callback payload with the recorded file identifier and the current recording status.
  */
-final class RecordCallbackRequest extends \Dmorenof\SdkRuntime\DTO
+final class RecordCallbackRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique identifier of the call.

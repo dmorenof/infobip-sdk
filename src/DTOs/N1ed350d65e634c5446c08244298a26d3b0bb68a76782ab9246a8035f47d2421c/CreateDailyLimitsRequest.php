@@ -10,7 +10,7 @@ namespace InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a80
  * Request to create daily limits.
  * Example: {"limits":[{"countryCode":"US","messageCountLimit":1000},{"countryCode":"GB","messageCountLimit":500}]}
  */
-final class CreateDailyLimitsRequest extends \Dmorenof\SdkRuntime\DTO
+final class CreateDailyLimitsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'limits',
@@ -36,7 +36,7 @@ final class CreateDailyLimitsRequest extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'limits' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->limits = new \InfobipSDK\Collections\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CreateDailyLimitsRequest\LimitsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CountryLimitRequest::class)) : parent::assignMember($name, $value),
+            'limits' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->limits = new \InfobipSDK\Collections\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CreateDailyLimitsRequest\LimitsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CountryLimitRequest::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

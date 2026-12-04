@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31
  * ConversationApiModel
  * Example: {"topic":"Topic","summary":"Summary","status":"OPEN","priority":"HIGH","queueId":"6f2e6c5a-e4ca-48c6-bc0a-d9c18479743a","agentId":"c856e230-a8cd-498b-9996-42bbed35029a"}
  */
-final class ConversationApiModel extends \Dmorenof\SdkRuntime\DTO
+final class ConversationApiModel extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'agentId' => [

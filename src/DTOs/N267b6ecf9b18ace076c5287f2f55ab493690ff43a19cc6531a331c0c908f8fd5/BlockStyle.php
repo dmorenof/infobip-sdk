@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331
  *
  * Style applied to a single block of a bubble.
  */
-final class BlockStyle extends \Dmorenof\SdkRuntime\DTO
+final class BlockStyle extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Background color of the block as a hexadecimal color code.

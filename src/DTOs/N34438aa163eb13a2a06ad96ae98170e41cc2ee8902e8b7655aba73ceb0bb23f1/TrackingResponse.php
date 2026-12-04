@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba7
  *
  * Tracking details of the domain.
  */
-final class TrackingResponse extends \Dmorenof\SdkRuntime\DTO
+final class TrackingResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates whether tracking of clicks is enabled.

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e1
  *
  * Status request.
  */
-final class StatusRequest extends \Dmorenof\SdkRuntime\DTO
+final class StatusRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'calculatedDuration' => [

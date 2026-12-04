@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Address of the importer. Required when catalogId is not provided.
  */
-final class MessagesApiMessageOrderImporterAddress extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiMessageOrderImporterAddress extends \SDKGenerator\Runtime\DTO
 {
     /**
      * City name.

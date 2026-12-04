@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F6fe07754dbab8be58eaa18cf7a5d306bd0a320e1642529931d050
  *
  * Template body containing the actual message text for a specific language.
  */
-final class TemplateBody extends \Dmorenof\SdkRuntime\DTO
+final class TemplateBody extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'language',

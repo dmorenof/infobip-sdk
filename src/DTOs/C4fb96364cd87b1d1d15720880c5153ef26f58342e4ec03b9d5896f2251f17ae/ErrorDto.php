@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896
  *
  * Error object describing occurred error, present only if an error has occurred.
  */
-final class ErrorDto extends \Dmorenof\SdkRuntime\DTO
+final class ErrorDto extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'id' => [

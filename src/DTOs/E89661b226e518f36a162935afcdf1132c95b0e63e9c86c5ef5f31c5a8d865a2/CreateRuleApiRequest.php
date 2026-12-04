@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31
  * CreateRuleApiRequest
  * Example: [{"priority":"URGENT","queueId":"448bf76d-0047-49a3-93a4-ea8722d6aeaa","enabled":true,"name":"First Rule","routeOnlyDuringWorkingHours":true,"expression":{"$or":[{"$eq":{"message.channel":"WHATSAPP"}},{"$eq":{"message.channel":"LIVE_CHAT"}}]}},{"priority":"HIGH","queueId":"448bf76d-0047-49a3-93a4-ea8722d7aeab","enabled":true,"name":"Second Rule","routeOnlyDuringWorkingHours":false,"expression":{"$and":[{"$eq":{"message.channel":"TELEGRAM"}},{"$eq":{"customer.country":"Croatia"}}]}},{"priority":"NORMAL","queueId":"39b52b7f-db13-4c47-9b6e-de2ba91df62g","queueName":"Third Queue","enabled":true,"name":"Third Rule","routeOnlyDuringWorkingHours":false,"expression":{"$eq":{"message.channel":"VIBER"}}}]
  */
-final class CreateRuleApiRequest extends \Dmorenof\SdkRuntime\DTO
+final class CreateRuleApiRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'expression',

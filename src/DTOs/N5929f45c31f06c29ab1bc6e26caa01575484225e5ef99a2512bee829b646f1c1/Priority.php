@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N5929f45c31f06c29ab1bc6e26caa01575484225e5ef99a2512bee
  *
  * Priorities of the senders that can be defined in case there is more than one sender for a destination country.
  */
-final class Priority extends \Dmorenof\SdkRuntime\DTO
+final class Priority extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'priority',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * Answering machine detection configuration of a Number Masking call. Detection will be performed only on the callee side of the call.
  */
-final class NumberMaskingMachineDetection extends \Dmorenof\SdkRuntime\DTO
+final class NumberMaskingMachineDetection extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Duration of machine detection. Higher values will increase the accuracy of machine detection, but will also increase the time it takes to detect a machine.

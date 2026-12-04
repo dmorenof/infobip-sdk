@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b
 /**
  * CampaignSettings
  */
-final class CampaignSettings extends \Dmorenof\SdkRuntime\DTO
+final class CampaignSettings extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'maxDailyAttemptsPerCampaign' => [

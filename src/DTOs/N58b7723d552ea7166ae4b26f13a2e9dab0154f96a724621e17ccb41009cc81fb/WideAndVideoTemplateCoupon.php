@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb
  *
  * Coupon content.
  */
-final class WideAndVideoTemplateCoupon extends \Dmorenof\SdkRuntime\DTO
+final class WideAndVideoTemplateCoupon extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'description',

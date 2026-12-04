@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Ccaas\Resource1\Conversations\ByConversationId\Notes;
 
-final class ByNoteId extends \Dmorenof\SdkRuntime\DTO
+final class ByNoteId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'conversationId',

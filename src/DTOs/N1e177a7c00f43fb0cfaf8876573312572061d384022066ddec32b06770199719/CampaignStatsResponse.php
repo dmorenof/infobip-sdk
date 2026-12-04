@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b
 /**
  * CampaignStatsResponse
  */
-final class CampaignStatsResponse extends \Dmorenof\SdkRuntime\DTO
+final class CampaignStatsResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Average score across all participants in the campaign.

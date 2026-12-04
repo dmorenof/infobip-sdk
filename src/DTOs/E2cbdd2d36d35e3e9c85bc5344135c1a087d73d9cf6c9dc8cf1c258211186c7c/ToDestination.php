@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c25
  *
  * An array of destination objects for where messages are being sent. A valid destination is required.
  */
-final class ToDestination extends \Dmorenof\SdkRuntime\DTO
+final class ToDestination extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'to',

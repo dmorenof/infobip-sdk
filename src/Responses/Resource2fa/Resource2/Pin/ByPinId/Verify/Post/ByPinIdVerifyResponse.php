@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Responses\Resource2fa\Resource2\Pin\ByPinId\Verify\Post;
 
-final class ByPinIdVerifyResponse extends \Dmorenof\SdkRuntime\DTO
+final class ByPinIdVerifyResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'attemptsRemaining' => [

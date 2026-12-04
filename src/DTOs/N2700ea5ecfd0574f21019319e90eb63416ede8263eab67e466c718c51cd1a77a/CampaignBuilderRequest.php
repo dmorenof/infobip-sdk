@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * Request to start building campaign using AI assistant.
  */
-class CampaignBuilderRequest extends \Dmorenof\SdkRuntime\DTO
+class CampaignBuilderRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'brandId',

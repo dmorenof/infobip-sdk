@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\B28487c847ed2327e816f04e75efdaf507ffcf1d938d91963e2ce7
 /**
  * BulkStatusResponse
  */
-final class BulkStatusResponse extends \Dmorenof\SdkRuntime\DTO
+final class BulkStatusResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique ID assigned to the request if messaging multiple recipients or sending multiple messages via a single API request.

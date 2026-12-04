@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed944274
  *
  * Geolocation data such as Country and City.
  */
-final class GeoLocationInfoWrapper extends \Dmorenof\SdkRuntime\DTO
+final class GeoLocationInfoWrapper extends \SDKGenerator\Runtime\DTO
 {
     /**
      * City where the user action is recorded.

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b09
 /**
  * PushConfigurationResponse
  */
-final class PushConfigurationResponse extends \Dmorenof\SdkRuntime\DTO
+final class PushConfigurationResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Flag indicating whether the Android push notification config is set.

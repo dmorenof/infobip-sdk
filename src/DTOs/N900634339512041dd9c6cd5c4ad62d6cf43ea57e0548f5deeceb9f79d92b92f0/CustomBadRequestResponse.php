@@ -10,7 +10,7 @@ namespace InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9
  * Bad request
  * Example: {"type":"about:blank","title":"Bad Request","status":400,"detail":"Failed to read request","instance":"/moments/1/flows/200000000000001/participants"}
  */
-final class CustomBadRequestResponse extends \Dmorenof\SdkRuntime\DTO
+final class CustomBadRequestResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'detail',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * Campaign message flow for 10DLC campaigns
  */
-final class TenDlcCampaignBuilderResultMessageFlow extends \Dmorenof\SdkRuntime\DTO
+final class TenDlcCampaignBuilderResultMessageFlow extends \SDKGenerator\Runtime\DTO
 {
     /**
      * First example message

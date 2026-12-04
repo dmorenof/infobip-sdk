@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N97cb4ba23432eb0e600ef0617ae1982d499839ef41226973c71df
  *
  * Array of message destination addresses. Maximum number of destination addresses is 20k.
  */
-final class Destination extends \Dmorenof\SdkRuntime\DTO
+final class Destination extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'to',

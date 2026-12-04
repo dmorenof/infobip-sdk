@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Af9b8d75feb9ef8fdc8a04b912e3888bebe39d66ecc19747cc1143
  *
  * Tenure response object
  */
-final class Tenure extends \Dmorenof\SdkRuntime\DTO
+final class Tenure extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Date of the first interaction with the phone number, in ISO 8601 format

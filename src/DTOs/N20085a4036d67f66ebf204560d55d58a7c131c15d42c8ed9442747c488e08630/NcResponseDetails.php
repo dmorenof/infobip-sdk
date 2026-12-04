@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed944274
  *
  * Collection of lookup results.
  */
-final class NcResponseDetails extends \Dmorenof\SdkRuntime\DTO
+final class NcResponseDetails extends \SDKGenerator\Runtime\DTO
 {
     protected const array READ_ONLY_FIELDS = [
         'imsi',

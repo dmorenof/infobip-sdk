@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa
  *
  * Template header. Can be `image`, `document`, `video`, `location` or `text`.
  */
-class HeaderApiData extends \Dmorenof\SdkRuntime\DTO
+class HeaderApiData extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'format';

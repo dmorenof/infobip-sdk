@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * WhatsApp custom data. To meet the criteria, all of the provided custom data pairs must match.
  */
-final class CustomDataEntry extends \Dmorenof\SdkRuntime\DTO
+final class CustomDataEntry extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'key',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348
  *
  * The message destination address.
  */
-final class To extends \Dmorenof\SdkRuntime\DTO
+final class To extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Destination email address.

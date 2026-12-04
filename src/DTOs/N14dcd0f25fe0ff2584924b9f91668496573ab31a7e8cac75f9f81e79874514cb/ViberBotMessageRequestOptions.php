@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81
  *
  * Options applicable to all messages in the request.
  */
-final class ViberBotMessageRequestOptions extends \Dmorenof\SdkRuntime\DTO
+final class ViberBotMessageRequestOptions extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\RequestSchedulingSettings $schedule;
 

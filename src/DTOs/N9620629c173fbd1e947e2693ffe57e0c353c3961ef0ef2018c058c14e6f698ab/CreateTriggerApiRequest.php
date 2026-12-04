@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058
  * CreateTriggerApiRequest
  * Example: {"title":"AJ Queue","expression":{"$neq":{"queue":"AJ Queue"}},"isEnabled":true,"formId":"75f57446-1d65-478a-87ed-22d17dc3d077"}
  */
-final class CreateTriggerApiRequest extends \Dmorenof\SdkRuntime\DTO
+final class CreateTriggerApiRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'expression',

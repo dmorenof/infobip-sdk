@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * CaptureDtmf action collects DTMF input from the caller.
  */
-final class CaptureDtmf extends \Dmorenof\SdkRuntime\DTO
+final class CaptureDtmf extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'action',

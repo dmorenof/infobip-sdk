@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * An array of shipping information. For WhatsApp only one item allowed, for Apple many allowed.
  */
-final class MessagesApiMessageShipping extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiMessageShipping extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

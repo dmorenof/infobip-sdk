@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daa
  *
  * Set of push-specific attributes
  */
-final class PushApiInstanceSystemData extends \Dmorenof\SdkRuntime\DTO
+final class PushApiInstanceSystemData extends \SDKGenerator\Runtime\DTO
 {
     protected const array READ_ONLY_FIELDS = [
         'appVersion',

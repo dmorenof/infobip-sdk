@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * Array of click to call messages to be sent.
  */
-final class ClickToCallApiMessage extends \Dmorenof\SdkRuntime\DTO
+final class ClickToCallApiMessage extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'destinationA',

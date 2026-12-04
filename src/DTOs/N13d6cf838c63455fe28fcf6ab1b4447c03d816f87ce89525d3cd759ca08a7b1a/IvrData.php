@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Fields representing details about IVR, if outbound IVR is being used. If the call was not IVR, the field will be null.
  */
-final class IvrData extends \Dmorenof\SdkRuntime\DTO
+final class IvrData extends \SDKGenerator\Runtime\DTO
 {
     /**
      * JSON object showing the result of every CollectAction in IVR scenario in the form of key/value pairs, where the key is CollectAction variable and pair is collected DTMF.

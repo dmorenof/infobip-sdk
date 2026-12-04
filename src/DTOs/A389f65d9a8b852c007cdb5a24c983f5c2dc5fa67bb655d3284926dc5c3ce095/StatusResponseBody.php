@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\A389f65d9a8b852c007cdb5a24c983f5c2dc5fa67bb655d3284926
 /**
  * StatusResponseBody
  */
-final class StatusResponseBody extends \Dmorenof\SdkRuntime\DTO
+final class StatusResponseBody extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'requestId',

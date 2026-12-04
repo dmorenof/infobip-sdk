@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31
  * AssignAgentApiRequest
  * Example: {"agentId":"c856e230-a8cd-498b-9996-42bbed35029a"}
  */
-final class AssignAgentApiRequest extends \Dmorenof\SdkRuntime\DTO
+final class AssignAgentApiRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'agentId',

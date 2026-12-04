@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97
  *
  * Tappable actions defined over areas of the imagemap.
  */
-class ImagemapAction extends \Dmorenof\SdkRuntime\DTO
+class ImagemapAction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

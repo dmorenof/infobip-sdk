@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c15
  *
  * Properties of the events that provide playback results.
  */
-final class PlayProperties extends \Dmorenof\SdkRuntime\DTO
+final class PlayProperties extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Collected DTMF input that stopped the file playback.

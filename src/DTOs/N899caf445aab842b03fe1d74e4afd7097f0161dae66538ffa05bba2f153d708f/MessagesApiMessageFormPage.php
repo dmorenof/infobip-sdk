@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * An array of different pages to be shown in the form. If INTRO page is included it will always appear first.
  */
-class MessagesApiMessageFormPage extends \Dmorenof\SdkRuntime\DTO
+class MessagesApiMessageFormPage extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

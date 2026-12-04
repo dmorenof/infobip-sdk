@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Configuration of a single failover step
  */
-final class MessagesApiTemplateFailover extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiTemplateFailover extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'channel',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690
  *
  * List of phones, emails and other information how a person can be contacted.
  */
-final class MergeContactInformationV3DocsSchema extends \Dmorenof\SdkRuntime\DTO
+final class MergeContactInformationV3DocsSchema extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'identifier' => [

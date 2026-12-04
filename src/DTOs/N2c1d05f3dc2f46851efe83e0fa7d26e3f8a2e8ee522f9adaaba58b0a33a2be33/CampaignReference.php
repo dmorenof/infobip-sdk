@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58
  *
  * Campaign reference, if matched by the Infobip platform.
  */
-final class CampaignReference extends \Dmorenof\SdkRuntime\DTO
+final class CampaignReference extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'campaignId' => [

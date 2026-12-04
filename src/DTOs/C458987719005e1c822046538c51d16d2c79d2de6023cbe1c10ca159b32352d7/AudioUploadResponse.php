@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca1
  *
  * Response containing the uploaded audio file identifier.
  */
-final class AudioUploadResponse extends \Dmorenof\SdkRuntime\DTO
+final class AudioUploadResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'audioId',

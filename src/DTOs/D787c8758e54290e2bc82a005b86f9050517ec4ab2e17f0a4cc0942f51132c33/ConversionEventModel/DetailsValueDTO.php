@@ -7,6 +7,6 @@ namespace InfobipSDK\DTOs\D787c8758e54290e2bc82a005b86f9050517ec4ab2e17f0a4cc094
 /**
  * Example: {"currency":"USD","value":123}
  */
-final class DetailsValueDTO extends \Dmorenof\SdkRuntime\DTO
+final class DetailsValueDTO extends \SDKGenerator\Runtime\DTO
 {
 }

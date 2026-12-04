@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded9
 /**
  * TemplatesResponse
  */
-final class TemplatesApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class TemplatesApiResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * List of all templates for given sender.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PostParams\NumberRegistration\Resource1;
 
-final class Documents extends \Dmorenof\SdkRuntime\DTO
+final class Documents extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

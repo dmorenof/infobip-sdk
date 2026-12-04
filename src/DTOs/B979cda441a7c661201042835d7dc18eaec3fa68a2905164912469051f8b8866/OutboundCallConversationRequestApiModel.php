@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469
  * OutboundCallConversationRequestApiModel
  * Example: {"from":"385998779621","to":"38761123123","agentId":"2010EA93ABC142E812C19F529BCBD22F","voiceClientType":"PSTN"}
  */
-final class OutboundCallConversationRequestApiModel extends \Dmorenof\SdkRuntime\DTO
+final class OutboundCallConversationRequestApiModel extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'agentId',

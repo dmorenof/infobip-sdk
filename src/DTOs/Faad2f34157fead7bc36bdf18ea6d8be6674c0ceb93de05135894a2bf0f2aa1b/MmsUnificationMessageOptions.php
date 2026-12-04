@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a
  *
  * Message options.
  */
-final class MmsUnificationMessageOptions extends \Dmorenof\SdkRuntime\DTO
+final class MmsUnificationMessageOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'campaignReferenceId' => [

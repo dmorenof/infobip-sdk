@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daa
 /**
  * ContactInformationEmail
  */
-final class ContactInformationEmail extends \Dmorenof\SdkRuntime\DTO
+final class ContactInformationEmail extends \SDKGenerator\Runtime\DTO
 {
     public string $address;
 

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N49bee00604d221bf98890cc8ca36403a588d28255383650998e0c
  *
  * Recipient information such as IP address, device type, OS, device name, user agent.
  */
-final class RecipientInfo extends \Dmorenof\SdkRuntime\DTO
+final class RecipientInfo extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Device name of the action originating device.

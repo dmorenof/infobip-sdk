@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Aa47d40354ee197e21ffad52d2c543bd4f729e250360a844e476aa
 /**
  * StartAuthenticationResponse
  */
-final class StartAuthenticationResponse extends \Dmorenof\SdkRuntime\DTO
+final class StartAuthenticationResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Call status, e.g. `PENDING_ACCEPTED`.

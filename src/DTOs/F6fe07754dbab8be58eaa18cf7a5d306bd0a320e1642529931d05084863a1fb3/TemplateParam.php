@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F6fe07754dbab8be58eaa18cf7a5d306bd0a320e1642529931d050
  *
  * Variable parameter definition for template placeholders.
  */
-final class TemplateParam extends \Dmorenof\SdkRuntime\DTO
+final class TemplateParam extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'example',

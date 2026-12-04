@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b00
  *
  * Event options.
  */
-final class WhatsAppEventOptions extends \Dmorenof\SdkRuntime\DTO
+final class WhatsAppEventOptions extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\Platform $platform;
     public \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\ValidityPeriod $validityPeriod;

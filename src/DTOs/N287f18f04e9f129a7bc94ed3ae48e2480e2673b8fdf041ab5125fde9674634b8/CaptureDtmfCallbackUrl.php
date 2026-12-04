@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * Callback URL configuration for captureDtmf action.
  */
-final class CaptureDtmfCallbackUrl extends \Dmorenof\SdkRuntime\DTO
+final class CaptureDtmfCallbackUrl extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'url',

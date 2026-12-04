@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2
 /**
  * EditPlatformParametersApiRequest
  */
-final class EditPlatformParametersApiRequest extends \Dmorenof\SdkRuntime\DTO
+final class EditPlatformParametersApiRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'platform',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * The number pool to be used with the campaign.
  */
-final class NumberPool extends \Dmorenof\SdkRuntime\DTO
+final class NumberPool extends \SDKGenerator\Runtime\DTO
 {
     /**
      * NNID of number pool

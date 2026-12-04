@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * List of criteria that should match route. For a route to match, any criterion should be met.
  */
-final class SearchCriteria extends \Dmorenof\SdkRuntime\DTO
+final class SearchCriteria extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Phone number or regular expression pattern representing the phone number. Applies to all search criteria types except `WEBRTC`. Examples: `41793026727`, `41793(.+)`.

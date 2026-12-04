@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469
  * TransferToExternalRequest
  * Example: {"externalNumber":"41792036727","from":"41793026834"}
  */
-final class TransferToExternalRequest extends \Dmorenof\SdkRuntime\DTO
+final class TransferToExternalRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Valid phone number in the E.164 format to which a call should be transferred.

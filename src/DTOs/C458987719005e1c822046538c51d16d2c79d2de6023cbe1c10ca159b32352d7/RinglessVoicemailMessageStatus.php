@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca1
  *
  * Acceptance status for a single message.
  */
-final class RinglessVoicemailMessageStatus extends \Dmorenof\SdkRuntime\DTO
+final class RinglessVoicemailMessageStatus extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'messageId',

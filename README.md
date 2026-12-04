@@ -36,7 +36,7 @@ composer require sdk-generator/infobip-sdk
 use InfobipSDK\Configuration;
 use InfobipSDK\InfobipOpenAPISpecificationSDK;
 use InfobipSDK\Resource2fa\Resource2\Applications;
-use Dmorenof\SdkRuntime\Security\SecurityCredentials;
+use SDKGenerator\Runtime\Security\SecurityCredentials;
 
 $configuration = new Configuration();
 $configuration->baseUrl = 'https://YOUR-BASE-URL.api.infobip.com'; // your personal base URL
@@ -74,7 +74,7 @@ The same example is in [examples/quickstart.php](examples/quickstart.php). Every
 ## Handling errors
 
 ```php
-use Dmorenof\SdkRuntime\ApiException;
+use SDKGenerator\Runtime\ApiException;
 
 try {
     // ... any call from the quick start

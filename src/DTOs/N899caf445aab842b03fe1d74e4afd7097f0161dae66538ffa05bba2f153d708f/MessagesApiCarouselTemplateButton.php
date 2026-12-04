@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * List of buttons of a card.
  */
-class MessagesApiCarouselTemplateButton extends \Dmorenof\SdkRuntime\DTO
+class MessagesApiCarouselTemplateButton extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

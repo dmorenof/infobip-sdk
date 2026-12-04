@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a714
  *
  * Media information associated with the file message.
  */
-final class RcsMediaSizeInfo extends \Dmorenof\SdkRuntime\DTO
+final class RcsMediaSizeInfo extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Total compressed size of all media assets in bytes. Compression is done by the provider.

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97
  *
  * Styles applied to the bubble blocks.
  */
-final class ContainerStyle extends \Dmorenof\SdkRuntime\DTO
+final class ContainerStyle extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\BlockStyle $body;
     public \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\BlockStyle $footer;

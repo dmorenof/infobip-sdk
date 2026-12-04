@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N53ea038e2044401649ce25e79296cd97fe7d6f7f97d15a035e414
  *
  * Suppression get response.
  */
-final class SuppressionInfo extends \Dmorenof\SdkRuntime\DTO
+final class SuppressionInfo extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdDate',

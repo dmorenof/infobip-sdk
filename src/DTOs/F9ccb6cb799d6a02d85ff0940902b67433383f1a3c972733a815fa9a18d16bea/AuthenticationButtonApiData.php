@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa
  *
  * Authentication template buttons. Has to be either a 'copy code' button or 'one-tap' button.
  */
-class AuthenticationButtonApiData extends \Dmorenof\SdkRuntime\DTO
+class AuthenticationButtonApiData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'otpType',

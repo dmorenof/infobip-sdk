@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82
 /**
  * MmsConfigurations
  */
-final class MmsConfigurations extends \Dmorenof\SdkRuntime\DTO
+final class MmsConfigurations extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'totalCount' => [
@@ -29,7 +29,7 @@ final class MmsConfigurations extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'configurations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->configurations = new \InfobipSDK\Collections\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MmsConfigurations\ConfigurationsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MmsConfiguration::class)) : parent::assignMember($name, $value),
+            'configurations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->configurations = new \InfobipSDK\Collections\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MmsConfigurations\ConfigurationsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MmsConfiguration::class)) : parent::assignMember($name, $value),
             'totalCount' => is_int($value) ? $this->totalCount = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

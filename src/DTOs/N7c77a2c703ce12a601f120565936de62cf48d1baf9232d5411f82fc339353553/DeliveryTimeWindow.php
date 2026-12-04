@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82
  *
  * Used to specify a time-window in which a response message is allowed to be sent. If not defined there is no limitation when message will be sent.
  */
-final class DeliveryTimeWindow extends \Dmorenof\SdkRuntime\DTO
+final class DeliveryTimeWindow extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'days',
