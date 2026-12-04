@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270
  *
  * Details about the communication channel associated with this event.
  */
-final class ChannelDataDeleted extends \Dmorenof\SdkRuntime\DTO
+final class ChannelDataDeleted extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Application ID.

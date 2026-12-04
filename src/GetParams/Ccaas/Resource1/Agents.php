@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Ccaas\Resource1;
 
-final class Agents extends \Dmorenof\SdkRuntime\DTO
+final class Agents extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

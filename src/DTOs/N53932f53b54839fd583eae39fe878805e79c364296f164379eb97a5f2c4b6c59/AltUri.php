@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97
  *
  * Optional alternative URI used on desktop clients.
  */
-final class AltUri extends \Dmorenof\SdkRuntime\DTO
+final class AltUri extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'desktop' => [

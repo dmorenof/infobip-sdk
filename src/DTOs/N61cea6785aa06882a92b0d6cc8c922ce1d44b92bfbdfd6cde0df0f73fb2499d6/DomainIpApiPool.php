@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0
  *
  * IP pools assigned to the domain. Assigned IP pools with the lowest priority value have the highest sending precedence.
  */
-final class DomainIpApiPool extends \Dmorenof\SdkRuntime\DTO
+final class DomainIpApiPool extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',
@@ -59,7 +59,7 @@ final class DomainIpApiPool extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'ips' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->ips = new \InfobipSDK\Collections\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\DomainIpApiPool\IpsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpResponse::class)) : parent::assignMember($name, $value),
+            'ips' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->ips = new \InfobipSDK\Collections\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\DomainIpApiPool\IpsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpResponse::class)) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'priority' => is_int($value) ? $this->priority = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

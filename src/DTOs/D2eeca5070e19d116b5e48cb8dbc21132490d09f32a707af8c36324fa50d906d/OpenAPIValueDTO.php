@@ -7,6 +7,6 @@ namespace InfobipSDK\DTOs\D2eeca5070e19d116b5e48cb8dbc21132490d09f32a707af8c3632
 /**
  * OpenAPI schema.
  */
-final class OpenAPIValueDTO extends \Dmorenof\SdkRuntime\DTO
+final class OpenAPIValueDTO extends \SDKGenerator\Runtime\DTO
 {
 }

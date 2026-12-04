@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\N46339420b556d1893a150250c0e3220eb8057cd2fc4110e601753f705fc1f8c4\SimpleReport;
 
-final class MessageDTO extends \Dmorenof\SdkRuntime\DTO
+final class MessageDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array WRITE_ONLY_FIELDS = [
         'text',

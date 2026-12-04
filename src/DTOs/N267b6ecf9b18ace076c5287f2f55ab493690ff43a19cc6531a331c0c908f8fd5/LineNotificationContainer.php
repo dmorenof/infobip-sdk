@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331
  *
  * Container that defines the layout of the message, either a single bubble or a carousel of bubbles.
  */
-class LineNotificationContainer extends \Dmorenof\SdkRuntime\DTO
+class LineNotificationContainer extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'type';

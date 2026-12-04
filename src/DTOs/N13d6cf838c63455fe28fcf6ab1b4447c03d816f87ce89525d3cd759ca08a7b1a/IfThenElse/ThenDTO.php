@@ -7,6 +7,6 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
 /**
  * The actions to execute if condition is evaluated to true.
  */
-final class ThenDTO extends \Dmorenof\SdkRuntime\DTO
+final class ThenDTO extends \SDKGenerator\Runtime\DTO
 {
 }

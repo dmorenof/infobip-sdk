@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31
  * WebFormApiResponse
  * Example: {"id":"7646c2ff-916d-46f1-9c53-5273476ed505","name":"Test WebForm","channel":"EMAIL","destination":"destination&#64;email.test","url":"/ccaas/1/web-forms/7646c2ff-916d-46f1-9c53-5273476ed505/post","enabled":true,"createdAt":"2023-11-01T00:00:00.000+00:00","updatedAt":"2023-11-01T00:00:00.000+00:00","tagIds":["2423d4c7-23da-422a-9f15-ca08006051ea","2664c7c3-f546-4073-a961-b94aed465ee8"]}
  */
-final class WebFormApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class WebFormApiResponse extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationChannel $channel;
     /**

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * Summary information about a single brand appeal.
  */
-final class BrandAppealPreview extends \Dmorenof\SdkRuntime\DTO
+final class BrandAppealPreview extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique identifier of the appeal.

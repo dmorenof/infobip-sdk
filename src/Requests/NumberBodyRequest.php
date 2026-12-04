@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Requests;
 
-final class NumberBodyRequest extends \Dmorenof\SdkRuntime\DTO
+final class NumberBodyRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'pin',

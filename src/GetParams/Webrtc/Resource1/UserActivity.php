@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Webrtc\Resource1;
 
-final class UserActivity extends \Dmorenof\SdkRuntime\DTO
+final class UserActivity extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'identity',

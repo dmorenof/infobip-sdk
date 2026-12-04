@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\NumberRegistration\Resource1\Brands\ByBrandId\Vets;
 
-final class ByVetId extends \Dmorenof\SdkRuntime\DTO
+final class ByVetId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'brandId',

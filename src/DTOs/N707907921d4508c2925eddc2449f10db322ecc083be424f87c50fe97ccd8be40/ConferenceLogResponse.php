@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N707907921d4508c2925eddc2449f10db322ecc083be424f87c50f
 /**
  * ConferenceLogResponse
  */
-final class ConferenceLogResponse extends \Dmorenof\SdkRuntime\DTO
+final class ConferenceLogResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'conferenceId' => [
@@ -64,7 +64,7 @@ final class ConferenceLogResponse extends \Dmorenof\SdkRuntime\DTO
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'platform' => $value instanceof \stdClass ? $this->platform = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\Platform($value) : parent::assignMember($name, $value),
             'recording' => $value instanceof \stdClass ? $this->recording = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ConferenceRecordingLog($value) : parent::assignMember($name, $value),
-            'sessions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->sessions = new \InfobipSDK\Collections\N707907921d4508c2925eddc2449f10db322ecc083be424f87c50fe97ccd8be40\ConferenceLogResponse\SessionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ParticipantSession::class)) : parent::assignMember($name, $value),
+            'sessions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->sessions = new \InfobipSDK\Collections\N707907921d4508c2925eddc2449f10db322ecc083be424f87c50fe97ccd8be40\ConferenceLogResponse\SessionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ParticipantSession::class)) : parent::assignMember($name, $value),
             'startTime' => is_string($value) ? $this->startTime = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

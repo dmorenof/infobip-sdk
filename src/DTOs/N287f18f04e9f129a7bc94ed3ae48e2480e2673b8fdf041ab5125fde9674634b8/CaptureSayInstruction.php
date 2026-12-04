@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * Text-to-speech content to say before capturing DTMF input.
  */
-final class CaptureSayInstruction extends \Dmorenof\SdkRuntime\DTO
+final class CaptureSayInstruction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'text',

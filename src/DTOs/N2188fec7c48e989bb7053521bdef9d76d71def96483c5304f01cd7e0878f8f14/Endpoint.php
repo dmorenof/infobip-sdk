@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
  *
  * Details about participant.
  */
-class Endpoint extends \Dmorenof\SdkRuntime\DTO
+class Endpoint extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'type';

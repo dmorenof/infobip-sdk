@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Requests;
 
-final class UpdateBodyRequest extends \Dmorenof\SdkRuntime\DTO
+final class UpdateBodyRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array READ_ONLY_FIELDS = [
         'computedAttributes',

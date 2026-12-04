@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b00
  *
  * Header of a message containing one or more [interactive elements](https://www.infobip.com/docs/whatsapp/message-types-and-templates/free-form-messages#available-interactive-formats).
  */
-class InteractiveMultiProductHeaderContent extends \Dmorenof\SdkRuntime\DTO
+class InteractiveMultiProductHeaderContent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

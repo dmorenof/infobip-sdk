@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b00
  *
  * Template data. Values have to be set as registered in the template.
  */
-final class TemplateDataContent extends \Dmorenof\SdkRuntime\DTO
+final class TemplateDataContent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'body',
@@ -28,7 +28,7 @@ final class TemplateDataContent extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'buttons' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->buttons = new \InfobipSDK\Collections\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\TemplateDataContent\ButtonsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\TemplateButtonContent::class)) : parent::assignMember($name, $value),
+            'buttons' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->buttons = new \InfobipSDK\Collections\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\TemplateDataContent\ButtonsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\TemplateButtonContent::class)) : parent::assignMember($name, $value),
             'carousel' => $value instanceof \stdClass ? $this->carousel = new \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\TemplateCarouselContent($value) : parent::assignMember($name, $value),
             'limitedTimeOffer' => $value instanceof \stdClass ? $this->limitedTimeOffer = new \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\TemplateLimitedTimeOfferContent($value) : parent::assignMember($name, $value),
             'orderStatus' => $value instanceof \stdClass ? $this->orderStatus = new \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\TemplateOrderStatusContent($value) : parent::assignMember($name, $value),

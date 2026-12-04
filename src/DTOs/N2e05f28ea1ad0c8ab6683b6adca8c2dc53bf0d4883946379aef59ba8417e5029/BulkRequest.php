@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N2e05f28ea1ad0c8ab6683b6adca8c2dc53bf0d4883946379aef59
 /**
  * BulkRequest
  */
-final class BulkRequest extends \Dmorenof\SdkRuntime\DTO
+final class BulkRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'sendAt',

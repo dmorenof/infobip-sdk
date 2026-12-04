@@ -10,7 +10,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  * Indicates whether the message is successfully sent, not sent, delivered, not delivered, waiting for delivery or any other possible status.
  * Documentation: https://www.infobip.com/docs/essentials/api-essentials/response-status-and-error-codes
  */
-final class SingleMessageStatus extends \Dmorenof\SdkRuntime\DTO
+final class SingleMessageStatus extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'groupId' => [

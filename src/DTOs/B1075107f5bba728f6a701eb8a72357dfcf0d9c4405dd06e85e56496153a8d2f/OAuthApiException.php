@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\B1075107f5bba728f6a701eb8a72357dfcf0d9c4405dd06e85e564
 /**
  * OAuthApiException
  */
-final class OAuthApiException extends \Dmorenof\SdkRuntime\DTO
+final class OAuthApiException extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Deprecated, use requestError field instead. Shows error message.

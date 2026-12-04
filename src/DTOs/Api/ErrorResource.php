@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Api;
  *
  * List of available resources to recover from the error.
  */
-final class ErrorResource extends \Dmorenof\SdkRuntime\DTO
+final class ErrorResource extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Resource name.

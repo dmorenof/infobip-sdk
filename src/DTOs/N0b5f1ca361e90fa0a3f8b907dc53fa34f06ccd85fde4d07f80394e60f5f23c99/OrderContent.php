@@ -53,7 +53,7 @@ final class OrderContent extends \InfobipSDK\DTOs\N0b5f1ca361e90fa0a3f8b907dc53f
     {
         match ($name) {
             'catalogId' => is_string($value) ? $this->catalogId = $value : parent::assignMember($name, $value),
-            'productItems' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->productItems = new \InfobipSDK\Collections\N0b5f1ca361e90fa0a3f8b907dc53fa34f06ccd85fde4d07f80394e60f5f23c99\OrderContent\ProductItemsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N0b5f1ca361e90fa0a3f8b907dc53fa34f06ccd85fde4d07f80394e60f5f23c99\ProductItem::class)) : parent::assignMember($name, $value),
+            'productItems' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->productItems = new \InfobipSDK\Collections\N0b5f1ca361e90fa0a3f8b907dc53fa34f06ccd85fde4d07f80394e60f5f23c99\OrderContent\ProductItemsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N0b5f1ca361e90fa0a3f8b907dc53fa34f06ccd85fde4d07f80394e60f5f23c99\ProductItem::class)) : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

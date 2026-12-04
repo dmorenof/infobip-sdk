@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Aa47d40354ee197e21ffad52d2c543bd4f729e250360a844e476aa
 /**
  * Verification
  */
-final class Verification extends \Dmorenof\SdkRuntime\DTO
+final class Verification extends \SDKGenerator\Runtime\DTO
 {
     protected const array READ_ONLY_FIELDS = [
         'msisdn',

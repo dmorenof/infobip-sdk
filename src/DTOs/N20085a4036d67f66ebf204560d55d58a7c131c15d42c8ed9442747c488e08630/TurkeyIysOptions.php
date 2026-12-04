@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed944274
  *
  * IYS regulations specific parameters required for sending promotional SMS to phone numbers registered in Turkey.
  */
-final class TurkeyIysOptions extends \Dmorenof\SdkRuntime\DTO
+final class TurkeyIysOptions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'recipientType',

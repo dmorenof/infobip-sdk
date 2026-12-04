@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Whatsapp\Resource1\Senders\BySender\Media;
 
-final class ByMediaId extends \Dmorenof\SdkRuntime\DTO
+final class ByMediaId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'mediaId',

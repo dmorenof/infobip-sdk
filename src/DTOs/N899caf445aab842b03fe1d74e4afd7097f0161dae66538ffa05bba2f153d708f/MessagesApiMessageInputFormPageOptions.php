@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Options of the page.
  */
-final class MessagesApiMessageInputFormPageOptions extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiMessageInputFormPageOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'maximumCharacterCount' => [

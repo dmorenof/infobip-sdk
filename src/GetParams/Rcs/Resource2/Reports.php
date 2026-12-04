@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Rcs\Resource2;
 
-final class Reports extends \Dmorenof\SdkRuntime\DTO
+final class Reports extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

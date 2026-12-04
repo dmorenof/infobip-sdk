@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31
  * UpdateQueueApiRequest
  * Example: {"name":"Spanish Support","isAutoAssignmentEnabled":true,"autoAssignmentAlgorithm":"LOAD_BALANCING","isAutoAssignmentOutsideOfWorkingHoursEnabled":false,"stickyAgentTimeoutDays":7,"isStickyAutoAssignmentEnabled":true,"workingHoursId":null,"isRestricted":false,"externalId":null}
  */
-final class UpdateQueueApiRequest extends \Dmorenof\SdkRuntime\DTO
+final class UpdateQueueApiRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'name' => [

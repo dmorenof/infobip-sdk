@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daa
  *
  * Unique identifiers from this object will be used to find a person to personalize push registration with
  */
-final class PushUserIdentity extends \Dmorenof\SdkRuntime\DTO
+final class PushUserIdentity extends \SDKGenerator\Runtime\DTO
 {
     /**
      * User email

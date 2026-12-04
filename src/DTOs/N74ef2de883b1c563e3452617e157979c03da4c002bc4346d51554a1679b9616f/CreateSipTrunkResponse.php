@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554
 /**
  * CreateSipTrunkResponse
  */
-class CreateSipTrunkResponse extends \Dmorenof\SdkRuntime\DTO
+class CreateSipTrunkResponse extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'type';

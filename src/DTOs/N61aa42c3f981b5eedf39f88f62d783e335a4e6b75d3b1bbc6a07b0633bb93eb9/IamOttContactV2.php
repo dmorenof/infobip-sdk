@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N61aa42c3f981b5eedf39f88f62d783e335a4e6b75d3b1bbc6a07b
 /**
  * IamOttContactV2
  */
-final class IamOttContactV2 extends \Dmorenof\SdkRuntime\DTO
+final class IamOttContactV2 extends \SDKGenerator\Runtime\DTO
 {
     protected const array READ_ONLY_FIELDS = [
         'applicationId',

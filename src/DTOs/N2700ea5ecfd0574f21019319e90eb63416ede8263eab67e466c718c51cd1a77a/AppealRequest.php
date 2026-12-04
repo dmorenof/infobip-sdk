@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
 /**
  * AppealRequest
  */
-final class AppealRequest extends \Dmorenof\SdkRuntime\DTO
+final class AppealRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'reason',

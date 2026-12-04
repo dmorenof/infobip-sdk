@@ -7,6 +7,6 @@ namespace InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487
 /**
  * Values of a row, ordered as specified by columns property.
  */
-final class RowsDTO extends \Dmorenof\SdkRuntime\DTO
+final class RowsDTO extends \SDKGenerator\Runtime\DTO
 {
 }

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Push\Resource1\Applications\ByApplicationCode\Configurations;
 
-final class ByConfigurationKey extends \Dmorenof\SdkRuntime\DTO
+final class ByConfigurationKey extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'applicationCode',

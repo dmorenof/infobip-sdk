@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00
  *
  * List of ad accounts.
  */
-final class AdAccountResponse extends \Dmorenof\SdkRuntime\DTO
+final class AdAccountResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Currency used by the ad account.

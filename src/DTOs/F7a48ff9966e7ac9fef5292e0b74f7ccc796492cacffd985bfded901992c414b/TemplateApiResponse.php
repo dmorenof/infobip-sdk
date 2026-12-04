@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded9
  *
  * The list of the results for this page.
  */
-class TemplateApiResponse extends \Dmorenof\SdkRuntime\DTO
+class TemplateApiResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'structure',

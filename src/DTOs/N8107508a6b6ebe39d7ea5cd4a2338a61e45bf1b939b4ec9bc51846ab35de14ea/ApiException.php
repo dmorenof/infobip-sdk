@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N8107508a6b6ebe39d7ea5cd4a2338a61e45bf1b939b4ec9bc5184
 /**
  * ApiException
  */
-final class ApiException extends \Dmorenof\SdkRuntime\DTO
+final class ApiException extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'requestError',

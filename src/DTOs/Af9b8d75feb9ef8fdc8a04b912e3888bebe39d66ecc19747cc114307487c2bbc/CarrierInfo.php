@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Af9b8d75feb9ef8fdc8a04b912e3888bebe39d66ecc19747cc1143
  *
  * Carrier info response object
  */
-final class CarrierInfo extends \Dmorenof\SdkRuntime\DTO
+final class CarrierInfo extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Enums\Af9b8d75feb9ef8fdc8a04b912e3888bebe39d66ecc19747cc114307487c2bbc\LineType $lineType;
     public \InfobipSDK\DTOs\Af9b8d75feb9ef8fdc8a04b912e3888bebe39d66ecc19747cc114307487c2bbc\OriginalNetwork $originalNetwork;

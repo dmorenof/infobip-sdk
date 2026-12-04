@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c15
  *
  * Audio content to play. It can either be previously uploaded file or a file from a URL.
  */
-class PublicPlayContent extends \Dmorenof\SdkRuntime\DTO
+class PublicPlayContent extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'type';

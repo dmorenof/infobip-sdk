@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b
 /**
  * CallsPublicInboundMessage
  */
-final class CallsPublicInboundMessage extends \Dmorenof\SdkRuntime\DTO
+final class CallsPublicInboundMessage extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2\MessageChannel $channel;
     public \InfobipSDK\DTOs\N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2\CallsPublicInboundMessageContent $content;

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81
 /**
  * ViberBotOpenUrlSettingsMediaPlayer
  */
-final class ViberBotOpenUrlSettingsMediaPlayer extends \Dmorenof\SdkRuntime\DTO
+final class ViberBotOpenUrlSettingsMediaPlayer extends \SDKGenerator\Runtime\DTO
 {
     public bool $loop;
     public string $subtitle;

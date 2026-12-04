@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b5066028
  *
  * Message content.
  */
-class PushOutboundContent extends \Dmorenof\SdkRuntime\DTO
+class PushOutboundContent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

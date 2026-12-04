@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Requests\AllOfBatchPeopleUpdateBody\PeopleItem;
 
-final class PeopleItemQueryRequest extends \Dmorenof\SdkRuntime\DTO
+final class PeopleItemQueryRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Person ID. ID type must match the `type` parameter. Some channels (e,g., Apple Business Chat) use identifiers that contain unsafe characters. Make sure you URL-encode them in your API request

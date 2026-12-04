@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb
  *
  * 2nd–5th images in the wide image list. Aspect ratio must be 1:1.
  */
-final class SubItemListElement extends \Dmorenof\SdkRuntime\DTO
+final class SubItemListElement extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'imageUrl',

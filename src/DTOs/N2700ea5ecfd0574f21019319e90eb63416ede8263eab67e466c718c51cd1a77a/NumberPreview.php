@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
 /**
  * NumberPreview
  */
-final class NumberPreview extends \Dmorenof\SdkRuntime\DTO
+final class NumberPreview extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Number's country code.

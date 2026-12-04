@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * Endpoint for a given destination.
  */
-class Endpoint extends \Dmorenof\SdkRuntime\DTO
+class Endpoint extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

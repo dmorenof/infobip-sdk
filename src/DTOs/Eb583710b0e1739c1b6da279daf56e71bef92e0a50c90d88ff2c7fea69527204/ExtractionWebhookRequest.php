@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Eb583710b0e1739c1b6da279daf56e71bef92e0a50c90d88ff2c7f
 /**
  * ExtractionWebhookRequest
  */
-final class ExtractionWebhookRequest extends \Dmorenof\SdkRuntime\DTO
+final class ExtractionWebhookRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'data',

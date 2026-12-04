@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97
 /**
  * LineOaInboundMessages
  */
-final class LineOaInboundMessages extends \Dmorenof\SdkRuntime\DTO
+final class LineOaInboundMessages extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'messageCount' => [
@@ -48,7 +48,7 @@ final class LineOaInboundMessages extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'messageCount' => is_int($value) ? $this->messageCount = $value : parent::assignMember($name, $value),
             'pendingMessageCount' => is_int($value) ? $this->pendingMessageCount = $value : parent::assignMember($name, $value),
-            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \InfobipSDK\Collections\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\LineOaInboundMessages\ResultsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\InboundMessageLineOaInboundContent::class)) : parent::assignMember($name, $value),
+            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \InfobipSDK\Collections\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\LineOaInboundMessages\ResultsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\InboundMessageLineOaInboundContent::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

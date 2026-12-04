@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a714
 /**
  * CapabilityCheckOptions
  */
-final class CapabilityCheckOptions extends \Dmorenof\SdkRuntime\DTO
+final class CapabilityCheckOptions extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\Platform $platform;
 

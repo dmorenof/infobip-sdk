@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe13680
  *
  * Options applicable to all messages in the request.
  */
-final class DefaultMessageRequestOptions extends \Dmorenof\SdkRuntime\DTO
+final class DefaultMessageRequestOptions extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\RequestSchedulingSettings $schedule;
     public \InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\UrlOptions $tracking;

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Provides options for configuring the seen report behavior.
  */
-final class SeenStatusReporting extends \Dmorenof\SdkRuntime\DTO
+final class SeenStatusReporting extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The URL on your call back server where a seen report will be sent.

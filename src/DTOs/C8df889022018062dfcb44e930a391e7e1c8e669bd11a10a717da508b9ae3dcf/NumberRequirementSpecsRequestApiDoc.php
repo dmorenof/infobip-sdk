@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da5
 /**
  * NUMBER_PURCHASE
  */
-final class NumberRequirementSpecsRequestApiDoc extends \Dmorenof\SdkRuntime\DTO
+final class NumberRequirementSpecsRequestApiDoc extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'capabilities',

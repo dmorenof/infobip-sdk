@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Whatsapp\Resource1\Senders\BySender\Flows\ByFlowId;
 
-final class Preview extends \Dmorenof\SdkRuntime\DTO
+final class Preview extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'flowId',

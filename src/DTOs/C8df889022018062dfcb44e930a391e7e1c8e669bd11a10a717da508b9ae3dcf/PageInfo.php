@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da5
  *
  * Page information. totalResults counts distinct matching values.
  */
-final class PageInfo extends \Dmorenof\SdkRuntime\DTO
+final class PageInfo extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'page',

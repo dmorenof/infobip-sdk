@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N4811a3a9108d5f90b8934012403f954f20270c436bdecbc318a80
 /**
  * ConferenceBroadcastWebrtcTextRequest
  */
-final class ConferenceBroadcastWebrtcTextRequest extends \Dmorenof\SdkRuntime\DTO
+final class ConferenceBroadcastWebrtcTextRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Text to broadcast.

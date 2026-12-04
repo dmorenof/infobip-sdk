@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328
  *
  * Object containing scenario identifier and its description.
  */
-final class ScenarioDescription extends \Dmorenof\SdkRuntime\DTO
+final class ScenarioDescription extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Application type identifier.

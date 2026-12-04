@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N04790a6ae08cb63186016b6e4b8eb1c003a31d6a3227220686470
 /**
  * OmniAdvancedRequest
  */
-final class OmniAdvancedRequest extends \Dmorenof\SdkRuntime\DTO
+final class OmniAdvancedRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'callbackData' => [
@@ -80,7 +80,7 @@ final class OmniAdvancedRequest extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'bulkId' => is_string($value) ? $this->bulkId = $value : parent::assignMember($name, $value),
             'callbackData' => is_string($value) ? $this->callbackData = $value : parent::assignMember($name, $value),
-            'destinations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->destinations = new \InfobipSDK\Collections\N04790a6ae08cb63186016b6e4b8eb1c003a31d6a3227220686470a5721dc2d02\OmniAdvancedRequest\DestinationsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Destination::class)) : parent::assignMember($name, $value),
+            'destinations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->destinations = new \InfobipSDK\Collections\N04790a6ae08cb63186016b6e4b8eb1c003a31d6a3227220686470a5721dc2d02\OmniAdvancedRequest\DestinationsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Destination::class)) : parent::assignMember($name, $value),
             'email' => $value instanceof \stdClass ? $this->email = new \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\EmailData($value) : parent::assignMember($name, $value),
             'intermediateReport' => is_bool($value) ? $this->intermediateReport = $value : parent::assignMember($name, $value),
             'kakaoAlim' => $value instanceof \stdClass ? $this->kakaoAlim = new \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\KakaoAlimData($value) : parent::assignMember($name, $value),

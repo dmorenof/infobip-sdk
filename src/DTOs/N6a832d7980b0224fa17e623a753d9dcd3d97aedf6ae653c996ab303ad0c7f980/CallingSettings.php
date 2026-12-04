@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab3
  *
  * The sender's calling configuration, as currently set on Meta.
  */
-final class CallingSettings extends \Dmorenof\SdkRuntime\DTO
+final class CallingSettings extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'callIconVisibility',

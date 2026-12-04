@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * (WhatsApp specific) Expiration of the order.
  */
-final class MessagesApiMessageOrderExpiration extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiMessageOrderExpiration extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

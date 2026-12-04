@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Ccaas\Voice\Resource2\Agent\ByAgentId\WrapUpTime\Add;
 
-final class BySeconds extends \Dmorenof\SdkRuntime\DTO
+final class BySeconds extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'agentId',

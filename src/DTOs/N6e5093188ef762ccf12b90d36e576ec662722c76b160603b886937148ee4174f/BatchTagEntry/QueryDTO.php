@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\N6e5093188ef762ccf12b90d36e576ec662722c76b160603b886937148ee4174f\BatchTagEntry;
 
-final class QueryDTO extends \Dmorenof\SdkRuntime\DTO
+final class QueryDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Person ID. ID type must match the `type` parameter. Some channels (e,g., Apple Business Chat) use identifiers that contain unsafe characters. Make sure you URL-encode them in your API request

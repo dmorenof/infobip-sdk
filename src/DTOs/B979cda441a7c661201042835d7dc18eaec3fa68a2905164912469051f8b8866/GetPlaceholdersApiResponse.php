@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469
  * GetPlaceholdersApiResponse
  * Example: {"type":"POSITION_IN_QUEUE","sayAs":"DEFAULT","placeholderValue":"{{QUEUE_POSITION_DEFAULT}}","placeholderPaddingSize":20,"requiresSSML":false}
  */
-final class GetPlaceholdersApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class GetPlaceholdersApiResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'placeholderPaddingSize' => [

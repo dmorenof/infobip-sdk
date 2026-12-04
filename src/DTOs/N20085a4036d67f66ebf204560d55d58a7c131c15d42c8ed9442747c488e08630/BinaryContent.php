@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed944274
 /**
  * BinaryContent
  */
-final class BinaryContent extends \Dmorenof\SdkRuntime\DTO
+final class BinaryContent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'hex',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N0a37b8c521b3309d1bbd0669d19fc7f2f157d68a68747b5e7ad23
  *
  * Body of the message.
  */
-class OpenChannelMessageBody extends \Dmorenof\SdkRuntime\DTO
+class OpenChannelMessageBody extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'type';

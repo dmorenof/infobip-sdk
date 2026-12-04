@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * Contains information about the page.
  */
-final class PageInfo extends \Dmorenof\SdkRuntime\DTO
+final class PageInfo extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'page',

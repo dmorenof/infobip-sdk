@@ -10,7 +10,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
  * Description of who or what is going to receive a call.
  * Example: {"identity":"bob","type":"WEBRTC"}
  */
-class Destination extends \Dmorenof\SdkRuntime\DTO
+class Destination extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Enums\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\DestinationType $type;
 

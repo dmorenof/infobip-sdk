@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469
  *
  * File audio source information.
  */
-final class FileAudioSourceWithDefaultOptionApiModel extends \Dmorenof\SdkRuntime\DTO
+final class FileAudioSourceWithDefaultOptionApiModel extends \SDKGenerator\Runtime\DTO
 {
     public bool $enabled;
     public \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\FileAudioSourceApiModel $fileAudioSource;

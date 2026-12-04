@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348
  *
  * VKontakte-specific data used if the message is sent through a VKontakte channel.
  */
-final class VKontakteData extends \Dmorenof\SdkRuntime\DTO
+final class VKontakteData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'validityPeriod' => [

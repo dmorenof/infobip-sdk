@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Bc185b494ef7059aff9d68589cd5338df2245f21add51cf1a96e99
 /**
  * PublicCnamStatus
  */
-final class PublicCnamStatus extends \Dmorenof\SdkRuntime\DTO
+final class PublicCnamStatus extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PublicCnamDeliveryStatus $delivery;
     public \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PublicCnamStorageStatus $storage;

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Array of recorded files metadata, one for each recorded file.
  */
-final class RecordedIvrFile extends \Dmorenof\SdkRuntime\DTO
+final class RecordedIvrFile extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Numeric sender ID.

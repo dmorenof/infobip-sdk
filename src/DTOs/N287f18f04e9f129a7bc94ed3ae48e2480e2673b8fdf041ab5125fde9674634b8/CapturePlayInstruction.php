@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * Audio content to play before capturing DTMF input.
  */
-final class CapturePlayInstruction extends \Dmorenof\SdkRuntime\DTO
+final class CapturePlayInstruction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'content',

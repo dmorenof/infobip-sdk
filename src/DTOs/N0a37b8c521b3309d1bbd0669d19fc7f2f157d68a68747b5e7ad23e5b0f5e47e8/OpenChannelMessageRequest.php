@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\N0a37b8c521b3309d1bbd0669d19fc7f2f157d68a68747b5e7ad23
  * OpenChannelMessageRequest
  * Example: {"sender":"2324435353424","destination":"2235ca45-afdd-47c9-a326-cf66e9872dda","content":{"body":{"text":"Text of the example message.","type":"TEXT"}},"responseWebhook":{"callbackData":"exampleCallbackData"},"metadata":{"field":"value"}}
  */
-final class OpenChannelMessageRequest extends \Dmorenof\SdkRuntime\DTO
+final class OpenChannelMessageRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'content',

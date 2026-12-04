@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Array of voices belonging to the specified language.
  */
-final class SynthesisVoiceResponse extends \Dmorenof\SdkRuntime\DTO
+final class SynthesisVoiceResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'default' => 'default_',

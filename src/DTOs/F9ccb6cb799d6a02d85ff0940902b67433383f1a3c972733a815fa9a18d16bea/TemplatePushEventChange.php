@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa
  *
  * Change that has been applied to template.
  */
-class TemplatePushEventChange extends \Dmorenof\SdkRuntime\DTO
+class TemplatePushEventChange extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

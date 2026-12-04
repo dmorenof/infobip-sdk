@@ -10,7 +10,7 @@ namespace InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82
  * Platform applicationId and entityId to apply to inbound messages that pair to this configuration. If not provided, or if set to default values (applicationId = default and entityId = null), values from the associated number/resource will be used.
  * Documentation: https://www.infobip.com/docs/api/platform/application-entity
  */
-final class PlatformDocs extends \Dmorenof\SdkRuntime\DTO
+final class PlatformDocs extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'applicationId' => [

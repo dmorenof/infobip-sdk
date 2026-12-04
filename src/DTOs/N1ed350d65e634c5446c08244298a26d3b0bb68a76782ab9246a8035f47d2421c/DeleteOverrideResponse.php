@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a80
  *
  * Response containing the country codes of the deleted overrides.
  */
-final class DeleteOverrideResponse extends \Dmorenof\SdkRuntime\DTO
+final class DeleteOverrideResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'deletedCountryCodes',

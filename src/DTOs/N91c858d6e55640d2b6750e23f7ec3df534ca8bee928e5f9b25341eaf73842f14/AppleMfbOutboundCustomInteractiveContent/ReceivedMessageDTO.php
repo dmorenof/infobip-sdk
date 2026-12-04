@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341
 /**
  * Object describing received message bubble presented in Messages app.
  */
-final class ReceivedMessageDTO extends \Dmorenof\SdkRuntime\DTO
+final class ReceivedMessageDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'title',

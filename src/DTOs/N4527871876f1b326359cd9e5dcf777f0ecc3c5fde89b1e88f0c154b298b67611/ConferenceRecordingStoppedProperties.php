@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c15
  *
  * Description of the recording stopped event.
  */
-final class ConferenceRecordingStoppedProperties extends \Dmorenof\SdkRuntime\DTO
+final class ConferenceRecordingStoppedProperties extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Date and time for when the conference recording has stopped.

@@ -7,6 +7,6 @@ namespace InfobipSDK\DTOs\Fadcd3a5e2560b383cc614bf34d902f536c2b4a12ddd61a5d337e7
 /**
  * Object containing event properties. Must match the corresponding event definition. See People Events [documentation](https://www.infobip.com/docs/people/events#properties-custom-events) for supported data types.
  */
-final class PropertiesDTO extends \Dmorenof\SdkRuntime\DTO
+final class PropertiesDTO extends \SDKGenerator\Runtime\DTO
 {
 }

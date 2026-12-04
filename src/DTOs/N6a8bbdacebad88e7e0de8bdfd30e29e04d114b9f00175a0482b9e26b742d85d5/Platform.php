@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e
  *
  * Platform options. For more details, see [documentation](https://www.infobip.com/docs/cpaas-x/application-and-entity-management).
  */
-final class Platform extends \Dmorenof\SdkRuntime\DTO
+final class Platform extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'applicationId' => [

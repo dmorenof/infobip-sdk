@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469
  *
  * Information for a collectable.
  */
-final class CollectableApiModel extends \Dmorenof\SdkRuntime\DTO
+final class CollectableApiModel extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'action',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Play from Recording Action plays audio recorded from the current or some other call.
  */
-final class PlayFromRecording extends \Dmorenof\SdkRuntime\DTO
+final class PlayFromRecording extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'playFromRecording',

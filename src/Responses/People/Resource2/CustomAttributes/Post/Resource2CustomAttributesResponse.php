@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Responses\People\Resource2\CustomAttributes\Post;
 
-final class Resource2CustomAttributesResponse extends \Dmorenof\SdkRuntime\DTO
+final class Resource2CustomAttributesResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

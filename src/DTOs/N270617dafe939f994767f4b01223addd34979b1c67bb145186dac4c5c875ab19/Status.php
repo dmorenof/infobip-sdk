@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N270617dafe939f994767f4b01223addd34979b1c67bb145186dac
  *
  * Indicates whether the message is successfully sent, not sent, delivered, not delivered, waiting for delivery, or any other possible status.
  */
-final class Status extends \Dmorenof\SdkRuntime\DTO
+final class Status extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'description',

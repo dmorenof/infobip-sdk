@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Dc38425c131b95e4c45181495294ce145519edf2a5db70e09ac8bc
  *
  * List of results for the requested page.
  */
-final class UserActivityResponse extends \Dmorenof\SdkRuntime\DTO
+final class UserActivityResponse extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Enums\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352e\ActivityType $activityType;
     /**

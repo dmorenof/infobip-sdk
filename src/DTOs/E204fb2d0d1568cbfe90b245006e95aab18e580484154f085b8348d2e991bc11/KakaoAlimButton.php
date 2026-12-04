@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348
  *
  * Buttons to include in the message. Optional value. Max 5 buttons.
  */
-class KakaoAlimButton extends \Dmorenof\SdkRuntime\DTO
+class KakaoAlimButton extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'buttonText',

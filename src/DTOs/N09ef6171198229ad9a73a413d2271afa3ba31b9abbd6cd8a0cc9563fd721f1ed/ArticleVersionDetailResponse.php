@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc95
  *
  * The list of the results for this page.
  */
-final class ArticleVersionDetailResponse extends \Dmorenof\SdkRuntime\DTO
+final class ArticleVersionDetailResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'attachmentsAdded',

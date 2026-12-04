@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PatchParams\People\Resource2\ContactInformation\Push;
 
-final class ByPushRegId extends \Dmorenof\SdkRuntime\DTO
+final class ByPushRegId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'AppCode',

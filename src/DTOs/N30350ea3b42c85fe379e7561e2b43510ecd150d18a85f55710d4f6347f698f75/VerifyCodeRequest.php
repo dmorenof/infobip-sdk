@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N30350ea3b42c85fe379e7561e2b43510ecd150d18a85f55710d4f
 /**
  * VerifyCodeRequest
  */
-final class VerifyCodeRequest extends \Dmorenof\SdkRuntime\DTO
+final class VerifyCodeRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'code',

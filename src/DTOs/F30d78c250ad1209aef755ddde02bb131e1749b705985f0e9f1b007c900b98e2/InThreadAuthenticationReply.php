@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b00
  *
  * Structure that contains the details of the in-thread authentication reply.
  */
-final class InThreadAuthenticationReply extends \Dmorenof\SdkRuntime\DTO
+final class InThreadAuthenticationReply extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

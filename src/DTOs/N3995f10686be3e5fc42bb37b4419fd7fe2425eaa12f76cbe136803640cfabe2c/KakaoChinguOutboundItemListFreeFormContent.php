@@ -68,7 +68,7 @@ final class KakaoChinguOutboundItemListFreeFormContent extends \InfobipSDK\DTOs\
         match ($name) {
             'coupon' => $value instanceof \stdClass ? $this->coupon = new \InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\LongDescriptionCoupon($value) : parent::assignMember($name, $value),
             'header' => is_string($value) ? $this->header = $value : parent::assignMember($name, $value),
-            'itemList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->itemList = new \InfobipSDK\Collections\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\KakaoChinguOutboundItemListFreeFormContent\ListCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\ItemListElement::class)) : parent::assignMember($name, $value),
+            'itemList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->itemList = new \InfobipSDK\Collections\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\KakaoChinguOutboundItemListFreeFormContent\ListCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\ItemListElement::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

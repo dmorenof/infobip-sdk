@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * (WhatsApp specific) Discount of the order.
  */
-final class MessagesApiMessageDescriptiveDiscountAmount extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiMessageDescriptiveDiscountAmount extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'value' => [

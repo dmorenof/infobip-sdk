@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a80
  *
  * A blocking configuration.
  */
-final class BlockingConfig extends \Dmorenof\SdkRuntime\DTO
+final class BlockingConfig extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'configId',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Message options.
  */
-final class MessagesApiMessageOptions extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiMessageOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'correlationData' => [

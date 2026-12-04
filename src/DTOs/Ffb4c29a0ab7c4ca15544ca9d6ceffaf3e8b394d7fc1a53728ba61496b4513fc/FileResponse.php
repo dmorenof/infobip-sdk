@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Ffb4c29a0ab7c4ca15544ca9d6ceffaf3e8b394d7fc1a53728ba61
 /**
  * FileResponse
  */
-final class FileResponse extends \Dmorenof\SdkRuntime\DTO
+final class FileResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Creation time of the file in UTC timezone. Has the following format: `yyyy-MM-dd'T'HH:mm:ss.SSS+ZZZZ`.

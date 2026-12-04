@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a
 /**
  * MMSMoWebhookResult
  */
-final class MMSMoWebhookResult extends \Dmorenof\SdkRuntime\DTO
+final class MMSMoWebhookResult extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID of the application, if application and entity management is used.

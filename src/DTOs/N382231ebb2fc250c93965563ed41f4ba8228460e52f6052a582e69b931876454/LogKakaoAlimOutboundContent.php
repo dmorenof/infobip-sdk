@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N382231ebb2fc250c93965563ed41f4ba8228460e52f6052a582e6
  *
  * An array of message log results, one object per each message log entry.
  */
-final class LogKakaoAlimOutboundContent extends \Dmorenof\SdkRuntime\DTO
+final class LogKakaoAlimOutboundContent extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'messageCount' => [

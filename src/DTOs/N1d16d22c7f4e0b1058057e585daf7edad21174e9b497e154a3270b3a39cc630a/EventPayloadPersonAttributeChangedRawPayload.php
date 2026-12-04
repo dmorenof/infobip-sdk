@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270
  *
  * Contains the event-specific data.
  */
-final class EventPayloadPersonAttributeChangedRawPayload extends \Dmorenof\SdkRuntime\DTO
+final class EventPayloadPersonAttributeChangedRawPayload extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Name of the person's attribute that changed. Learn more about [attributes](https://www.infobip.com/docs/people/manage-data#attributes).

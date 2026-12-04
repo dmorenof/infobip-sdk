@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Total amount of the order.
  */
-final class MessagesApiDescriptiveTotalAmount extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiDescriptiveTotalAmount extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'value' => [

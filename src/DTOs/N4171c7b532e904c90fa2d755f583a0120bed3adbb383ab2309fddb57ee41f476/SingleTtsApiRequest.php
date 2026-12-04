@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N4171c7b532e904c90fa2d755f583a0120bed3adbb383ab2309fdd
  *
  * Single voice message request object.
  */
-final class SingleTtsApiRequest extends \Dmorenof\SdkRuntime\DTO
+final class SingleTtsApiRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'from',

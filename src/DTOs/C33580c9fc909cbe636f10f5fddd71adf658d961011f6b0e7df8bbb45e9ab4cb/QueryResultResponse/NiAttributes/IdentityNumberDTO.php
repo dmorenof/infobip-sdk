@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\C33580c9fc909cbe636f10f5fddd71adf658d961011f6b0e7df8bb
 /**
  * Object representing if national identity number and MSISDN matches.
  */
-final class IdentityNumberDTO extends \Dmorenof\SdkRuntime\DTO
+final class IdentityNumberDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'match' => 'match_',

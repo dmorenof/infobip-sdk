@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Requests\AllOfBatchPeopleUpdateBody;
 
-final class UpdateBodyRequest extends \Dmorenof\SdkRuntime\DTO
+final class UpdateBodyRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * List of people.

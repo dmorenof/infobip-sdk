@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\C33580c9fc909cbe636f10f5fddd71adf658d961011f6b0e7df8bb
 /**
  * Addition time information about SIM swap occurrence.
  */
-final class NetworkInfoDTO extends \Dmorenof\SdkRuntime\DTO
+final class NetworkInfoDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Ending hour of time frame when SIM swap occurred. This value will is null in case there is no information about occurrence timeframe ending hour.

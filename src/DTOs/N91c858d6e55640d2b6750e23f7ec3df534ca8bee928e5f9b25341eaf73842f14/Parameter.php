@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341
  *
  * List of parameters.
  */
-final class Parameter extends \Dmorenof\SdkRuntime\DTO
+final class Parameter extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

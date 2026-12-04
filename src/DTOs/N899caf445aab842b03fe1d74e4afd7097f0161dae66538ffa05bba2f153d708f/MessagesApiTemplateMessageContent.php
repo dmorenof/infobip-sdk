@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Content of the message.
  */
-final class MessagesApiTemplateMessageContent extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiTemplateMessageContent extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiTemplateBody $body;
     /**

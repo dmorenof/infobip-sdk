@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81
  *
  * An array of message log results, one object per each message log entry.
  */
-final class LogViberBotOutboundContent extends \Dmorenof\SdkRuntime\DTO
+final class LogViberBotOutboundContent extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'messageCount' => [

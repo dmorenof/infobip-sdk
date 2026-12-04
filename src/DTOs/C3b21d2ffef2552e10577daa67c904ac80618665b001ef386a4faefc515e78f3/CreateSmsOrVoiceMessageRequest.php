@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\C3b21d2ffef2552e10577daa67c904ac80618665b001ef386a4fae
 /**
  * CreateSmsOrVoiceMessageRequest
  */
-final class CreateSmsOrVoiceMessageRequest extends \Dmorenof\SdkRuntime\DTO
+final class CreateSmsOrVoiceMessageRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'messageText',

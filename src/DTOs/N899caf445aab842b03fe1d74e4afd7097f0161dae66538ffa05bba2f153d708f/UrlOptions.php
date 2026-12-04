@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Sets up [URL shortening](https://www.infobip.com/docs/url-shortening) and tracking feature. Does not apply to channels that do not support it: Instagram, LINE, Messenger, Viber Bot.
  */
-final class UrlOptions extends \Dmorenof\SdkRuntime\DTO
+final class UrlOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Select a predefined custom domain to use when generating a short URL.

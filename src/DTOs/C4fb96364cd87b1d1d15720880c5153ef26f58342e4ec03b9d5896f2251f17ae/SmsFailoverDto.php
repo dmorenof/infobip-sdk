@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896
  *
  * SMS failover message contents. In case this field is null, no SMS failover will be done.
  */
-final class SmsFailoverDto extends \Dmorenof\SdkRuntime\DTO
+final class SmsFailoverDto extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'from',

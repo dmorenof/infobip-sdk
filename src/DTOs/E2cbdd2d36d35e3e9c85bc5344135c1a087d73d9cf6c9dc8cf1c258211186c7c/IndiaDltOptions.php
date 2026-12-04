@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c25
  *
  * Distributed Ledger Technology (DLT) specific parameters required for sending SMS to phone numbers registered in India.
  */
-final class IndiaDltOptions extends \Dmorenof\SdkRuntime\DTO
+final class IndiaDltOptions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'principalEntityId',

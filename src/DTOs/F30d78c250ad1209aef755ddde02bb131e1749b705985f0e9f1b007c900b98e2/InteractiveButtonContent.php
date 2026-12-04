@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b00
  *
  * An array of buttons sent in a message. It can have up to three buttons.
  */
-class InteractiveButtonContent extends \Dmorenof\SdkRuntime\DTO
+class InteractiveButtonContent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

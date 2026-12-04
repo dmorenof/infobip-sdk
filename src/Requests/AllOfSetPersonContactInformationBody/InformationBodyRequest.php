@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Requests\AllOfSetPersonContactInformationBody;
 
-final class InformationBodyRequest extends \Dmorenof\SdkRuntime\DTO
+final class InformationBodyRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'contactInformation',

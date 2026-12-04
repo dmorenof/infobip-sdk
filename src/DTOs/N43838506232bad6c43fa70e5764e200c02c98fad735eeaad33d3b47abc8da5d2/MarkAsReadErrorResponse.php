@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N43838506232bad6c43fa70e5764e200c02c98fad735eeaad33d3b
 /**
  * MarkAsReadErrorResponse
  */
-final class MarkAsReadErrorResponse extends \Dmorenof\SdkRuntime\DTO
+final class MarkAsReadErrorResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Error details

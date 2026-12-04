@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\F844b0afac35672d98ce1343ef10d571c4af0fe8a10110acace5c3
 /**
  * CompanyIdentityQuery
  */
-final class CompanyIdentityQuery extends \Dmorenof\SdkRuntime\DTO
+final class CompanyIdentityQuery extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Company domain

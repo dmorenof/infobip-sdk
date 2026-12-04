@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348
  *
  * Push-specific data used if the message is sent through a Push channel.
  */
-final class PushData extends \Dmorenof\SdkRuntime\DTO
+final class PushData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'deviceSubscriptions' => [

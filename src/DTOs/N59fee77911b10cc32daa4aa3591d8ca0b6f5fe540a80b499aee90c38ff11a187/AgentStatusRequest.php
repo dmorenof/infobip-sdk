@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90
  * AgentStatusRequest
  * Example: {"status":"ACTIVE"}
  */
-final class AgentStatusRequest extends \Dmorenof\SdkRuntime\DTO
+final class AgentStatusRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

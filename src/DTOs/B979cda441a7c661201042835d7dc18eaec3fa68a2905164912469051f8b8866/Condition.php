@@ -9,6 +9,6 @@ namespace InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469
  *
  * Defines how the 'condition' field is built, e.g., if 'SENDER', the condition is an object with an array of senders.
  */
-final class Condition extends \Dmorenof\SdkRuntime\DTO
+final class Condition extends \SDKGenerator\Runtime\DTO
 {
 }

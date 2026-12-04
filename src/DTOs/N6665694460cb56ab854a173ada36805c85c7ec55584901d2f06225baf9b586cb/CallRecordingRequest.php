@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N6665694460cb56ab854a173ada36805c85c7ec55584901d2f0622
 /**
  * CallRecordingRequest
  */
-final class CallRecordingRequest extends \Dmorenof\SdkRuntime\DTO
+final class CallRecordingRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'recordingType',

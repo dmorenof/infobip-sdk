@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90
  * QueueAssignRequest
  * Example: {"queueId":"1111222233334444AAAA8888FFFF6666"}
  */
-final class QueueAssignRequest extends \Dmorenof\SdkRuntime\DTO
+final class QueueAssignRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'queueId',

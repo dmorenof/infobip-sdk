@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N5929f45c31f06c29ab1bc6e26caa01575484225e5ef99a2512bee
 /**
  * SssRequestV2
  */
-final class SssRequestV2 extends \Dmorenof\SdkRuntime\DTO
+final class SssRequestV2 extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'channel' => [
@@ -53,7 +53,7 @@ final class SssRequestV2 extends \Dmorenof\SdkRuntime\DTO
             'channel' => is_string($value) ? $this->channel = $value : parent::assignMember($name, $value),
             'destinationCountryCode' => is_string($value) ? $this->destinationCountryCode = $value : parent::assignMember($name, $value),
             'platform' => $value instanceof \stdClass ? $this->platform = new \InfobipSDK\DTOs\N5929f45c31f06c29ab1bc6e26caa01575484225e5ef99a2512bee829b646f1c1\Platform($value) : parent::assignMember($name, $value),
-            'priorities' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->priorities = new \InfobipSDK\Collections\N5929f45c31f06c29ab1bc6e26caa01575484225e5ef99a2512bee829b646f1c1\SssRequestV2\PrioritiesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N5929f45c31f06c29ab1bc6e26caa01575484225e5ef99a2512bee829b646f1c1\Priority::class)) : parent::assignMember($name, $value),
+            'priorities' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->priorities = new \InfobipSDK\Collections\N5929f45c31f06c29ab1bc6e26caa01575484225e5ef99a2512bee829b646f1c1\SssRequestV2\PrioritiesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N5929f45c31f06c29ab1bc6e26caa01575484225e5ef99a2512bee829b646f1c1\Priority::class)) : parent::assignMember($name, $value),
             'useGeolocatedSender' => is_bool($value) ? $this->useGeolocatedSender = $value : parent::assignMember($name, $value),
             'useStickySender' => is_bool($value) ? $this->useStickySender = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

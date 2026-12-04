@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Requests\AllOfCreateCompanyBody;
 
-final class CompanyBodyRequest extends \Dmorenof\SdkRuntime\DTO
+final class CompanyBodyRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

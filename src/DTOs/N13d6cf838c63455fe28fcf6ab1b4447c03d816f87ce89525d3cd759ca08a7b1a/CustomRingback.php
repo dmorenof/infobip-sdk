@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Custom ringback tones configuration. Allows specifying different audio files to play during ringing and when the call fails.
  */
-final class CustomRingback extends \Dmorenof\SdkRuntime\DTO
+final class CustomRingback extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ringingAudio',

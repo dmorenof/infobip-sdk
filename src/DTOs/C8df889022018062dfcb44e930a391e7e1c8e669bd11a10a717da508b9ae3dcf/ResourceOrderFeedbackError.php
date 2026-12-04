@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da5
  *
  * List of validation errors for the requirement.
  */
-final class ResourceOrderFeedbackError extends \Dmorenof\SdkRuntime\DTO
+final class ResourceOrderFeedbackError extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Additional details and recommended actions for the error.

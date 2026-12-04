@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270
  *
  * Authentication data for Live Chat end users.
  */
-final class AuthenticationData extends \Dmorenof\SdkRuntime\DTO
+final class AuthenticationData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'authenticationType',

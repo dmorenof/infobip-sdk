@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2
  *
  * List of providers in the country and their launch status.
  */
-final class ProviderSenderLaunchStatus extends \Dmorenof\SdkRuntime\DTO
+final class ProviderSenderLaunchStatus extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',
@@ -39,7 +39,7 @@ final class ProviderSenderLaunchStatus extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'feedback' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->feedback = new \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\ProviderSenderLaunchStatus\FeedbackCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\ProviderSenderLaunchFeedback::class)) : parent::assignMember($name, $value),
+            'feedback' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->feedback = new \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\ProviderSenderLaunchStatus\FeedbackCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\ProviderSenderLaunchFeedback::class)) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'rejectionReason' => is_string($value) ? $this->rejectionReason = $value : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\ProviderLaunchStatus::from($value) : parent::assignMember($name, $value),

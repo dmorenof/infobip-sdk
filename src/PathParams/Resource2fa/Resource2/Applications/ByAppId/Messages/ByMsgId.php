@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Resource2fa\Resource2\Applications\ByAppId\Messages;
 
-final class ByMsgId extends \Dmorenof\SdkRuntime\DTO
+final class ByMsgId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'appId',

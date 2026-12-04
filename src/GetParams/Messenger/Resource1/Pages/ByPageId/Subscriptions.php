@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Messenger\Resource1\Pages\ByPageId;
 
-final class Subscriptions extends \Dmorenof\SdkRuntime\DTO
+final class Subscriptions extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

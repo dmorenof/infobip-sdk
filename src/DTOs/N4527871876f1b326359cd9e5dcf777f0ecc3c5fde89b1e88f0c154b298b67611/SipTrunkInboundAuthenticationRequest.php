@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c15
  *
  * Inbound authentication configuration for create requests.
  */
-final class SipTrunkInboundAuthenticationRequest extends \Dmorenof\SdkRuntime\DTO
+final class SipTrunkInboundAuthenticationRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Enables digest authentication for inbound SIP calls.

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e
  *
  * An array of message objects of a single message or multiple messages sent under one bulk ID.
  */
-final class MessageResponseMessageResponseDetails extends \Dmorenof\SdkRuntime\DTO
+final class MessageResponseMessageResponseDetails extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The destination address of the message, i.e., its recipient.

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97
  *
  * Style of the footer block.
  */
-final class BlockStyle extends \Dmorenof\SdkRuntime\DTO
+final class BlockStyle extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'backgroundColor' => [

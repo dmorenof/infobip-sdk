@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487
 /**
  * DateTimeInterval
  */
-final class DateTimeInterval extends \Dmorenof\SdkRuntime\DTO
+final class DateTimeInterval extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'sentSince',

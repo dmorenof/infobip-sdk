@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Be917819c3f3f7072f44fe3d7909e7b833fe4857710e7f5ab585df
  *
  * Options that should be propagated while transferring the call.
  */
-final class ApplicationTransferPropagationOptions extends \Dmorenof\SdkRuntime\DTO
+final class ApplicationTransferPropagationOptions extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\Be917819c3f3f7072f44fe3d7909e7b833fe4857710e7f5ab585df108ef1ed5b\RecordingTransferOptions $recordingTransferOptions;
 

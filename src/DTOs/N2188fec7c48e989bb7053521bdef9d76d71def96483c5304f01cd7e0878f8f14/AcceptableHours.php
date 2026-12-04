@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
  *
  * Specify time range within a day when a link can be used. It is 00:00 - 23:59, by default. UTC timezone is used.
  */
-final class AcceptableHours extends \Dmorenof\SdkRuntime\DTO
+final class AcceptableHours extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\TimeOfDay $end;
     public \InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\TimeOfDay $start;

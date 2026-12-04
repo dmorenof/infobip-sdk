@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N01e84c3b4dd6fb6c49761ac60f0bbc50e5117905a6beb75476451
 /**
  * PreviewRequest
  */
-final class PreviewRequest extends \Dmorenof\SdkRuntime\DTO
+final class PreviewRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'text',

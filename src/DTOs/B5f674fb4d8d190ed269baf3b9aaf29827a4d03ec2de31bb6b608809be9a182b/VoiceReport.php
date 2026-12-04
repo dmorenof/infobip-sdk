@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\B5f674fb4d8d190ed269baf3b9aaf29827a4d03ec2de31bb6b6088
 /**
  * VoiceReport
  */
-final class VoiceReport extends \Dmorenof\SdkRuntime\DTO
+final class VoiceReport extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID that uniquely identifies the bulk of messages.

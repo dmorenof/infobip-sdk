@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N747c7e4c0b03b254cdcbef02225bbd858a3bba6d956caa5ac2689
 /**
  * FacebookOutboundMarketingTextPayload
  */
-final class FacebookOutboundMarketingTextPayload extends \Dmorenof\SdkRuntime\DTO
+final class FacebookOutboundMarketingTextPayload extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'text',

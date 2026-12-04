@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c15
  *
  * Properties about content played before collecting DTMF input.
  */
-final class PlayedContentProperties extends \Dmorenof\SdkRuntime\DTO
+final class PlayedContentProperties extends \SDKGenerator\Runtime\DTO
 {
     /**
      * How long, in milliseconds, content was played before DTMF collection started.

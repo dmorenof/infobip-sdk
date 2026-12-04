@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Requests;
 
-final class VoiceBodyRequest extends \Dmorenof\SdkRuntime\DTO
+final class VoiceBodyRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'applicationId',

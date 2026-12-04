@@ -36,7 +36,7 @@ final class QuickReplyMediaCarouselAction extends \InfobipSDK\DTOs\F30d78c250ad1
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'cards' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->cards = new \InfobipSDK\Collections\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\QuickReplyMediaCarouselAction\CardsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\QuickReplyMediaCarouselCard::class)) : parent::assignMember($name, $value),
+            'cards' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->cards = new \InfobipSDK\Collections\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\QuickReplyMediaCarouselAction\CardsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\QuickReplyMediaCarouselCard::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

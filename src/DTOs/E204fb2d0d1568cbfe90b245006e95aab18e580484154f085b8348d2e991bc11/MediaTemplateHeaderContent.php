@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348
  *
  * Media template header. Required for media templates which contain headers
  */
-final class MediaTemplateHeaderContent extends \Dmorenof\SdkRuntime\DTO
+final class MediaTemplateHeaderContent extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'documentUrl' => [

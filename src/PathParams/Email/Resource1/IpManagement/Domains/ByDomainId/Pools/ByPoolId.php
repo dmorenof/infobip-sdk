@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Email\Resource1\IpManagement\Domains\ByDomainId\Pools;
 
-final class ByPoolId extends \Dmorenof\SdkRuntime\DTO
+final class ByPoolId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'domainId',

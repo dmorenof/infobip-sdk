@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896
  *
  * Check if provided MSISDN belongs to user with provided national identity number.
  */
-final class NationalIdentityNumberDto extends \Dmorenof\SdkRuntime\DTO
+final class NationalIdentityNumberDto extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'nationalId' => [

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Livechat\Resource1\Widgets\ByWidgetId\Sessions;
 
-final class BySessionId extends \Dmorenof\SdkRuntime\DTO
+final class BySessionId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'sessionId',

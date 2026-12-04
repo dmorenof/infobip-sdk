@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed944274
 /**
  * text content
  */
-final class SmsTextMessageContent extends \Dmorenof\SdkRuntime\DTO
+final class SmsTextMessageContent extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'text' => [

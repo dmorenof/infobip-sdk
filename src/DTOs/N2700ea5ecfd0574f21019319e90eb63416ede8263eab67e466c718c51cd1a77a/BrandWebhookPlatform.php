@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * Platform properties.
  */
-final class BrandWebhookPlatform extends \Dmorenof\SdkRuntime\DTO
+final class BrandWebhookPlatform extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Brand application id.

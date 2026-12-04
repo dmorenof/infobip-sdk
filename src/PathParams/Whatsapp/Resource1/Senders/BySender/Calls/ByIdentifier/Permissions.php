@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Whatsapp\Resource1\Senders\BySender\Calls\ByIdentifier;
 
-final class Permissions extends \Dmorenof\SdkRuntime\DTO
+final class Permissions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'identifier',

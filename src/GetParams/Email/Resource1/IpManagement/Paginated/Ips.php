@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Email\Resource1\IpManagement\Paginated;
 
-final class Ips extends \Dmorenof\SdkRuntime\DTO
+final class Ips extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

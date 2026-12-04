@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N5cec81334b90b810e64e8923d2a0d906614be46012f19935bf49f
  *
  * SIP trunk service address country.
  */
-final class PublicCountry extends \Dmorenof\SdkRuntime\DTO
+final class PublicCountry extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Code of the country where SIP trunk is located.

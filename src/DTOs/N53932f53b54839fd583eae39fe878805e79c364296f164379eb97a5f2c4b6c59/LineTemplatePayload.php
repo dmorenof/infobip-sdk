@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97
  *
  * Template payload (buttons, confirm, carousel, or image carousel).
  */
-class LineTemplatePayload extends \Dmorenof\SdkRuntime\DTO
+class LineTemplatePayload extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

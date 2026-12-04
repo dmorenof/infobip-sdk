@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N73e6f414ccb2e1e41274c061b50cf5765f69b642a3e0cca54b024
 /**
  * RecordingResponse
  */
-final class RecordingResponse extends \Dmorenof\SdkRuntime\DTO
+final class RecordingResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'application',

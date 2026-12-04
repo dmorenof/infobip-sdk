@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N60d0e6d5cbcf8382b5a6bad1f38781f71991c7ea63dad2e6ec22d
  *
  * Markup Language error callback request object. Sent to the configured errorUrl when the platform fails to retrieve or execute a Markup Language script. Extends the instructions callback payload with the error code and details describing the failure.
  */
-final class ErrorCallbackRequest extends \Dmorenof\SdkRuntime\DTO
+final class ErrorCallbackRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique identifier of the call.

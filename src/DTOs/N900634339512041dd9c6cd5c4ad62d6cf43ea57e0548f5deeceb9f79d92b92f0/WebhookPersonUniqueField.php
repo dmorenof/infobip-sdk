@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9
  *
  * Unique identifier of the participant.
  */
-final class WebhookPersonUniqueField extends \Dmorenof\SdkRuntime\DTO
+final class WebhookPersonUniqueField extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'identifier',

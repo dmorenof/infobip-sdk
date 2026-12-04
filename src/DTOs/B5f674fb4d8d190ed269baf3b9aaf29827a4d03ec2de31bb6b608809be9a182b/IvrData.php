@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\B5f674fb4d8d190ed269baf3b9aaf29827a4d03ec2de31bb6b6088
 /**
  * IvrData
  */
-final class IvrData extends \Dmorenof\SdkRuntime\DTO
+final class IvrData extends \SDKGenerator\Runtime\DTO
 {
     /**
      * JSON object showing the result of every CollectAction in IVR scenario in the form of key/value pairs, where the key is CollectAction variable and pair is collected DTMF.

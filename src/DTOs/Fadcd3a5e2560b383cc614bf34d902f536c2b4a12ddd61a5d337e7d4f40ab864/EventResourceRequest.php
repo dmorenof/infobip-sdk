@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Fadcd3a5e2560b383cc614bf34d902f536c2b4a12ddd61a5d337e7
 /**
  * EventResourceRequest
  */
-final class EventResourceRequest extends \Dmorenof\SdkRuntime\DTO
+final class EventResourceRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique identifier of the event. If provided, it helps prevent duplicate events in case of retries—for example, if the first API call fails and the same event is sent again. Passing the same `eventId` ensures the event is only recorded once in the person profile.<br>The value must be `1–36` characters long and can include letters `(A–Z, a–z)`, digits `(0–9)`, underscores `(_)`, and hyphens `(-)` only.

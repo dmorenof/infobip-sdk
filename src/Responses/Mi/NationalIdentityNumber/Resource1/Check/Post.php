@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Responses\Mi\NationalIdentityNumber\Resource1\Check;
 
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'match' => 'match_',

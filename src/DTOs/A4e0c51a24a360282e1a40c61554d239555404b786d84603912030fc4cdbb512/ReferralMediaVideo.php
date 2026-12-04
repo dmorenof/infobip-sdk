@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\A4e0c51a24a360282e1a40c61554d239555404b786d84603912030
 /**
  * ReferralMediaVideo
  */
-final class ReferralMediaVideo extends \Dmorenof\SdkRuntime\DTO
+final class ReferralMediaVideo extends \SDKGenerator\Runtime\DTO
 {
     protected const array WRITE_ONLY_FIELDS = [
         'url',

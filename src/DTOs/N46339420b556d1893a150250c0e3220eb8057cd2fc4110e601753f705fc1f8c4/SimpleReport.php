@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N46339420b556d1893a150250c0e3220eb8057cd2fc4110e601753
 /**
  * SimpleReport
  */
-final class SimpleReport extends \Dmorenof\SdkRuntime\DTO
+final class SimpleReport extends \SDKGenerator\Runtime\DTO
 {
     protected const array WRITE_ONLY_FIELDS = [
         'callbackData',

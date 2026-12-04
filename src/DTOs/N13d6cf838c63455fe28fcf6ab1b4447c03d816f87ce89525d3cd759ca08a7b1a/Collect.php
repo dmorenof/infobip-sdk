@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Collect action reads the DTMF input from the user’s phone and saves it into a variable. Saved variable can be used within the IVR in any other action that allows variable usage. (e.g. switch/case)
  */
-final class Collect extends \Dmorenof\SdkRuntime\DTO
+final class Collect extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'collectInto',

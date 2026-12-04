@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Put;
 
-final class ApplicationsByAppIdResponse extends \Dmorenof\SdkRuntime\DTO
+final class ApplicationsByAppIdResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array READ_ONLY_FIELDS = [
         'applicationId',

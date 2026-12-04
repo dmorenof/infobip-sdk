@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * Fetch action retrieves markup instructions from a URL at runtime.
  */
-final class Fetch extends \Dmorenof\SdkRuntime\DTO
+final class Fetch extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'action',

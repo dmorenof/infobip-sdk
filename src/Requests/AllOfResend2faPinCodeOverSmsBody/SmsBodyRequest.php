@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Requests\AllOfResend2faPinCodeOverSmsBody;
 
-final class SmsBodyRequest extends \Dmorenof\SdkRuntime\DTO
+final class SmsBodyRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array WRITE_ONLY_FIELDS = [
         'placeholders',

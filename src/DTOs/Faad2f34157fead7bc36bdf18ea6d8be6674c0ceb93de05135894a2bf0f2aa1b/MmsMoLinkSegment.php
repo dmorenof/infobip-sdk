@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a
 /**
  * Link segment
  */
-final class MmsMoLinkSegment extends \Dmorenof\SdkRuntime\DTO
+final class MmsMoLinkSegment extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Content type of the message segment `image/jpeg`.

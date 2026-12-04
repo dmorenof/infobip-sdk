@@ -7,6 +7,6 @@ namespace InfobipSDK\DTOs\N0a37b8c521b3309d1bbd0669d19fc7f2f157d68a68747b5e7ad23
 /**
  * Additional data that can be used for identifying a message response. Included in the inbound message request,  sent as response to inbound message.
  */
-final class CallbackDataDTO extends \Dmorenof\SdkRuntime\DTO
+final class CallbackDataDTO extends \SDKGenerator\Runtime\DTO
 {
 }

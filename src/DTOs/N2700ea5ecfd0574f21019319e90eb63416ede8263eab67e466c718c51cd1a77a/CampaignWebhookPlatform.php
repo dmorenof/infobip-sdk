@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * Platform properties.
  */
-final class CampaignWebhookPlatform extends \Dmorenof\SdkRuntime\DTO
+final class CampaignWebhookPlatform extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Campaign application id.

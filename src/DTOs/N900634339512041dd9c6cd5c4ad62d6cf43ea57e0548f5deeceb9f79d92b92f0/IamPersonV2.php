@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9
  *
  * Person attributes. In case a person with either the specified <code>externalId</code> or <code>contactInformation</code> already exists in the People, the persons will be automatically merged. See <a href="https://www.infobip.com/docs/api/customer-engagement/moments/add-flow-participants" target="_blank">endpoint description</a> for more info.
  */
-final class IamPersonV2 extends \Dmorenof\SdkRuntime\DTO
+final class IamPersonV2 extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'tags' => [

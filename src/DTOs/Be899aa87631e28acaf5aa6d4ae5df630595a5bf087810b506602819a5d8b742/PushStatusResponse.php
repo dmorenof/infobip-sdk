@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b5066028
  *
  * Message status.
  */
-final class PushStatusResponse extends \Dmorenof\SdkRuntime\DTO
+final class PushStatusResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'groupId',

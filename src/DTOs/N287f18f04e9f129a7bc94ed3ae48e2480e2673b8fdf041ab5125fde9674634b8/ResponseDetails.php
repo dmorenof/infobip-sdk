@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * Array of sent messages, one object per every message.
  */
-final class ResponseDetails extends \Dmorenof\SdkRuntime\DTO
+final class ResponseDetails extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID that uniquely identifies the message sent.

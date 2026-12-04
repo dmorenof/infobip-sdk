@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b00
 /**
  * WhatsAppInboundContactProfile
  */
-final class WhatsAppInboundContactProfile extends \Dmorenof\SdkRuntime\DTO
+final class WhatsAppInboundContactProfile extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Display name of the end user.

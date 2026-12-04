@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\A4e0c51a24a360282e1a40c61554d239555404b786d84603912030fc4cdbb512;
 
-final class AnyOfReferralMedia extends \Dmorenof\SdkRuntime\AnyOf
+final class AnyOfReferralMedia extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\InfobipSDK\DTOs\A4e0c51a24a360282e1a40c61554d239555404b786d84603912030fc4cdbb512\ReferralMediaImage::class, \InfobipSDK\DTOs\A4e0c51a24a360282e1a40c61554d239555404b786d84603912030fc4cdbb512\ReferralMediaVideo::class];
     protected const array SELECTOR = [

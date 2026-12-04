@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469
  * CallTimeoutApiModel
  * Example: {"inbound":30,"outbound":45}
  */
-final class CallTimeoutApiModel extends \Dmorenof\SdkRuntime\DTO
+final class CallTimeoutApiModel extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'inbound' => [

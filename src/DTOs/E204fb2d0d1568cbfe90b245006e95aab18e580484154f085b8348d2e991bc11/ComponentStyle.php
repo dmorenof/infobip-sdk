@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348
 /**
  * ComponentStyle
  */
-final class ComponentStyle extends \Dmorenof\SdkRuntime\DTO
+final class ComponentStyle extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\BlockComponentStyle $body;
     public \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\BlockComponentStyle $footer;

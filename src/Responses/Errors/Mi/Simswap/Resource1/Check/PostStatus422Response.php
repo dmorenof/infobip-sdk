@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Responses\Errors\Mi\Simswap\Resource1\Check;
 
-final class PostStatus422Response extends \Dmorenof\SdkRuntime\DTO
+final class PostStatus422Response extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\ErrorDto $error;
     /**

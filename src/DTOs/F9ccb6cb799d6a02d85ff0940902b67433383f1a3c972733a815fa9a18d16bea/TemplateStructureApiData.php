@@ -7,6 +7,6 @@ namespace InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa
 /**
  * TemplateStructureApiData
  */
-final class TemplateStructureApiData extends \Dmorenof\SdkRuntime\DTO
+final class TemplateStructureApiData extends \SDKGenerator\Runtime\DTO
 {
 }

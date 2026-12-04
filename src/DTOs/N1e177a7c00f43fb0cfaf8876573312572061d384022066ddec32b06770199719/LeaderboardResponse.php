@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b
 /**
  * LeaderboardResponse
  */
-final class LeaderboardResponse extends \Dmorenof\SdkRuntime\DTO
+final class LeaderboardResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'paging',
@@ -27,7 +27,7 @@ final class LeaderboardResponse extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'paging' => $value instanceof \stdClass ? $this->paging = new \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\PagingInfo($value) : parent::assignMember($name, $value),
-            'scores' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->scores = new \InfobipSDK\Collections\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\LeaderboardResponse\ScoresCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\LeaderboardEntry::class)) : parent::assignMember($name, $value),
+            'scores' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->scores = new \InfobipSDK\Collections\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\LeaderboardResponse\ScoresCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\LeaderboardEntry::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

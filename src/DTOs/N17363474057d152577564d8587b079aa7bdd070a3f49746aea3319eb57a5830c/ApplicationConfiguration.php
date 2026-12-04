@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N17363474057d152577564d8587b079aa7bdd070a3f49746aea331
 /**
  * ApplicationConfiguration
  */
-final class ApplicationConfiguration extends \Dmorenof\SdkRuntime\DTO
+final class ApplicationConfiguration extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'pinAttempts' => [

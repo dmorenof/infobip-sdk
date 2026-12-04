@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N6665694460cb56ab854a173ada36805c85c7ec55584901d2f0622
 /**
  * PublicPreAnswerRequest
  */
-final class PublicPreAnswerRequest extends \Dmorenof\SdkRuntime\DTO
+final class PublicPreAnswerRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Optional parameter to update a call's custom data.

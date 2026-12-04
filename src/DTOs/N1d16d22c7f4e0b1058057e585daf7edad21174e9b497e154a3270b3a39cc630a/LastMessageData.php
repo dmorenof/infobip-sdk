@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270
  *
  * Last message info that can be used for additional conversation information fetching.
  */
-final class LastMessageData extends \Dmorenof\SdkRuntime\DTO
+final class LastMessageData extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Message channel type. See the list of [supported Conversations channels](https://www.infobip.com/docs/conversations#available-channels).

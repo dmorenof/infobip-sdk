@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c15
 /**
  * BulkStatus
  */
-final class BulkStatus extends \Dmorenof\SdkRuntime\DTO
+final class BulkStatus extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique ID of the bulk request.

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa
  *
  * Structure of the created template. Can consist of body (mandatory), header, footer, buttons, carousel, limited time offer, call permission request and shortening options.
  */
-final class DefaultTemplateStructureApiData extends \Dmorenof\SdkRuntime\DTO
+final class DefaultTemplateStructureApiData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'body',

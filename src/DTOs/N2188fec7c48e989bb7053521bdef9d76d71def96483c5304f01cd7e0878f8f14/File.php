@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
  *
  * Recording file.
  */
-final class File extends \Dmorenof\SdkRuntime\DTO
+final class File extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Enums\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\FileFormat $fileFormat;
     /**

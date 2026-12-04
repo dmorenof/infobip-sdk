@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N747c7e4c0b03b254cdcbef02225bbd858a3bba6d956caa5ac2689
  *
  * Options for scheduling a message.
  */
-final class RequestSchedulingSettings extends \Dmorenof\SdkRuntime\DTO
+final class RequestSchedulingSettings extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'bulkId' => [

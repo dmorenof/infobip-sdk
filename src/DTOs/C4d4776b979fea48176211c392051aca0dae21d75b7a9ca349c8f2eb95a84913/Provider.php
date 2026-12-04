@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2
  *
  * Provider that became available in the country. Once available, this provider can be included in future launch requests for RCS senders targeting this country.
  */
-final class Provider extends \Dmorenof\SdkRuntime\DTO
+final class Provider extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

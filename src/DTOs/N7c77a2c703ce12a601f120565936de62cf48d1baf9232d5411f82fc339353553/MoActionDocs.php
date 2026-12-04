@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82
  *
  * Forwarding MO action.
  */
-class MoActionDocs extends \Dmorenof\SdkRuntime\DTO
+class MoActionDocs extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

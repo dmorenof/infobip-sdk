@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DeleteParams\Push\Resource1\Inbox;
 
-final class Messages extends \Dmorenof\SdkRuntime\DTO
+final class Messages extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

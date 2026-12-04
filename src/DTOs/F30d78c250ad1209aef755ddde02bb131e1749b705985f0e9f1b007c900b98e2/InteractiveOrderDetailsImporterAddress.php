@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b00
  *
  * Importer address. Required when catalogId is not provided. It's supported only for UPI PayU payments.
  */
-final class InteractiveOrderDetailsImporterAddress extends \Dmorenof\SdkRuntime\DTO
+final class InteractiveOrderDetailsImporterAddress extends \SDKGenerator\Runtime\DTO
 {
     /**
      * City.

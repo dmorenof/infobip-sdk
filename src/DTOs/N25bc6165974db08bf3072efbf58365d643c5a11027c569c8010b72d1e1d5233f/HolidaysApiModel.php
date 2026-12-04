@@ -10,7 +10,7 @@ namespace InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b7
  * List of working hours holidays.
  * Example: {"id":"aae9b06f-a323-4c9c-b807-7a9e4e015405","workingHoursId":"07ad4193-4354-488c-b45f-293dfa4c90fb","name":"New Year's Day","startDate":"2021-01-01","endDate":"2021-01-01","enabled":true}
  */
-final class HolidaysApiModel extends \Dmorenof\SdkRuntime\DTO
+final class HolidaysApiModel extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Possible timeslots for event.
  */
-final class MessagesApiMessageTimePickerTimeslot extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiMessageTimePickerTimeslot extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'duration',

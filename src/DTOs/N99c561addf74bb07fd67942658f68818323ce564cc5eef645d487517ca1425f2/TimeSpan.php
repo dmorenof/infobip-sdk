@@ -13,7 +13,7 @@ namespace InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487
  * For example, you can filter only for messages opened within 1 second after they were delivered. The `from` bucket is inclusive, while the `to` bucket is exclusive.
  *
  */
-final class TimeSpan extends \Dmorenof\SdkRuntime\DTO
+final class TimeSpan extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Enums\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeBucket $from;
     public \InfobipSDK\Enums\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeBucket $to;

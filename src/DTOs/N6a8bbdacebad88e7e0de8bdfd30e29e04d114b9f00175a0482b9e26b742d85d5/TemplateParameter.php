@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e
  *
  * Template parameters for dynamic content.
  */
-final class TemplateParameter extends \Dmorenof\SdkRuntime\DTO
+final class TemplateParameter extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

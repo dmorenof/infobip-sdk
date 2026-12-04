@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Requests\AllOfUpdate2faMessageTemplateBody;
 
-final class TemplateBodyRequest extends \Dmorenof\SdkRuntime\DTO
+final class TemplateBodyRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'pinLength' => [

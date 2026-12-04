@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N477ea179b1fa759a5e4ddd5edaa6af94d896d40bcb5c4181a042a
 /**
  * MoReport
  */
-final class MoReport extends \Dmorenof\SdkRuntime\DTO
+final class MoReport extends \SDKGenerator\Runtime\DTO
 {
     protected const array WRITE_ONLY_FIELDS = [
         'callbackData',

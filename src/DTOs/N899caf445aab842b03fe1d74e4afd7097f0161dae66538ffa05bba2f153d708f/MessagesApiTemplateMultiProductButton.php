@@ -50,7 +50,7 @@ final class MessagesApiTemplateMultiProductButton extends \InfobipSDK\DTOs\N899c
     {
         match ($name) {
             'productId' => is_string($value) ? $this->productId = $value : parent::assignMember($name, $value),
-            'sections' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->sections = new \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiTemplateMultiProductButton\SectionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiTemplateMultiProductButtonSection::class)) : parent::assignMember($name, $value),
+            'sections' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->sections = new \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiTemplateMultiProductButton\SectionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiTemplateMultiProductButtonSection::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

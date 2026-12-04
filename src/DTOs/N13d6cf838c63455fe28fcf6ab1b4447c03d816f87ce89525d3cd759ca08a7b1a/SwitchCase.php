@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Switch-Case action takes a saved variable (obtained via either a Collect, Call API action or scenario parameters) and performs flow control based on it. It works similarly to the switch case block, using case-sensitive comparison.
  */
-final class SwitchCase extends \Dmorenof\SdkRuntime\DTO
+final class SwitchCase extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'case_',

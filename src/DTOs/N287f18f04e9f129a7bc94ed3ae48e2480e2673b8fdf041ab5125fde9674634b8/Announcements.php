@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * Announcements to be played when a call is answered.
  */
-final class Announcements extends \Dmorenof\SdkRuntime\DTO
+final class Announcements extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\AnnouncementCallee $callee;
     public \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\AnnouncementCaller $caller;

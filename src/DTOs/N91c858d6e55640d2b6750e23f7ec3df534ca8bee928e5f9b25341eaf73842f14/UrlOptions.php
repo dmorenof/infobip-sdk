@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341
  *
  * Sets up [URL shortening](https://www.infobip.com/docs/url-shortening) and tracking feature. Available only for `linkUrl` field of RICH_LINK.
  */
-final class UrlOptions extends \Dmorenof\SdkRuntime\DTO
+final class UrlOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Select a predefined custom domain to use when generating a short URL.

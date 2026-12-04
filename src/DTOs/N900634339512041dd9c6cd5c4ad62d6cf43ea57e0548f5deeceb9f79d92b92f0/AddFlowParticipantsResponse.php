@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9
 /**
  * AddFlowParticipantsResponse
  */
-final class AddFlowParticipantsResponse extends \Dmorenof\SdkRuntime\DTO
+final class AddFlowParticipantsResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'operationId',

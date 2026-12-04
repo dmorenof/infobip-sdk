@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * List of selected items or values provided by the user for this form selection.
  */
-final class MessagesApiMoEventFormItem extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiMoEventFormItem extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'title',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58
  *
  * Paging response.
  */
-final class PagingResponse extends \Dmorenof\SdkRuntime\DTO
+final class PagingResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'page',

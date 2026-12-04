@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920
  *
  * Security configuration.
  */
-final class NoIdSecurityRequest extends \Dmorenof\SdkRuntime\DTO
+final class NoIdSecurityRequest extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\OneOfCredentialsPayload $credentials;
     public \InfobipSDK\Enums\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CredentialsType $type;

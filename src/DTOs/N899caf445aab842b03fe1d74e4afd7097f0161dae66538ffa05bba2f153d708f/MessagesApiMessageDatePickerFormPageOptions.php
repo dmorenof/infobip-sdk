@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Options of the page.
  */
-final class MessagesApiMessageDatePickerFormPageOptions extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiMessageDatePickerFormPageOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Date format used on the page e.g. `MM/dd/yyyy`.

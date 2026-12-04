@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348
 /**
  * BlockComponentStyle
  */
-final class BlockComponentStyle extends \Dmorenof\SdkRuntime\DTO
+final class BlockComponentStyle extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'backgroundColor' => [

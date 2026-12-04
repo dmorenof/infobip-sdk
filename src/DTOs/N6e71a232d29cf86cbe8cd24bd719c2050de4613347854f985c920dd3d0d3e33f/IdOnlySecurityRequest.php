@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920
  *
  * Security settings object holding authentication settings necessary to access your webhook.
  */
-final class IdOnlySecurityRequest extends \Dmorenof\SdkRuntime\DTO
+final class IdOnlySecurityRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'authId',

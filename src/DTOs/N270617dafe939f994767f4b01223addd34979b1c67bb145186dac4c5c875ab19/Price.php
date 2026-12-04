@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N270617dafe939f994767f4b01223addd34979b1c67bb145186dac
  *
  * Message price.
  */
-final class Price extends \Dmorenof\SdkRuntime\DTO
+final class Price extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The currency in which the price is expressed.

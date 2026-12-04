@@ -10,7 +10,7 @@ namespace InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31
  * List of templates.
  * Example: {"id":"c4391685-b21a-4c21-a470-5453e9382752","name":"Template name","language":"English","languageCode":"en","channel":"SMS","external":false,"content":"Simple text content","createdAt":"2024-01-01T00:00:00.000+00:00","updatedAt":"2024-01-01T00:00:00.000+00:00","tags":[{"name":"Template tag","createdAt":"2024-12-10T00:00:00.000+00:00","updatedAt":"2024-12-10T00:00:00.000+00:00"}],"attachments":[]}
  */
-final class TemplateApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class TemplateApiResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * List of template attachments.
@@ -62,7 +62,7 @@ final class TemplateApiResponse extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'attachments' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attachments = new \InfobipSDK\Collections\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\TemplateApiResponse\AttachmentsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\TemplateFileApiResponse::class)) : parent::assignMember($name, $value),
+            'attachments' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attachments = new \InfobipSDK\Collections\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\TemplateApiResponse\AttachmentsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\TemplateFileApiResponse::class)) : parent::assignMember($name, $value),
             'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\MessageChannel::from($value) : parent::assignMember($name, $value),
             'contentType' => is_string($value) ? $this->contentType = \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ContentType::from($value) : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
@@ -72,7 +72,7 @@ final class TemplateApiResponse extends \Dmorenof\SdkRuntime\DTO
             'languageCode' => is_string($value) ? $this->languageCode = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'sender' => is_string($value) ? $this->sender = $value : parent::assignMember($name, $value),
-            'tags' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tags = new \InfobipSDK\Collections\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\TemplateApiResponse\TagsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\TemplateTagApiResponse::class)) : parent::assignMember($name, $value),
+            'tags' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tags = new \InfobipSDK\Collections\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\TemplateApiResponse\TagsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\TemplateTagApiResponse::class)) : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

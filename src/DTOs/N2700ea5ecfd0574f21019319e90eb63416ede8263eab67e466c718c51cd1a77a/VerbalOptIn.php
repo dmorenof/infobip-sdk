@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * The type of opt in that requires a user to verbally confirm.
  */
-final class VerbalOptIn extends \Dmorenof\SdkRuntime\DTO
+final class VerbalOptIn extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'callToAction' => [

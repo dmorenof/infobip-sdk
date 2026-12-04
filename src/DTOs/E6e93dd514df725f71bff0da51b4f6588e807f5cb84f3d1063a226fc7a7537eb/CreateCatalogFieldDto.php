@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226
 /**
  * CreateCatalogFieldDto
  */
-final class CreateCatalogFieldDto extends \Dmorenof\SdkRuntime\DTO
+final class CreateCatalogFieldDto extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'dataType',

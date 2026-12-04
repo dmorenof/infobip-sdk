@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2a53d681c9399f766b0cfff54e0469d04419b36fc1603e6db03e6
  *
  * List of retrieved context nodes.
  */
-final class ContextNode extends \Dmorenof\SdkRuntime\DTO
+final class ContextNode extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'node',

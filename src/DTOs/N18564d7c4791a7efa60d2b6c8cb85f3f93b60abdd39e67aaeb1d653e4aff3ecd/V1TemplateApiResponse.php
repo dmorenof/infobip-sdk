@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N18564d7c4791a7efa60d2b6c8cb85f3f93b60abdd39e67aaeb1d6
  *
  * List of all templates for given sender.
  */
-final class V1TemplateApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class V1TemplateApiResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Business account ID to which template belongs.

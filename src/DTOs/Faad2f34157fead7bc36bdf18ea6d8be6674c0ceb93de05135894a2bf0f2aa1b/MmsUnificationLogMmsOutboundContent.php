@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a
  *
  * An array of message log results, one object per each message log entry.
  */
-final class MmsUnificationLogMmsOutboundContent extends \Dmorenof\SdkRuntime\DTO
+final class MmsUnificationLogMmsOutboundContent extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'messageCount' => [

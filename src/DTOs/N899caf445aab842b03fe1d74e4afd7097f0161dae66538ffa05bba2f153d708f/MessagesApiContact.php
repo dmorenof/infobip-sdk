@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Contact information of the end user.
  */
-final class MessagesApiContact extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiContact extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Contact's display name.

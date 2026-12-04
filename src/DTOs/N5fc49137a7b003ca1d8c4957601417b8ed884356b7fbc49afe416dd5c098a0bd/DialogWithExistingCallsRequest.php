@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416
 /**
  * DialogWithExistingCallsRequest
  */
-final class DialogWithExistingCallsRequest extends \Dmorenof\SdkRuntime\DTO
+final class DialogWithExistingCallsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'maxDuration' => [

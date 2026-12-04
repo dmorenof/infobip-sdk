@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N6a67def771061fe877b7bafa26c22e83ef5c7b44e2a298a70b54e
 /**
  * RecordingResponse
  */
-final class RecordingResponse extends \Dmorenof\SdkRuntime\DTO
+final class RecordingResponse extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N5305ca722d832817d411146f95eba84c3530f174d0fd6b1f72c09c5c2fbb1063\Application $application;
     public \InfobipSDK\DTOs\N6a67def771061fe877b7bafa26c22e83ef5c7b44e2a298a70b54e0ed657fe102\Recording $recording;

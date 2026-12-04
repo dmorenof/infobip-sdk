@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82
  *
  * Response containing information about IB resources.
  */
-final class IbResourcesResponse extends \Dmorenof\SdkRuntime\DTO
+final class IbResourcesResponse extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\PageInfo $paging;
     /**

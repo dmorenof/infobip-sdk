@@ -41,7 +41,7 @@ final class KakaoChinguOutboundCarouselCommerceFreeFormContent extends \InfobipS
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'elements' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->elements = new \InfobipSDK\Collections\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\KakaoChinguOutboundCarouselCommerceFreeFormContent\ElementsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\CarouselCommerceFreeFormElement::class)) : parent::assignMember($name, $value),
+            'elements' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->elements = new \InfobipSDK\Collections\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\KakaoChinguOutboundCarouselCommerceFreeFormContent\ElementsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\CarouselCommerceFreeFormElement::class)) : parent::assignMember($name, $value),
             'head' => $value instanceof \stdClass ? $this->head = new \InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\CarouselCommerceHead($value) : parent::assignMember($name, $value),
             'tail' => $value instanceof \stdClass ? $this->tail = new \InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\CarouselTail($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

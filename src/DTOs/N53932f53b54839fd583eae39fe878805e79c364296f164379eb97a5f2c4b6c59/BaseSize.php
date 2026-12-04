@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97
  *
  * Width and height of the base image in pixels.
  */
-final class BaseSize extends \Dmorenof\SdkRuntime\DTO
+final class BaseSize extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'height',

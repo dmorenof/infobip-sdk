@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a
  *
  * Results.
  */
-final class MMSMoReport extends \Dmorenof\SdkRuntime\DTO
+final class MMSMoReport extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'mmsCount' => [
@@ -80,7 +80,7 @@ final class MMSMoReport extends \Dmorenof\SdkRuntime\DTO
             'callbackData' => is_string($value) ? $this->callbackData = $value : parent::assignMember($name, $value),
             'entityId' => is_string($value) ? $this->entityId = $value : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
-            'message' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->message = new \InfobipSDK\Collections\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\MMSMoReport\MessageCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\MmsMoMessagePart::class)) : parent::assignMember($name, $value),
+            'message' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->message = new \InfobipSDK\Collections\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\MMSMoReport\MessageCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\MmsMoMessagePart::class)) : parent::assignMember($name, $value),
             'messageId' => is_string($value) ? $this->messageId = $value : parent::assignMember($name, $value),
             'mmsCount' => is_int($value) ? $this->mmsCount = $value : parent::assignMember($name, $value),
             'price' => $value instanceof \stdClass ? $this->price = new \InfobipSDK\DTOs\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\Price($value) : parent::assignMember($name, $value),

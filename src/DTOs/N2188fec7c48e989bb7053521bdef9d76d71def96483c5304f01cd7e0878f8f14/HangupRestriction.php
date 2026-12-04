@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
  *
  * Hangup restrictions for call link.
  */
-final class HangupRestriction extends \Dmorenof\SdkRuntime\DTO
+final class HangupRestriction extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'minRingingTime' => [

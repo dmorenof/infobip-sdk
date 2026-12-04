@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\A1a8ff0e2d4e8815c87f131be18d5198cdc635a778df6b963f0f0a
 /**
  * ExportRequestBody
  */
-final class ExportRequestBody extends \Dmorenof\SdkRuntime\DTO
+final class ExportRequestBody extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'bucket',

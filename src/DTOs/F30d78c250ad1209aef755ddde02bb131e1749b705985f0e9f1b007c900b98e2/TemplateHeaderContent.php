@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b00
  *
  * Template header. Should be defined, only if placeholders or media have been registered in the template's header.
  */
-class TemplateHeaderContent extends \Dmorenof\SdkRuntime\DTO
+class TemplateHeaderContent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

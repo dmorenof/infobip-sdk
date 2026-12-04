@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fd
  *
  * Route status request object.
  */
-final class RouteStatusRequest extends \Dmorenof\SdkRuntime\DTO
+final class RouteStatusRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'routeStatus',

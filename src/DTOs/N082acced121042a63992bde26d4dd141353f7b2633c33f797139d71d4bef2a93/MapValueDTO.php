@@ -7,6 +7,6 @@ namespace InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d
 /**
  * Field name and its value
  */
-final class MapValueDTO extends \Dmorenof\SdkRuntime\DTO
+final class MapValueDTO extends \SDKGenerator\Runtime\DTO
 {
 }

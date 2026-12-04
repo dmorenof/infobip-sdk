@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f662398
  *
  * Markup language request object.
  */
-final class MarkupRequest extends \Dmorenof\SdkRuntime\DTO
+final class MarkupRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'callback',

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed944274
 /**
  * Language
  */
-final class Language extends \Dmorenof\SdkRuntime\DTO
+final class Language extends \SDKGenerator\Runtime\DTO
 {
     /**
      * [Language code](https://www.infobip.com/docs/sms/language#national-language-identifier) for the correct character set. `AUTODETECT` lets the platform select the character set based on message content only for supported languages.

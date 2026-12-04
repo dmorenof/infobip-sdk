@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c184
  *
  * LLM-generated rollup summary of a person's interaction history.
  */
-final class PersonSummaryApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class PersonSummaryApiResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',
@@ -37,7 +37,7 @@ final class PersonSummaryApiResponse extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
-            'facts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->facts = new \InfobipSDK\Collections\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\PersonSummaryApiResponse\FactsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\PersonSummaryFactApiResponse::class)) : parent::assignMember($name, $value),
+            'facts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->facts = new \InfobipSDK\Collections\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\PersonSummaryApiResponse\FactsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\PersonSummaryFactApiResponse::class)) : parent::assignMember($name, $value),
             'summary' => is_string($value) ? $this->summary = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

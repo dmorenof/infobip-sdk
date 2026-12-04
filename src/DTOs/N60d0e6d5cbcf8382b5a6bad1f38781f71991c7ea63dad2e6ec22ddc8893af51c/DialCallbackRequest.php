@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N60d0e6d5cbcf8382b5a6bad1f38781f71991c7ea63dad2e6ec22d
  *
  * Markup Language dial callback request object. Sent to the callback URL configured on the Dial instruction once the dial endpoint has been processed. Extends the instructions callback payload with the dial endpoint result.
  */
-final class DialCallbackRequest extends \Dmorenof\SdkRuntime\DTO
+final class DialCallbackRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique identifier of the call.

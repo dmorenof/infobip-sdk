@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b00
  *
  * An array of rows sent within a section. Section must contain at least one row. Message can have up to ten rows.
  */
-final class InteractiveRowContent extends \Dmorenof\SdkRuntime\DTO
+final class InteractiveRowContent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

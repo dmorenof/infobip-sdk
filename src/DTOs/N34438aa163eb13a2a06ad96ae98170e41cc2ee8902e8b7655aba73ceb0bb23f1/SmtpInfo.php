@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba7
  *
  * SMTP details for the sent email.
  */
-final class SmtpInfo extends \Dmorenof\SdkRuntime\DTO
+final class SmtpInfo extends \SDKGenerator\Runtime\DTO
 {
     /**
      * SMTP server response for the sent email.

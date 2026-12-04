@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058
  * PatchTriggerApiRequest
  * Example: "{\n    \"orderIndex\": 2\n"
  */
-final class PatchTriggerApiRequest extends \Dmorenof\SdkRuntime\DTO
+final class PatchTriggerApiRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'orderIndex' => [

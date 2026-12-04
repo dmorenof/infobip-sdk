@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * (WhatsApp specific) Importer data. Required when catalogId is not provided. It's supported only for UPI PayU payments.
  */
-final class MessagesApiMessageOrderImporter extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiMessageOrderImporter extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageOrderImporterAddress $address;
     /**

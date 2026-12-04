@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d
 /**
  * ValidationRules
  */
-final class ValidationRules extends \Dmorenof\SdkRuntime\DTO
+final class ValidationRules extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'maxLength' => [

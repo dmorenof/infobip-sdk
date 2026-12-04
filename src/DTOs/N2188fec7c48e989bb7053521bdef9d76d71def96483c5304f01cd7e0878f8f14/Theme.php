@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
  *
  * Call link theme-specific configuration settings. Use it to add image, color, and text selections to customize a call link page.
  */
-final class Theme extends \Dmorenof\SdkRuntime\DTO
+final class Theme extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\Colors $colors;
     public \InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\Images $images;

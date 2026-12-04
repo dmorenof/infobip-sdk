@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Camara\NumberVerification\V2;
 
-final class DevicePhoneNumber extends \Dmorenof\SdkRuntime\DTO
+final class DevicePhoneNumber extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

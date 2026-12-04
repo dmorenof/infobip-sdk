@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c
  *
  * Errors found during validation of the uploaded file.
  */
-final class AddFlowJsonValidationError extends \Dmorenof\SdkRuntime\DTO
+final class AddFlowJsonValidationError extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'columnEnd' => [

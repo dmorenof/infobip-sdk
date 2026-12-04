@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Fc58971973975508c3c8fc4221c7201147a075acf31dce7331f3a8
  *
  * GCM data.
  */
-final class GcmData extends \Dmorenof\SdkRuntime\DTO
+final class GcmData extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Equals true if sending messages via Firebase is enabled for this application.

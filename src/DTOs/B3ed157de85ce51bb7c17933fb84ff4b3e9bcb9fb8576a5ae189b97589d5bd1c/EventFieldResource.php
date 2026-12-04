@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b9
 /**
  * EventFieldResource
  */
-final class EventFieldResource extends \Dmorenof\SdkRuntime\DTO
+final class EventFieldResource extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

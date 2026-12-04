@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c15
  *
  * SIP trunk action status.
  */
-final class SipTrunkActionStatusResponse extends \Dmorenof\SdkRuntime\DTO
+final class SipTrunkActionStatusResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Description of the `FAILED` or `RESET` action.

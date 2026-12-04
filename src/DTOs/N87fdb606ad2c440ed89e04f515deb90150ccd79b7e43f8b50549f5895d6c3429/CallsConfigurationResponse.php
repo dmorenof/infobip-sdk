@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N87fdb606ad2c440ed89e04f515deb90150ccd79b7e43f8b50549f
 /**
  * CallsConfigurationResponse
  */
-final class CallsConfigurationResponse extends \Dmorenof\SdkRuntime\DTO
+final class CallsConfigurationResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Calls configuration ID.

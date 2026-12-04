@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe13680
  *
  * Head of the carousel free form.
  */
-final class CarouselFreeFormHead extends \Dmorenof\SdkRuntime\DTO
+final class CarouselFreeFormHead extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'content',

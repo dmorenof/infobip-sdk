@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Calls\Resource1;
 
-final class SipTrunks extends \Dmorenof\SdkRuntime\DTO
+final class SipTrunks extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

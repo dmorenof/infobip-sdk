@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1
  *
  * Request to update a Viber template. Only the name can be updated — it is stored on the Infobip side and not pushed to Viber.
  */
-final class TemplateUpdateRequest extends \Dmorenof\SdkRuntime\DTO
+final class TemplateUpdateRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

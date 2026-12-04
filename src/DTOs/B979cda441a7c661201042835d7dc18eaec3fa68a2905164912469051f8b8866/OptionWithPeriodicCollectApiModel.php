@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469
 /**
  * OptionWithPeriodicCollectApiModel
  */
-final class OptionWithPeriodicCollectApiModel extends \Dmorenof\SdkRuntime\DTO
+final class OptionWithPeriodicCollectApiModel extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'Audio source type' => 'AudioSourceType',
@@ -29,7 +29,7 @@ final class OptionWithPeriodicCollectApiModel extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'Audio source type' => is_string($value) ? $this->AudioSourceType = \InfobipSDK\Enums\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AudioSourceTypeApiModel::from($value) : parent::assignMember($name, $value),
             'collectDuration' => $value instanceof \stdClass ? $this->collectDuration = new \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\DurationApiModel($value) : parent::assignMember($name, $value),
-            'collectables' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->collectables = new \InfobipSDK\Collections\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AwayAudioMessageApiModel\CollectablesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\CollectableApiModel::class)) : parent::assignMember($name, $value),
+            'collectables' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->collectables = new \InfobipSDK\Collections\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AwayAudioMessageApiModel\CollectablesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\CollectableApiModel::class)) : parent::assignMember($name, $value),
             'enabled' => is_bool($value) ? $this->enabled = $value : parent::assignMember($name, $value),
             'fileAudioSource' => $value instanceof \stdClass ? $this->fileAudioSource = new \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\FileAudioSourceApiModel($value) : parent::assignMember($name, $value),
             'repeatInterval' => $value instanceof \stdClass ? $this->repeatInterval = new \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\DurationApiModel($value) : parent::assignMember($name, $value),

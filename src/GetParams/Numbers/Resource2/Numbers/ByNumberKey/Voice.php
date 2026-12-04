@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Numbers\Resource2\Numbers\ByNumberKey;
 
-final class Voice extends \Dmorenof\SdkRuntime\DTO
+final class Voice extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

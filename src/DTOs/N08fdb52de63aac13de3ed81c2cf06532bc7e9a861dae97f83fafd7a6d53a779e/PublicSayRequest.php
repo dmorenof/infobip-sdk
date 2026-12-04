@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N08fdb52de63aac13de3ed81c2cf06532bc7e9a861dae97f83fafd
  *
  * Call say request.
  */
-final class PublicSayRequest extends \Dmorenof\SdkRuntime\DTO
+final class PublicSayRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'language',

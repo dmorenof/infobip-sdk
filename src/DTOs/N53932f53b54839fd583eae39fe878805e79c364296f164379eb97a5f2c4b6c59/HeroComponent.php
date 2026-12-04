@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97
  *
  * Hero component displayed between the header and body.
  */
-final class HeroComponent extends \Dmorenof\SdkRuntime\DTO
+final class HeroComponent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

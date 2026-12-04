@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\CallLink\Resource1;
 
-final class Images extends \Dmorenof\SdkRuntime\DTO
+final class Images extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

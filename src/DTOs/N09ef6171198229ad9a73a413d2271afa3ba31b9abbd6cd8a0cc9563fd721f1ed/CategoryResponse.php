@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc95
  *
  * Parent category of the article.
  */
-final class CategoryResponse extends \Dmorenof\SdkRuntime\DTO
+final class CategoryResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c184
  *
  * Request to delete fact definitions by their ids.
  */
-final class DeleteFactsApiRequest extends \Dmorenof\SdkRuntime\DTO
+final class DeleteFactsApiRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ids',

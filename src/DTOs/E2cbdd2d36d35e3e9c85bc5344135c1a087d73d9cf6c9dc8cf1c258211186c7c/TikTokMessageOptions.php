@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c25
  *
  * Message options.
  */
-final class TikTokMessageOptions extends \Dmorenof\SdkRuntime\DTO
+final class TikTokMessageOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'campaignReferenceId' => [

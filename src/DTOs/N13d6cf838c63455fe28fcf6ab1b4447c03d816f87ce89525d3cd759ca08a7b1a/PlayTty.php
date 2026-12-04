@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Play TTY action converts the provided text into Baudot tones and plays the generated audio, enabling the message to be displayed on a connected TTY device. This action is designed to support IVR scenarios adapted for users with hearing impairments.
  */
-final class PlayTty extends \Dmorenof\SdkRuntime\DTO
+final class PlayTty extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'playTty',

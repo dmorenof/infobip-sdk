@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\B5f674fb4d8d190ed269baf3b9aaf29827a4d03ec2de31bb6b6088
 /**
  * VoiceData
  */
-final class VoiceData extends \Dmorenof\SdkRuntime\DTO
+final class VoiceData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'chargedDuration' => [

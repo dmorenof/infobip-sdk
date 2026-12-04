@@ -10,7 +10,7 @@ namespace InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a80
  * Response containing the country codes for which daily limits were deleted.
  * Example: {"deletedCountryCodes":["US","GB"]}
  */
-final class DeleteDailyLimitsResponse extends \Dmorenof\SdkRuntime\DTO
+final class DeleteDailyLimitsResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'deletedCountryCodes',

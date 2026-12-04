@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N1907be504c1be9d07aa876a6a409d4bd97224dac497dfecd7d809
 /**
  * KakaoSangdamInboundResponse
  */
-final class KakaoSangdamInboundResponse extends \Dmorenof\SdkRuntime\DTO
+final class KakaoSangdamInboundResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'messageCount' => [
@@ -48,7 +48,7 @@ final class KakaoSangdamInboundResponse extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'messageCount' => is_int($value) ? $this->messageCount = $value : parent::assignMember($name, $value),
             'pendingMessageCount' => is_int($value) ? $this->pendingMessageCount = $value : parent::assignMember($name, $value),
-            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \InfobipSDK\Collections\N1907be504c1be9d07aa876a6a409d4bd97224dac497dfecd7d8092e77aac7215\KakaoSangdamInboundResponse\ResultsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N1907be504c1be9d07aa876a6a409d4bd97224dac497dfecd7d8092e77aac7215\InboundMessageKakaoSangdamInboundContent::class)) : parent::assignMember($name, $value),
+            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \InfobipSDK\Collections\N1907be504c1be9d07aa876a6a409d4bd97224dac497dfecd7d8092e77aac7215\KakaoSangdamInboundResponse\ResultsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N1907be504c1be9d07aa876a6a409d4bd97224dac497dfecd7d8092e77aac7215\InboundMessageKakaoSangdamInboundContent::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

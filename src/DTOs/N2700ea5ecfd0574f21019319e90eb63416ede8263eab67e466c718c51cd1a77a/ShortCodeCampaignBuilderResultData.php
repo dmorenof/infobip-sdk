@@ -33,7 +33,7 @@ final class ShortCodeCampaignBuilderResultData extends \InfobipSDK\DTOs\N2700ea5
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'cta' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->cta = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\ShortCodeCampaignBuilderResultData\CtaCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResultCta::class)) : parent::assignMember($name, $value),
+            'cta' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->cta = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\ShortCodeCampaignBuilderResultData\CtaCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResultCta::class)) : parent::assignMember($name, $value),
             'messageFlow' => $value instanceof \stdClass ? $this->messageFlow = new \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\ShortCodeCampaignBuilderResultMessageFlow($value) : parent::assignMember($name, $value),
             'privacyPolicy' => is_string($value) ? $this->privacyPolicy = $value : parent::assignMember($name, $value),
             'termsConditions' => is_string($value) ? $this->termsConditions = $value : parent::assignMember($name, $value),

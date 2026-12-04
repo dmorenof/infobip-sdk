@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DeleteParams\Biometrics\Resource1\Kyc;
 
-final class Sessions extends \Dmorenof\SdkRuntime\DTO
+final class Sessions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'XSessionId',

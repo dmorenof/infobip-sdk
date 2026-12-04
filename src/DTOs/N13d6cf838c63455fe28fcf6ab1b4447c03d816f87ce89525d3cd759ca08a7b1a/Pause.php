@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Pause action pauses execution of the IVR scenario for the provided duration.
  */
-final class Pause extends \Dmorenof\SdkRuntime\DTO
+final class Pause extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'pause',

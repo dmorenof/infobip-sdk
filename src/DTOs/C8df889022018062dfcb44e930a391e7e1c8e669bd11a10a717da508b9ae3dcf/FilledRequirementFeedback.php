@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da5
  *
  * List of feedback for requirements.
  */
-final class FilledRequirementFeedback extends \Dmorenof\SdkRuntime\DTO
+final class FilledRequirementFeedback extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\FeedbackCode $code;
     /**

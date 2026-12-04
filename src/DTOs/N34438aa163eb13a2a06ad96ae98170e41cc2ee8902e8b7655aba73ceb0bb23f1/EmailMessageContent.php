@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba7
  *
  * Message content.
  */
-final class EmailMessageContent extends \Dmorenof\SdkRuntime\DTO
+final class EmailMessageContent extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'subject' => [
@@ -82,7 +82,7 @@ final class EmailMessageContent extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'ampHtml' => is_string($value) ? $this->ampHtml = $value : parent::assignMember($name, $value),
-            'attachments' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attachments = new \InfobipSDK\Collections\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\EmailMessageContent\AttachmentsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\EmailMediaAttachment::class)) : parent::assignMember($name, $value),
+            'attachments' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attachments = new \InfobipSDK\Collections\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\EmailMessageContent\AttachmentsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\EmailMediaAttachment::class)) : parent::assignMember($name, $value),
             'defaultPlaceholders' => is_string($value) ? $this->defaultPlaceholders = $value : parent::assignMember($name, $value),
             'headers' => is_string($value) ? $this->headers = $value : parent::assignMember($name, $value),
             'html' => is_string($value) ? $this->html = $value : parent::assignMember($name, $value),

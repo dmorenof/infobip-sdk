@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Camara\NumberVerification\V0;
 
-final class Authorize extends \Dmorenof\SdkRuntime\DTO
+final class Authorize extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'clientId',

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469
 /**
  * StatusResponse
  */
-final class StatusResponse extends \Dmorenof\SdkRuntime\DTO
+final class StatusResponse extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Enums\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\Status $Status;
     public string $message;

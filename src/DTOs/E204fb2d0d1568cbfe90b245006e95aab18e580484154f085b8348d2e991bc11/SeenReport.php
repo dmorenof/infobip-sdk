@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348
  *
  * Collection of reports, one per every received message.
  */
-final class SeenReport extends \Dmorenof\SdkRuntime\DTO
+final class SeenReport extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N8a2ea8872469b182f7474a94d4bf931da42a6e2a1d1ba07898b1bc7dcdc85cd2\Contact $contact;
     /**

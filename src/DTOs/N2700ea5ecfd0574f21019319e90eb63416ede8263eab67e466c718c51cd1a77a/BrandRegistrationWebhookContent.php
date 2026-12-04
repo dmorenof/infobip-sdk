@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * Event content.
  */
-final class BrandRegistrationWebhookContent extends \Dmorenof\SdkRuntime\DTO
+final class BrandRegistrationWebhookContent extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID of the brand.

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2a53d681c9399f766b0cfff54e0469d04419b36fc1603e6db03e6
  *
  * AI Assistant retrieve context request with optional retrieval parameters.
  */
-final class RetrieveContextRequest extends \Dmorenof\SdkRuntime\DTO
+final class RetrieveContextRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'message',

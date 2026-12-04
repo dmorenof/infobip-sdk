@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c184
  *
  * A structured fact extracted from an interaction.
  */
-final class InteractionFactApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class InteractionFactApiResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',

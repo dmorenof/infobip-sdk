@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N6ac22f6f3346b6db1d4c8464d58b1329c30df516bb4206699a93f
  *
  * Trusted MSISDN request object.
  */
-final class TrustedMsisdnRequest extends \Dmorenof\SdkRuntime\DTO
+final class TrustedMsisdnRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'phoneNumbers',

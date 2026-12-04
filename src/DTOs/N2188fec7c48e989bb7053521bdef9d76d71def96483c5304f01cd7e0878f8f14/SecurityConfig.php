@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
  *
  * Security settings object holding the authentication settings necessary to access your webhook.
  */
-class SecurityConfig extends \Dmorenof\SdkRuntime\DTO
+class SecurityConfig extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'type';

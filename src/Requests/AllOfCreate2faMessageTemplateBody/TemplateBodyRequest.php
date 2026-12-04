@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Requests\AllOfCreate2faMessageTemplateBody;
 
-final class TemplateBodyRequest extends \Dmorenof\SdkRuntime\DTO
+final class TemplateBodyRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'messageText',

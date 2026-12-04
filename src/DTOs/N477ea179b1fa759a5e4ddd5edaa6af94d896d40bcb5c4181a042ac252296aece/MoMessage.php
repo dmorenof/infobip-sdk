@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N477ea179b1fa759a5e4ddd5edaa6af94d896d40bcb5c4181a042a
 /**
  * MoMessage
  */
-class MoMessage extends \Dmorenof\SdkRuntime\DTO
+class MoMessage extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'type';

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469
  *
  * File audio source or TTS audio source information.
  */
-final class OptionWithFileOrTtsAudioSourceApiModel extends \Dmorenof\SdkRuntime\DTO
+final class OptionWithFileOrTtsAudioSourceApiModel extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'Audio source type' => 'AudioSourceType',

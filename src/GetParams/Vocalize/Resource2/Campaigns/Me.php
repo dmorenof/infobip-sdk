@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Vocalize\Resource2\Campaigns;
 
-final class Me extends \Dmorenof\SdkRuntime\DTO
+final class Me extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

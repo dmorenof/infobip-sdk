@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daa
 /**
  * PushUserPersonalizationRequest
  */
-final class PushUserPersonalizationRequest extends \Dmorenof\SdkRuntime\DTO
+final class PushUserPersonalizationRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'identity',

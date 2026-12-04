@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * Request to submit a new campaign for AI compliance review
  */
-class CampaignInfoReviewRequest extends \Dmorenof\SdkRuntime\DTO
+class CampaignInfoReviewRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'brandName',

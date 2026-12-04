@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c25
  *
  * An array of message log results, one object per each message log entry.
  */
-final class LogTikTokOutboundMessageContent extends \Dmorenof\SdkRuntime\DTO
+final class LogTikTokOutboundMessageContent extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'messageCount' => [

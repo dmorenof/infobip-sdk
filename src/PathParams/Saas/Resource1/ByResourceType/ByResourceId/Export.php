@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Saas\Resource1\ByResourceType\ByResourceId;
 
-final class Export extends \Dmorenof\SdkRuntime\DTO
+final class Export extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'resourceId',

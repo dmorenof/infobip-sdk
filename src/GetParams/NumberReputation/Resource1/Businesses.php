@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\NumberReputation\Resource1;
 
-final class Businesses extends \Dmorenof\SdkRuntime\DTO
+final class Businesses extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

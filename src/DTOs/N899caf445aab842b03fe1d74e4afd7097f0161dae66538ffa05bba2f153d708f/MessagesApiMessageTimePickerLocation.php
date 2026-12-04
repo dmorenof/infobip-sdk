@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Location of the event.
  */
-final class MessagesApiMessageTimePickerLocation extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiMessageTimePickerLocation extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'latitude',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82
  *
  * The editPermissions object to indicate editing permissions for the number.
  */
-final class EditPermissions extends \Dmorenof\SdkRuntime\DTO
+final class EditPermissions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates whether the  the permissions allow for editing number configuration.

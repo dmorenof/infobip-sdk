@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PostParams\Resource2fa\Resource2;
 
-final class Pin extends \Dmorenof\SdkRuntime\DTO
+final class Pin extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

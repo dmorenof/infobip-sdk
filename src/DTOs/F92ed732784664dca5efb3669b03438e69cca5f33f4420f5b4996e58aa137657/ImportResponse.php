@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\F92ed732784664dca5efb3669b03438e69cca5f33f4420f5b4996e
  * ImportResponse
  * Example: {"resourceId":"12345"}
  */
-final class ImportResponse extends \Dmorenof\SdkRuntime\DTO
+final class ImportResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'resourceId',

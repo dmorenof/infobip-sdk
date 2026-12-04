@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da5
 /**
  * DocumentIdentifier
  */
-final class DocumentIdentifier extends \Dmorenof\SdkRuntime\DTO
+final class DocumentIdentifier extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID of the document.

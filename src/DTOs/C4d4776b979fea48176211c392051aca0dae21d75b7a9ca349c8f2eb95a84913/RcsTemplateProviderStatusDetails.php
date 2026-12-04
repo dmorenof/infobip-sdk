@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2
  *
  * List of template providers in the country and their template registration status.
  */
-final class RcsTemplateProviderStatusDetails extends \Dmorenof\SdkRuntime\DTO
+final class RcsTemplateProviderStatusDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'providerName',

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
 /**
  * TimeOfDay
  */
-final class TimeOfDay extends \Dmorenof\SdkRuntime\DTO
+final class TimeOfDay extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'hour' => [

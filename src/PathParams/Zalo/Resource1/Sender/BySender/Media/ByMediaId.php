@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Zalo\Resource1\Sender\BySender\Media;
 
-final class ByMediaId extends \Dmorenof\SdkRuntime\DTO
+final class ByMediaId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'mediaId',

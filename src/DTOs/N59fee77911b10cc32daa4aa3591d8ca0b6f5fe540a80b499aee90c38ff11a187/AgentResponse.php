@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90
  * AgentResponse
  * Example: {"id":"97457D13B1FC79AF3C1A1096AE7E77AB","displayName":"Angus Young","status":"ACTIVE","availability":"BUSY","role":"SUPERVISOR","enabled":true,"createdAt":"2019-05-10T09:53:58.463+0000","updatedAt":"2019-05-10T09:53:58.463+0000"}
  */
-final class AgentResponse extends \Dmorenof\SdkRuntime\DTO
+final class AgentResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'displayName',

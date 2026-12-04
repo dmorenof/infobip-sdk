@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\NumberActivationState\Resource1;
 
-final class NetworkReports extends \Dmorenof\SdkRuntime\DTO
+final class NetworkReports extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

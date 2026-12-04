@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N94dad8b938c4159f751dc1ff0b70e7beab7409955ce0b31399dbe
 /**
  * DtmfSendRequest
  */
-final class DtmfSendRequest extends \Dmorenof\SdkRuntime\DTO
+final class DtmfSendRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'dtmf',

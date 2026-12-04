@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a714
 /**
  * RcsMessageRequestOptions
  */
-final class RcsMessageRequestOptions extends \Dmorenof\SdkRuntime\DTO
+final class RcsMessageRequestOptions extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\RcsMessageOrderingOptions $messageOrdering;
     public \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\RequestSchedulingSettings $schedule;

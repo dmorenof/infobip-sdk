@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Email\Resource1;
 
-final class Suppressions extends \Dmorenof\SdkRuntime\DTO
+final class Suppressions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'domainName',

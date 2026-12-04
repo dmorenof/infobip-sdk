@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0
  *
  * Dedicated IPs assigned to the IP pool.
  */
-final class IpResponse extends \Dmorenof\SdkRuntime\DTO
+final class IpResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

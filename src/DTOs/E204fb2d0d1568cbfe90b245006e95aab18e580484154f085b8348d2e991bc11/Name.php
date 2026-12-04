@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348
  *
  * Contains information about the name and last of a contact.
  */
-final class Name extends \Dmorenof\SdkRuntime\DTO
+final class Name extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'firstName',

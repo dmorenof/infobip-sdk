@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2
  *
  * List of phones, emails and other information how a person can be contacted.
  */
-final class ContactInformationV3 extends \Dmorenof\SdkRuntime\DTO
+final class ContactInformationV3 extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'identifier',

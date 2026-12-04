@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Capture action performs speech recognition of a specified duration. The recognized text can be used in other actions of the scenario. Speech capture will start after the beep tone.
  */
-final class Capture extends \Dmorenof\SdkRuntime\DTO
+final class Capture extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'capture',

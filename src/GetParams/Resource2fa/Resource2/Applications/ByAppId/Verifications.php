@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Resource2fa\Resource2\Applications\ByAppId;
 
-final class Verifications extends \Dmorenof\SdkRuntime\DTO
+final class Verifications extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'msisdn',

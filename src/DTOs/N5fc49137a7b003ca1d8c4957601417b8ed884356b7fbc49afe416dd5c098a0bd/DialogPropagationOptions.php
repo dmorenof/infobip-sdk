@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416
 /**
  * DialogPropagationOptions
  */
-final class DialogPropagationOptions extends \Dmorenof\SdkRuntime\DTO
+final class DialogPropagationOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Flag indicating if the parent call should be terminated when the child call ends.

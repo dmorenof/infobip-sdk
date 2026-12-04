@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58
  *
  * Inbound message reference, if matched by the Infobip platform.
  */
-final class InboundMessageReference extends \Dmorenof\SdkRuntime\DTO
+final class InboundMessageReference extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the message that triggered the event if matched by the Infobip platform. For example, MO message ID.

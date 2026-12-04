@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\NumberRegistration\Resource1\Brands\ByBrandId;
 
-final class Vets extends \Dmorenof\SdkRuntime\DTO
+final class Vets extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

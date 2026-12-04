@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
  *
  * Colors settings. If not specified, the default colors will be used.
  */
-final class Colors extends \Dmorenof\SdkRuntime\DTO
+final class Colors extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Background color in the hexadecimal format.

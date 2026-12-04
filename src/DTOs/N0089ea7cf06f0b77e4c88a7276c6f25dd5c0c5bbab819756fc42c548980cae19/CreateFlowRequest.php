@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c
 /**
  * CreateFlowRequest
  */
-final class CreateFlowRequest extends \Dmorenof\SdkRuntime\DTO
+final class CreateFlowRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'categories',

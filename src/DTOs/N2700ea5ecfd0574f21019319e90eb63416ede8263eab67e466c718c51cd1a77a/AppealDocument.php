@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * A document attached to a brand identity appeal.
  */
-final class AppealDocument extends \Dmorenof\SdkRuntime\DTO
+final class AppealDocument extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'documentId',

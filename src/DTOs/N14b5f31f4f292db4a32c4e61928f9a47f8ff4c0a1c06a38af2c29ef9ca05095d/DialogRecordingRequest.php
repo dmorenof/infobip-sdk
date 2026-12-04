@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N14b5f31f4f292db4a32c4e61928f9a47f8ff4c0a1c06a38af2c29
 /**
  * DialogRecordingRequest
  */
-final class DialogRecordingRequest extends \Dmorenof\SdkRuntime\DTO
+final class DialogRecordingRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'recordingType',

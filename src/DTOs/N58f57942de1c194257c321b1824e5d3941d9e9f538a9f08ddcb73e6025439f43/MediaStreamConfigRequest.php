@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N58f57942de1c194257c321b1824e5d3941d9e9f538a9f08ddcb73
 /**
  * MediaStreamConfigRequest
  */
-class MediaStreamConfigRequest extends \Dmorenof\SdkRuntime\DTO
+class MediaStreamConfigRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

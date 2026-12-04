@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e1
 /**
  * CredentialsResponse
  */
-final class CredentialsResponse extends \Dmorenof\SdkRuntime\DTO
+final class CredentialsResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The first part of the generate Authorization header.

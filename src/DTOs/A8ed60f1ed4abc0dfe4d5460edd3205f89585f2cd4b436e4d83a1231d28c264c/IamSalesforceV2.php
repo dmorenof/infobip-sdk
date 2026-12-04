@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\A8ed60f1ed4abc0dfe4d5460edd3205f89585f2cd4b436e4d83a12
 /**
  * IamSalesforceV2
  */
-final class IamSalesforceV2 extends \Dmorenof\SdkRuntime\DTO
+final class IamSalesforceV2 extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Salesforce contact id.

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1
  *
  * The content object to build a message that will be sent.
  */
-final class FileContent extends \Dmorenof\SdkRuntime\DTO
+final class FileContent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'filename',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Vocalize\Resource2\Campaigns\ByCampaignId;
 
-final class Leaderboard extends \Dmorenof\SdkRuntime\DTO
+final class Leaderboard extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

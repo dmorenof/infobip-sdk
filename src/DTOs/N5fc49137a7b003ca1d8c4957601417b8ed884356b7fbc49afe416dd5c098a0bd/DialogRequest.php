@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416
 /**
  * DialogRequest
  */
-final class DialogRequest extends \Dmorenof\SdkRuntime\DTO
+final class DialogRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'parentCallId',

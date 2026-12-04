@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31
  * QueueApiModel
  * Example: {"name":"Spanish Support","isAutoAssignmentEnabled":false}
  */
-final class QueueApiModel extends \Dmorenof\SdkRuntime\DTO
+final class QueueApiModel extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'enabledAgentsCount' => [

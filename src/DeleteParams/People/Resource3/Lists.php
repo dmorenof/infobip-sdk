@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DeleteParams\People\Resource3;
 
-final class Lists extends \Dmorenof\SdkRuntime\DTO
+final class Lists extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'identifier',

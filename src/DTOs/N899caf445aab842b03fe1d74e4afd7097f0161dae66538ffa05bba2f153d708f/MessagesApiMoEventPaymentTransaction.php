@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * (WhatsApp specific) Transaction of the payment.
  */
-final class MessagesApiMoEventPaymentTransaction extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiMoEventPaymentTransaction extends \SDKGenerator\Runtime\DTO
 {
     /**
      * (WhatsApp specific) Unique identifier of the transaction.

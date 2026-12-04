@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Rcs\Resource1\Senders\BySender\Templates;
 
-final class ByTemplateName extends \Dmorenof\SdkRuntime\DTO
+final class ByTemplateName extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'sender',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Messenger\Resource1\Pages\ByPageId\Subscriptions;
 
-final class ByNotificationMessagesToken extends \Dmorenof\SdkRuntime\DTO
+final class ByNotificationMessagesToken extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'notificationMessagesToken',

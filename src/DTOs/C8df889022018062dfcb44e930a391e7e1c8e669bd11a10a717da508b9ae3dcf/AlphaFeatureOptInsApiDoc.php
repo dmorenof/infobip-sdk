@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da5
  *
  * Opt-in flags for optional features.
  */
-final class AlphaFeatureOptInsApiDoc extends \Dmorenof\SdkRuntime\DTO
+final class AlphaFeatureOptInsApiDoc extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Opt-in to automatic document prefilling. Many countries require registration documents in country-specific formats. When enabled, Infobip automatically prefills these documents using the information provided in the resource request, reducing the need for manual document completion.

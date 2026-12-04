@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PostParams\People\Resource2\CustomAttributes\ByName;
 
-final class Append extends \Dmorenof\SdkRuntime\DTO
+final class Append extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

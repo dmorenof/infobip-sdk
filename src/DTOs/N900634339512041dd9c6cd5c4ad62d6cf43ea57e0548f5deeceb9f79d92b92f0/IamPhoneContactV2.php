@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9
  *
  * A list of person's phone numbers. Max 100 numbers per person.
  */
-final class IamPhoneContactV2 extends \Dmorenof\SdkRuntime\DTO
+final class IamPhoneContactV2 extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Person's phone number. Must be in [international format](https://en.wikipedia.org/wiki/E.164) and cannot exceed 50 characters. One person can have up to 100 phone numbers.

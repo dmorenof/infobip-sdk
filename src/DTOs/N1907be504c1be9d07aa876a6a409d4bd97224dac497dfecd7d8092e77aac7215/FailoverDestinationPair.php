@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1907be504c1be9d07aa876a6a409d4bd97224dac497dfecd7d809
  *
  * The SMS failover destination matching.
  */
-final class FailoverDestinationPair extends \Dmorenof\SdkRuntime\DTO
+final class FailoverDestinationPair extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'failover',

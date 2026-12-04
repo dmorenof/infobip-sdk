@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * Campaign builder result data. The structure varies based on the campaign type.
  */
-class CampaignBuilderResultData extends \Dmorenof\SdkRuntime\DTO
+class CampaignBuilderResultData extends \SDKGenerator\Runtime\DTO
 {
     public const string DISCRIMINATOR_BASE = self::class;
     public const string DISCRIMINATOR_PROPERTY = 'campaignType';
@@ -43,7 +43,7 @@ class CampaignBuilderResultData extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'campaignType' => is_string($value) ? $this->campaignType = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignType::from($value) : parent::assignMember($name, $value),
-            'optInMethods' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->optInMethods = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResultData\InMethodsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResultOptIn::class)) : parent::assignMember($name, $value),
+            'optInMethods' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->optInMethods = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResultData\InMethodsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResultOptIn::class)) : parent::assignMember($name, $value),
             'privacyPolicySample' => is_string($value) ? $this->privacyPolicySample = $value : parent::assignMember($name, $value),
             'termsConditionsSample' => is_string($value) ? $this->termsConditionsSample = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

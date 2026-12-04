@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe13680
  *
  * Coupon for free form content with long description (18 character limit).
  */
-final class LongDescriptionCoupon extends \Dmorenof\SdkRuntime\DTO
+final class LongDescriptionCoupon extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'description',

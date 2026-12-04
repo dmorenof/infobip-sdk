@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
  *
  * Call link messaging settings.
  */
-final class Messages extends \Dmorenof\SdkRuntime\DTO
+final class Messages extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Message shown when a call link is expired.

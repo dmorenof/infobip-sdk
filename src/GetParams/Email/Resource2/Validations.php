@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Email\Resource2;
 
-final class Validations extends \Dmorenof\SdkRuntime\DTO
+final class Validations extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

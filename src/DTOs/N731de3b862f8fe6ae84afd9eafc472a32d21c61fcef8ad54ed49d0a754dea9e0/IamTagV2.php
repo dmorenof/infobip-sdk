@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N731de3b862f8fe6ae84afd9eafc472a32d21c61fcef8ad54ed49d
 /**
  * IamTagV2
  */
-final class IamTagV2 extends \Dmorenof\SdkRuntime\DTO
+final class IamTagV2 extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

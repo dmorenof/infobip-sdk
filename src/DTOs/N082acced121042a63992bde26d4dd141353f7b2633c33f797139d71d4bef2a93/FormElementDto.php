@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d
  *
  * List of form fields
  */
-final class FormElementDto extends \Dmorenof\SdkRuntime\DTO
+final class FormElementDto extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'component',
@@ -38,7 +38,7 @@ final class FormElementDto extends \Dmorenof\SdkRuntime\DTO
             'isHidden' => is_bool($value) ? $this->isHidden = $value : parent::assignMember($name, $value),
             'isRequired' => is_bool($value) ? $this->isRequired = $value : parent::assignMember($name, $value),
             'label' => is_string($value) ? $this->label = $value : parent::assignMember($name, $value),
-            'options' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->options = new \InfobipSDK\Collections\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\FormElementDto\OptionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\FormElementOptionDto::class)) : parent::assignMember($name, $value),
+            'options' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->options = new \InfobipSDK\Collections\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\FormElementDto\OptionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\FormElementOptionDto::class)) : parent::assignMember($name, $value),
             'personField' => is_string($value) ? $this->personField = $value : parent::assignMember($name, $value),
             'placeholder' => is_string($value) ? $this->placeholder = $value : parent::assignMember($name, $value),
             'textContent' => is_string($value) ? $this->textContent = $value : parent::assignMember($name, $value),

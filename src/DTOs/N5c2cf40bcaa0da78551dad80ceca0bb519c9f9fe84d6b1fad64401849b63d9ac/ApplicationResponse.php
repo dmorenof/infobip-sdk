@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N5c2cf40bcaa0da78551dad80ceca0bb519c9f9fe84d6b1fad6440
 /**
  * ApplicationResponse
  */
-final class ApplicationResponse extends \Dmorenof\SdkRuntime\DTO
+final class ApplicationResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'apns',

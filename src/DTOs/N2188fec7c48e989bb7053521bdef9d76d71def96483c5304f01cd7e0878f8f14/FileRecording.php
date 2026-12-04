@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
  *
  * List of call recordings.
  */
-final class FileRecording extends \Dmorenof\SdkRuntime\DTO
+final class FileRecording extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Id of the call.

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b9
  *
  * An object containing specific information about an error.
  */
-final class ErrorDetailsResponse extends \Dmorenof\SdkRuntime\DTO
+final class ErrorDetailsResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'code',
@@ -59,7 +59,7 @@ final class ErrorDetailsResponse extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'code' => is_int($value) ? $this->code = $value : parent::assignMember($name, $value),
-            'details' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->details = new \InfobipSDK\Collections\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\ErrorDetailsResponse\DetailsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\ErrorDetailsItemResponse::class)) : parent::assignMember($name, $value),
+            'details' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->details = new \InfobipSDK\Collections\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\ErrorDetailsResponse\DetailsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\ErrorDetailsItemResponse::class)) : parent::assignMember($name, $value),
             'index' => is_int($value) ? $this->index = $value : parent::assignMember($name, $value),
             'message' => is_string($value) ? $this->message = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

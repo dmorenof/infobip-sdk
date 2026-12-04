@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Provisioning\Resource1\Associations;
 
-final class Single extends \Dmorenof\SdkRuntime\DTO
+final class Single extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'applicationId',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b00
  *
  * Context object to define WhatsApp-specific metadata about a message.
  */
-final class MessageContext extends \Dmorenof\SdkRuntime\DTO
+final class MessageContext extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'replyToMessageId',

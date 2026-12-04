@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c15
  *
  * Infobip SBC (Session Border Controller) hosts.
  */
-final class SbcHosts extends \Dmorenof\SdkRuntime\DTO
+final class SbcHosts extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Collections\StringCollection $backup;
     public \InfobipSDK\Collections\StringCollection $primary;

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab3
  *
  * A list of time-bound restrictions for the given action.
  */
-final class CallingPermissionActionLimit extends \Dmorenof\SdkRuntime\DTO
+final class CallingPermissionActionLimit extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'currentUsage',

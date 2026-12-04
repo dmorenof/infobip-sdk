@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N6665694460cb56ab854a173ada36805c85c7ec55584901d2f0622
  *
  * Call play request.
  */
-final class PublicPlayRequest extends \Dmorenof\SdkRuntime\DTO
+final class PublicPlayRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'content',

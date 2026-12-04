@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Cd5e571e477c0b81ca50ad592cf9f67cc32feded2012ec26d7fae0
 /**
  * SmsMoReportResponse
  */
-final class SmsMoReportResponse extends \Dmorenof\SdkRuntime\DTO
+final class SmsMoReportResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'messageCount' => [
@@ -48,7 +48,7 @@ final class SmsMoReportResponse extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'messageCount' => is_int($value) ? $this->messageCount = $value : parent::assignMember($name, $value),
             'pendingMessageCount' => is_int($value) ? $this->pendingMessageCount = $value : parent::assignMember($name, $value),
-            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \InfobipSDK\Collections\Cd5e571e477c0b81ca50ad592cf9f67cc32feded2012ec26d7fae09c0c2d5108\SmsMoReportResponse\ResultsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\SmsMoReport::class)) : parent::assignMember($name, $value),
+            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \InfobipSDK\Collections\Cd5e571e477c0b81ca50ad592cf9f67cc32feded2012ec26d7fae09c0c2d5108\SmsMoReportResponse\ResultsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\SmsMoReport::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

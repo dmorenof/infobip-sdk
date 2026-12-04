@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Ff7f7515e81995b140ab1c879b88d9d297a14922c035a187e237cd
 /**
  * Payload
  */
-final class Payload extends \Dmorenof\SdkRuntime\DTO
+final class Payload extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',

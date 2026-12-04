@@ -9,6 +9,6 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Other details of the message.
  */
-final class MessageResponseDetails extends \Dmorenof\SdkRuntime\DTO
+final class MessageResponseDetails extends \SDKGenerator\Runtime\DTO
 {
 }

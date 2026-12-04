@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N66067ae938b1b756af79ad29184e7a22de98929ca991ca01a0c74
 /**
  * FreeMessagesResponse
  */
-final class FreeMessagesResponse extends \Dmorenof\SdkRuntime\DTO
+final class FreeMessagesResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'remainingCount' => [

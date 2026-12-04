@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Ccaas\Voice\Resource2\Transfer;
 
-final class Queues extends \Dmorenof\SdkRuntime\DTO
+final class Queues extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

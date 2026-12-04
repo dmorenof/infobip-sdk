@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Responses\People\Resource2\Persons\Get;
 
-final class Resource2PersonsResponse extends \Dmorenof\SdkRuntime\DTO
+final class Resource2PersonsResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array READ_ONLY_FIELDS = [
         'computedAttributes',

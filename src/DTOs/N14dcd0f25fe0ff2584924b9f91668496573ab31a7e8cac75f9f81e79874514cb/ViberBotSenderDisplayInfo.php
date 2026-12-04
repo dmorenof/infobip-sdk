@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81
  *
  * Information about the sender
  */
-final class ViberBotSenderDisplayInfo extends \Dmorenof\SdkRuntime\DTO
+final class ViberBotSenderDisplayInfo extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'name' => [

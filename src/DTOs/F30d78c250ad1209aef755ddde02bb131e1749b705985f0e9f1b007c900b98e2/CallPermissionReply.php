@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b00
  *
  * Structure that contains the details of the user response for the call permissions request message.
  */
-final class CallPermissionReply extends \Dmorenof\SdkRuntime\DTO
+final class CallPermissionReply extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'response',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PutParams\Email\Resource1;
 
-final class Bulks extends \Dmorenof\SdkRuntime\DTO
+final class Bulks extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'bulkId',

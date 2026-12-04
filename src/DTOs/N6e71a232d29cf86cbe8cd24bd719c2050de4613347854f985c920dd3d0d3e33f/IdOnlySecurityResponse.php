@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920
  *
  * Security configuration.
  */
-final class IdOnlySecurityResponse extends \Dmorenof\SdkRuntime\DTO
+final class IdOnlySecurityResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique authorization ID.

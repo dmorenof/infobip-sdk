@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\MessagesApi\Resource1;
 
-final class Inbound extends \Dmorenof\SdkRuntime\DTO
+final class Inbound extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'channel',

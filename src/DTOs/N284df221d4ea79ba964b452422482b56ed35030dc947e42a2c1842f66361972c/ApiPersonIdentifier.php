@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c184
  *
  * Identifies a person. The `type` field selects which identifier field is required.
  */
-class ApiPersonIdentifier extends \Dmorenof\SdkRuntime\DTO
+class ApiPersonIdentifier extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

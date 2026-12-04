@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b9
 /**
  * EventDefinitionCreateResource
  */
-final class EventDefinitionCreateResource extends \Dmorenof\SdkRuntime\DTO
+final class EventDefinitionCreateResource extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'definitionId' => [
@@ -63,7 +63,7 @@ final class EventDefinitionCreateResource extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'definitionId' => $value === null || is_string($value) ? $this->definitionId = $value : parent::assignMember($name, $value),
             'description' => $value === null || is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
-            'fields' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->fields = $value === null ? null : new \InfobipSDK\Collections\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventDefinitionCreateResource\FieldsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventFieldResource::class)) : parent::assignMember($name, $value),
+            'fields' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->fields = $value === null ? null : new \InfobipSDK\Collections\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventDefinitionCreateResource\FieldsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventFieldResource::class)) : parent::assignMember($name, $value),
             'templateId' => $value === null || is_string($value) ? $this->templateId = $value : parent::assignMember($name, $value),
             'title' => $value === null || is_string($value) ? $this->title = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

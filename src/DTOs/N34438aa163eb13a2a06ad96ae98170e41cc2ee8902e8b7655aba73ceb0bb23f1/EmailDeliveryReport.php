@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba7
  *
  * Collection of email delivery reports, one per every message.
  */
-final class EmailDeliveryReport extends \Dmorenof\SdkRuntime\DTO
+final class EmailDeliveryReport extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'attemptCount' => [

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed944274
  *
  * A price object showing currency and a price per each message.
  */
-final class MoPrice extends \Dmorenof\SdkRuntime\DTO
+final class MoPrice extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The currency in which the price is expressed.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Whatsapp\Resource1\BySender\Contacts\ByUserIdentifier;
 
-final class Identity extends \Dmorenof\SdkRuntime\DTO
+final class Identity extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'sender',

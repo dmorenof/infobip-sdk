@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896
 /**
  * CamaraSimSwapRetrieveDateRequestDto
  */
-final class CamaraSimSwapRetrieveDateRequestDto extends \Dmorenof\SdkRuntime\DTO
+final class CamaraSimSwapRetrieveDateRequestDto extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'phoneNumber',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba7
  *
  * Detailed domain information.
  */
-final class DomainResponse extends \Dmorenof\SdkRuntime\DTO
+final class DomainResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Activation status of the domain.
@@ -58,7 +58,7 @@ final class DomainResponse extends \Dmorenof\SdkRuntime\DTO
             'blocklistConfigurationLevel' => is_string($value) ? $this->blocklistConfigurationLevel = \InfobipSDK\Enums\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\BlocklistConfigurationLevel::from($value) : parent::assignMember($name, $value),
             'brandedDomainName' => is_string($value) ? $this->brandedDomainName = $value : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
-            'dnsRecords' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->dnsRecords = new \InfobipSDK\Collections\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\DomainResponse\DnsRecordsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\DnsRecordResponse::class)) : parent::assignMember($name, $value),
+            'dnsRecords' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->dnsRecords = new \InfobipSDK\Collections\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\DomainResponse\DnsRecordsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\DnsRecordResponse::class)) : parent::assignMember($name, $value),
             'domainId' => is_int($value) ? $this->domainId = $value : parent::assignMember($name, $value),
             'domainName' => is_string($value) ? $this->domainName = $value : parent::assignMember($name, $value),
             'tracking' => $value instanceof \stdClass ? $this->tracking = new \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\TrackingResponse($value) : parent::assignMember($name, $value),

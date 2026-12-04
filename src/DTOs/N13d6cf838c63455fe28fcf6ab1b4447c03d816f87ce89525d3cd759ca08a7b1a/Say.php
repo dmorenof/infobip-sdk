@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  *
  * Say action converts provided text into an audio file which is played during the call based on the provided parameters. Message text can be up to 1400 characters long.
  */
-final class Say extends \Dmorenof\SdkRuntime\DTO
+final class Say extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'say',

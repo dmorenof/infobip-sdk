@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa
  *
  * Template footer.
  */
-final class AuthenticationFooterApiData extends \Dmorenof\SdkRuntime\DTO
+final class AuthenticationFooterApiData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'codeExpirationMinutes' => [

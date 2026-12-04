@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e1
 /**
  * CredentialsBody
  */
-final class CredentialsBody extends \Dmorenof\SdkRuntime\DTO
+final class CredentialsBody extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'apiId',

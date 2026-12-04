@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba7
  *
  * IP options per message.
  */
-final class EmailIps extends \Dmorenof\SdkRuntime\DTO
+final class EmailIps extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID of the IP pool that will be used to send the email.

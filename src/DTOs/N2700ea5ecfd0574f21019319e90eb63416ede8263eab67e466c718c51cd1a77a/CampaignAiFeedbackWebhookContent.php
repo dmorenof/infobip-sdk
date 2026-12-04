@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * Event content.
  */
-final class CampaignAiFeedbackWebhookContent extends \Dmorenof\SdkRuntime\DTO
+final class CampaignAiFeedbackWebhookContent extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique identifier of the AI review request, matching the requestUuid returned when the campaign was submitted for AI review.

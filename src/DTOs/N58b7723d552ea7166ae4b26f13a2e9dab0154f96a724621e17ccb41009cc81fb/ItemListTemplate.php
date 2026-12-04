@@ -70,7 +70,7 @@ final class ItemListTemplate extends \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f1
             'coupon' => $value instanceof \stdClass ? $this->coupon = new \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\WideAndVideoTemplateCoupon($value) : parent::assignMember($name, $value),
             'header' => is_string($value) ? $this->header = $value : parent::assignMember($name, $value),
             'wide' => $value instanceof \stdClass ? $this->wide = new \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\MainItemListElement($value) : parent::assignMember($name, $value),
-            'wideList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->wideList = new \InfobipSDK\Collections\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\ItemListTemplate\WideListCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\SubItemListElement::class)) : parent::assignMember($name, $value),
+            'wideList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->wideList = new \InfobipSDK\Collections\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\ItemListTemplate\WideListCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\SubItemListElement::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

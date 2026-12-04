@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N6423f137d264daaaab4ca521d6dfeb19cab29b6b25c3d2da0c1c3
 /**
  * SipTrunkUpdateRequest
  */
-class SipTrunkUpdateRequest extends \Dmorenof\SdkRuntime\DTO
+class SipTrunkUpdateRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

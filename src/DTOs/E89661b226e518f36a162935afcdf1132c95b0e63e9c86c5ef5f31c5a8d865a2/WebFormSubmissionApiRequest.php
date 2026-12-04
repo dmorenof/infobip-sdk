@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31
  * WebFormSubmissionApiRequest
  * Example: {"from":"from.testmail&#64;email.test","subject":"Test Subject","cc":["cc1&#64;email.test","cc2&#64;email.test"],"content":"Example text file.","attachmentIds":["dd68c1ec-1997-4e90-add6-b36dfd2b80a3"]}
  */
-final class WebFormSubmissionApiRequest extends \Dmorenof\SdkRuntime\DTO
+final class WebFormSubmissionApiRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'content',

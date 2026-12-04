@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c15
 /**
  * Transcription
  */
-final class Transcription extends \Dmorenof\SdkRuntime\DTO
+final class Transcription extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'language',

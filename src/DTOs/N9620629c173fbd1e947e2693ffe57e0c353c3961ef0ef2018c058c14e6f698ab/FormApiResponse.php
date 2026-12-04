@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058
 /**
  * FormApiResponse
  */
-final class FormApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class FormApiResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $createdAt;
     /**
@@ -36,7 +36,7 @@ final class FormApiResponse extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
-            'fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->fields = new \InfobipSDK\Collections\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\FormApiResponse\FieldsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\FormFieldApiResponse::class)) : parent::assignMember($name, $value),
+            'fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->fields = new \InfobipSDK\Collections\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\FormApiResponse\FieldsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\FormFieldApiResponse::class)) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'isDefault' => is_bool($value) ? $this->isDefault = $value : parent::assignMember($name, $value),
             'isEnabled' => is_bool($value) ? $this->isEnabled = $value : parent::assignMember($name, $value),

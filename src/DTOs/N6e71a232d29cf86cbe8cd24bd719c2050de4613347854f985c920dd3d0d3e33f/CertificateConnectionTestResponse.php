@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920
 /**
  * CertificateConnectionTestResponse
  */
-final class CertificateConnectionTestResponse extends \Dmorenof\SdkRuntime\DTO
+final class CertificateConnectionTestResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Existing certificate identifier.

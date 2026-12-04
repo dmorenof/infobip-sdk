@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e
  *
  * Rating items for each rate level. Must contain exactly 3 or 5 items depending on chosen option (one for each rate level).
  */
-final class RatingItem extends \Dmorenof\SdkRuntime\DTO
+final class RatingItem extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'description',

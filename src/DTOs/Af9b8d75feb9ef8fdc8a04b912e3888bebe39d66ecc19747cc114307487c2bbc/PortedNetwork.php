@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Af9b8d75feb9ef8fdc8a04b912e3888bebe39d66ecc19747cc1143
  *
  * Information about phone number ported network.
  */
-final class PortedNetwork extends \Dmorenof\SdkRuntime\DTO
+final class PortedNetwork extends \SDKGenerator\Runtime\DTO
 {
     public string $countryName;
     public string $countryPrefix;

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058
  *
  * A list of fields with values.
  */
-final class DispositionBasicInfoFieldApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class DispositionBasicInfoFieldApiResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Disposition id.

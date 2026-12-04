@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\D787c8758e54290e2bc82a005b86f9050517ec4ab2e17f0a4cc094
  *
  * Conversion events collection.
  */
-final class ConversionEventModel extends \Dmorenof\SdkRuntime\DTO
+final class ConversionEventModel extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ctwaClickId',

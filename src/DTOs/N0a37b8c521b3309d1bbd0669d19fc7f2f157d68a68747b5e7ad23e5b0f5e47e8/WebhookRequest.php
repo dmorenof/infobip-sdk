@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\N0a37b8c521b3309d1bbd0669d19fc7f2f157d68a68747b5e7ad23
  * WebhookRequest
  * Example: {"sender":"2235ca45-afdd-47c9-a326-cf66e9872dda","destination":"2324435353424","content":{"body":{"type":"TEXT","text":"Text of example message"}},"callbackData":"Example callback data"}
  */
-final class WebhookRequest extends \Dmorenof\SdkRuntime\DTO
+final class WebhookRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'destination',

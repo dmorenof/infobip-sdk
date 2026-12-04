@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc95
  *
  * Tags assigned to the article.
  */
-final class TagSimpleResponse extends \Dmorenof\SdkRuntime\DTO
+final class TagSimpleResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

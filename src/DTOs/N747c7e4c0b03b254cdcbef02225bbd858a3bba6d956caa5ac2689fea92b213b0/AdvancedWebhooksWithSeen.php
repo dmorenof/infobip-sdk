@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N747c7e4c0b03b254cdcbef02225bbd858a3bba6d956caa5ac2689
  *
  * Provides options for configuring message webhooks.
  */
-final class AdvancedWebhooksWithSeen extends \Dmorenof\SdkRuntime\DTO
+final class AdvancedWebhooksWithSeen extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'callbackData' => [

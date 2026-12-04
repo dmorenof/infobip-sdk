@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N87fdb606ad2c440ed89e04f515deb90150ccd79b7e43f8b50549f
 /**
  * CallsConfigurationCreateRequest
  */
-final class CallsConfigurationCreateRequest extends \Dmorenof\SdkRuntime\DTO
+final class CallsConfigurationCreateRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'id' => [

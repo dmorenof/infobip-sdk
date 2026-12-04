@@ -7,6 +7,6 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
 /**
  * Array of actions to execute while detection is in progress. A maximum of two actions of specific types (`Play`, `Say`, `Collect`) can be defined.
  */
-final class OnDetectingDTO extends \Dmorenof\SdkRuntime\DTO
+final class OnDetectingDTO extends \SDKGenerator\Runtime\DTO
 {
 }

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daa
 /**
  * PushApiInstance
  */
-final class PushApiInstance extends \Dmorenof\SdkRuntime\DTO
+final class PushApiInstance extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'applicationId',

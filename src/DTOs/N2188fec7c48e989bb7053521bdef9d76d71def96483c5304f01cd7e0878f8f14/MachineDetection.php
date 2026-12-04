@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
  *
  * Machine detection settings for phone calls.
  */
-final class MachineDetection extends \Dmorenof\SdkRuntime\DTO
+final class MachineDetection extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'detectionTime' => [

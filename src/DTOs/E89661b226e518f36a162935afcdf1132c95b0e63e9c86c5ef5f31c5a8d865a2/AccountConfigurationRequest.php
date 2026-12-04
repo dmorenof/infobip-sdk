@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31
  * AccountConfigurationRequest
  * Example: {"webhookUrl":"https://www.url.com/assets/receive/url"}
  */
-final class AccountConfigurationRequest extends \Dmorenof\SdkRuntime\DTO
+final class AccountConfigurationRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'webhookUrl' => [

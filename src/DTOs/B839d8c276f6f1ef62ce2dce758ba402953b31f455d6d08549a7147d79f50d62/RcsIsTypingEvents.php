@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a714
 /**
  * RcsIsTypingEvents
  */
-final class RcsIsTypingEvents extends \Dmorenof\SdkRuntime\DTO
+final class RcsIsTypingEvents extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'eventCount',
@@ -56,7 +56,7 @@ final class RcsIsTypingEvents extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'eventCount' => is_int($value) ? $this->eventCount = $value : parent::assignMember($name, $value),
             'pendingEventCount' => is_int($value) ? $this->pendingEventCount = $value : parent::assignMember($name, $value),
-            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \InfobipSDK\Collections\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\RcsIsTypingEvents\ResultsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\RcsIsTypingEvent::class)) : parent::assignMember($name, $value),
+            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \InfobipSDK\Collections\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\RcsIsTypingEvents\ResultsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\RcsIsTypingEvent::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
  *
  * List of participants of the call.
  */
-final class ConferenceParticipant extends \Dmorenof\SdkRuntime\DTO
+final class ConferenceParticipant extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'state',

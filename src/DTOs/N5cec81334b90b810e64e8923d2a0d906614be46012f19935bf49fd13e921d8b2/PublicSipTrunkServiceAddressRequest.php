@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N5cec81334b90b810e64e8923d2a0d906614be46012f19935bf49f
  *
  * SIP trunk service address request.
  */
-final class PublicSipTrunkServiceAddressRequest extends \Dmorenof\SdkRuntime\DTO
+final class PublicSipTrunkServiceAddressRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'city',

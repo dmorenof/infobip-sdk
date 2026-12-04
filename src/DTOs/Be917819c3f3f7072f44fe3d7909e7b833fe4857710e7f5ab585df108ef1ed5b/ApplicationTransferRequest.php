@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Be917819c3f3f7072f44fe3d7909e7b833fe4857710e7f5ab585df
 /**
  * ApplicationTransferRequest
  */
-final class ApplicationTransferRequest extends \Dmorenof\SdkRuntime\DTO
+final class ApplicationTransferRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'destinationCallsConfigurationId',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Callrouting\Resource1;
 
-final class Recordings extends \Dmorenof\SdkRuntime\DTO
+final class Recordings extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

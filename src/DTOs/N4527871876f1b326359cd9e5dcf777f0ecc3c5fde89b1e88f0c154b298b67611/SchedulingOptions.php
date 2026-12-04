@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c15
  *
  * Scheduling object that allows setting up detailed time windows within which calls can be established. Note that calling time window is set in UTC timezone.
  */
-final class SchedulingOptions extends \Dmorenof\SdkRuntime\DTO
+final class SchedulingOptions extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TimeWindow $callingTimeWindow;
     /**

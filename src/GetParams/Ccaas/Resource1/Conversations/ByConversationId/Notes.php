@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Ccaas\Resource1\Conversations\ByConversationId;
 
-final class Notes extends \Dmorenof\SdkRuntime\DTO
+final class Notes extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

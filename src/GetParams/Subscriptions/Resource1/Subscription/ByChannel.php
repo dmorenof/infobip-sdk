@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Subscriptions\Resource1\Subscription;
 
-final class ByChannel extends \Dmorenof\SdkRuntime\DTO
+final class ByChannel extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
  *
  * Enumerate images shown on a call link page. Once an image is uploaded (by using the image upload API) a unique ID returned in that response can be used to add a background image or a logo image.
  */
-final class Images extends \Dmorenof\SdkRuntime\DTO
+final class Images extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of an image shown as a background on a call link page.

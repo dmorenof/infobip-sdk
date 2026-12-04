@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896
  *
  * National Identity Number check request object.
  */
-final class NinCheckRequestDto extends \Dmorenof\SdkRuntime\DTO
+final class NinCheckRequestDto extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'consentGranted',

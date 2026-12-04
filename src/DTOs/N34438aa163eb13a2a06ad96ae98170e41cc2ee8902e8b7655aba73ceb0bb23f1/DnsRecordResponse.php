@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba7
  *
  * Records for the domain.
  */
-final class DnsRecordResponse extends \Dmorenof\SdkRuntime\DTO
+final class DnsRecordResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Expected value to be set for the given record.

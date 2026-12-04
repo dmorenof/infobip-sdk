@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Aa47d40354ee197e21ffad52d2c543bd4f729e250360a844e476aa
 /**
  * ResendPinRequest
  */
-final class ResendPinRequest extends \Dmorenof\SdkRuntime\DTO
+final class ResendPinRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array WRITE_ONLY_FIELDS = [
         'placeholders',

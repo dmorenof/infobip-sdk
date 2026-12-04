@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N747c7e4c0b03b254cdcbef02225bbd858a3bba6d956caa5ac2689
  *
  * Collection of mobile originated messages.
  */
-final class InboundMessageFacebookInboundContent extends \Dmorenof\SdkRuntime\DTO
+final class InboundMessageFacebookInboundContent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'integrationType',

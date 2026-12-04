@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N30350ea3b42c85fe379e7561e2b43510ecd150d18a85f55710d4f
 /**
  * WhatsAppSenderRegistrationResponse
  */
-final class WhatsAppSenderRegistrationResponse extends \Dmorenof\SdkRuntime\DTO
+final class WhatsAppSenderRegistrationResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

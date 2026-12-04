@@ -34,7 +34,7 @@ final class LiveChatInboundBundleContent extends \InfobipSDK\DTOs\N245a74e48cd7c
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'outboundMessages' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->outboundMessages = new \InfobipSDK\Collections\N245a74e48cd7ce0a3e2f108689f6fc8d5a08a4d75c5aeb1883fc983443d62958\LiveChatInboundBundleContent\OutboundMessagesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\N245a74e48cd7ce0a3e2f108689f6fc8d5a08a4d75c5aeb1883fc983443d62958\LiveChatOutboundTimestampedContent::class)) : parent::assignMember($name, $value),
+            'outboundMessages' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->outboundMessages = new \InfobipSDK\Collections\N245a74e48cd7ce0a3e2f108689f6fc8d5a08a4d75c5aeb1883fc983443d62958\LiveChatInboundBundleContent\OutboundMessagesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N245a74e48cd7ce0a3e2f108689f6fc8d5a08a4d75c5aeb1883fc983443d62958\LiveChatOutboundTimestampedContent::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

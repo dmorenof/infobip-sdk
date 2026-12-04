@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  *
  * Collection of reports, one per every message.
  */
-final class MessagesApiSeenResult extends \Dmorenof\SdkRuntime\DTO
+final class MessagesApiSeenResult extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'bulkId',

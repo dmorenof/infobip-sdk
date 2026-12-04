@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b00
  *
  * Required when flowAction is set to 'NAVIGATE. Should be omitted otherwise.
  */
-final class InteractiveFlowActionPayload extends \Dmorenof\SdkRuntime\DTO
+final class InteractiveFlowActionPayload extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'screen',

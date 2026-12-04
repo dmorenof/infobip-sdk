@@ -46,7 +46,7 @@ final class TemplateMultiProductButtonContent extends \InfobipSDK\DTOs\F30d78c25
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'sections' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->sections = new \InfobipSDK\Collections\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\TemplateMultiProductButtonContent\SectionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\MultiProductSectionContent::class)) : parent::assignMember($name, $value),
+            'sections' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->sections = new \InfobipSDK\Collections\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\TemplateMultiProductButtonContent\SectionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\MultiProductSectionContent::class)) : parent::assignMember($name, $value),
             'thumbnailProductRetailerId' => is_string($value) ? $this->thumbnailProductRetailerId = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

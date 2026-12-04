@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469
  *
  * Configuration for the background display while the agent is on a call. <a href="https://www.infobip.com/docs/conversations/calls#background-options-for-video-calls-agent-guide" target="_blank">More info</a>.
  */
-final class BackgroundBlurSettingsApiModel extends \Dmorenof\SdkRuntime\DTO
+final class BackgroundBlurSettingsApiModel extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'mode',

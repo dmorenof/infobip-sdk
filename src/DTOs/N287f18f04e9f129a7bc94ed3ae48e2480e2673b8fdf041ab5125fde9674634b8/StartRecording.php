@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * StartRecording action starts recording the call.
  */
-final class StartRecording extends \Dmorenof\SdkRuntime\DTO
+final class StartRecording extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'action',

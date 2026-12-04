@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed944274
  *
  * An array of message objects of a single message or multiple messages sent under one bulk ID.
  */
-final class SMSResponseDetails extends \Dmorenof\SdkRuntime\DTO
+final class SMSResponseDetails extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'smsCount' => [

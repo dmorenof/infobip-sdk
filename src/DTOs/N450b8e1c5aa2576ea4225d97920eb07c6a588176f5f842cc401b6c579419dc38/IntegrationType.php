@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N450b8e1c5aa2576ea4225d97920eb07c6a588176f5f842cc401b6
 /**
  * IntegrationType
  */
-final class IntegrationType extends \Dmorenof\SdkRuntime\DTO
+final class IntegrationType extends \SDKGenerator\Runtime\DTO
 {
     protected const array WRITE_ONLY_FIELDS = [
         'integrationType',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341
  *
  * Position of the location.
  */
-final class Position extends \Dmorenof\SdkRuntime\DTO
+final class Position extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'latitude',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PutParams\Ccca\Resource1\AgentConfigs\ByAgentId;
 
-final class WrapUp extends \Dmorenof\SdkRuntime\DTO
+final class WrapUp extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba7
 /**
  * TrackingEventRequest
  */
-final class TrackingEventRequest extends \Dmorenof\SdkRuntime\DTO
+final class TrackingEventRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Boolean value corresponding to whether clicks for a message needs to be tracked or not.

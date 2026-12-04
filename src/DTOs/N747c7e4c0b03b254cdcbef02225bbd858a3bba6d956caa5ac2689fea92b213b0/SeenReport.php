@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N747c7e4c0b03b254cdcbef02225bbd858a3bba6d956caa5ac2689
  *
  * Collection of reports, one per every message.
  */
-final class SeenReport extends \Dmorenof\SdkRuntime\DTO
+final class SeenReport extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Application id that the message is linked to.

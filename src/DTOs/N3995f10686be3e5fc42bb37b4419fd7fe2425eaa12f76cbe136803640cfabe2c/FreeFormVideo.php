@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe13680
  *
  * Free form video content.
  */
-final class FreeFormVideo extends \Dmorenof\SdkRuntime\DTO
+final class FreeFormVideo extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'videoUrl',

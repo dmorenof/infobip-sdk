@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b00
  *
  * Contains information about contact's name.
  */
-final class InboundName extends \Dmorenof\SdkRuntime\DTO
+final class InboundName extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Contact's first name.

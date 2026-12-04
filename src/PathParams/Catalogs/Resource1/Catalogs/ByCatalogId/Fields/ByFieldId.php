@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Catalogs\Resource1\Catalogs\ByCatalogId\Fields;
 
-final class ByFieldId extends \Dmorenof\SdkRuntime\DTO
+final class ByFieldId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'catalogId',

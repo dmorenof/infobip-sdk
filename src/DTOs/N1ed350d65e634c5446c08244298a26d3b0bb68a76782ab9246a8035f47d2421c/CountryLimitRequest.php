@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a80
  *
  * A country code and its daily message count limit.
  */
-final class CountryLimitRequest extends \Dmorenof\SdkRuntime\DTO
+final class CountryLimitRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'countryCode',

@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469
  * TransferToExternalConfigApiModel
  * Example: {"tagName":"external_number","transferToAnyNumberEnabled":true,"createdAt":"2022-11-18T09:23:44.033Z","updatedAt":"2023-01-24T21:44:31.630Z"}
  */
-final class TransferToExternalConfigApiModel extends \Dmorenof\SdkRuntime\DTO
+final class TransferToExternalConfigApiModel extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'tagName' => [

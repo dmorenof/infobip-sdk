@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * Sets specific delivery windows outside of which calls won't be forwarded to the destination. If defined, call forwarding is allowed only if any time window in array is satisfied.
  */
-final class AllowedTimeWindow extends \Dmorenof\SdkRuntime\DTO
+final class AllowedTimeWindow extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Days for which to apply the `from` and `to` properties. If not set, defaults to all days.

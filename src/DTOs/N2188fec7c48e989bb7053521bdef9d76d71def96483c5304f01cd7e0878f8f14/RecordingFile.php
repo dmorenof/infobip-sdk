@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
  *
  * Recording files.
  */
-final class RecordingFile extends \Dmorenof\SdkRuntime\DTO
+final class RecordingFile extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Date and time in the UTC timezone when the recording file was created. Has the following format: `yyyy-MM-dd'T'HH:mm:ss.SSS+ZZZZ`.

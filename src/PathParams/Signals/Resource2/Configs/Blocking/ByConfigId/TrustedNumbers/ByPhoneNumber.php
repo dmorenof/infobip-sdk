@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Signals\Resource2\Configs\Blocking\ByConfigId\TrustedNumbers;
 
-final class ByPhoneNumber extends \Dmorenof\SdkRuntime\DTO
+final class ByPhoneNumber extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'configId',

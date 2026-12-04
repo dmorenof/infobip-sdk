@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270
  *
  * Context of the source interaction.
  */
-final class MemoryInteractionContext extends \Dmorenof\SdkRuntime\DTO
+final class MemoryInteractionContext extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'interactionId',

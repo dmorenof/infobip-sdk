@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Fccfa6f52b47dd30d36e2c1fad9bb5d494251b453352b21aeb7a40
  *
  * List of API reports
  */
-final class ApiReport extends \Dmorenof\SdkRuntime\DTO
+final class ApiReport extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'messageCount' => [

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b
 /**
  * UpdateAccountRequest
  */
-final class UpdateAccountRequest extends \Dmorenof\SdkRuntime\DTO
+final class UpdateAccountRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Enable or disable the account

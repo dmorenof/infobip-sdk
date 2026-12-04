@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469
  * HoldConfigWithQueuesApiModel
  * Example: {"id":"63a99eb0b8863d4d26678000","name":"Hold Config Name","onHoldMusic":{"enabled":true,"useDefault":false,"fileAudioSource":{"fileDescriptor":"eea6b505-6e67-420a-b1a2-2307fafb1124"}},"announcementMessage":{"audioSourceType":"TTS","ttsAudioSource":{"text":"Hello this a text to speech message","language":"English","voice":{"name":"Test","gender":"FEMALE"},"speechRate":1,"fileDescriptor":"eea6b505-6e67-420a-b1a2-2307fafb1125"},"fileAudioSource":{"fileDescriptor":"eea6b505-6e67-420a-b1a2-2307fafb116"},"duration":{"unit":["SECONDS","MINUTES","HOURS"],"value":2}},"default":false,"enabled":true,"queueIds":["FD80A6AA8E0DB8A5165276570943D8CF","A4BBE5D92667EEAB69860D457E877A59"],"createdAt":"2022-12-10T13:45:00.777+0000","updatedAt":"2022-12-10T13:45:00.777+0000"}
  */
-final class HoldConfigWithQueuesApiModel extends \Dmorenof\SdkRuntime\DTO
+final class HoldConfigWithQueuesApiModel extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

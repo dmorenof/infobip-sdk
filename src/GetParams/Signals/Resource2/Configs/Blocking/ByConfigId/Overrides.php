@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Signals\Resource2\Configs\Blocking\ByConfigId;
 
-final class Overrides extends \Dmorenof\SdkRuntime\DTO
+final class Overrides extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a714
  *
  * Message validity period. Once expired, the message won't be sent. Validity period longer than 48h is not supported. If exceeded, it will be automatically set to 48h. Validity period shorter than 10 seconds is not supported. If set lower, it will be automatically set to 10 seconds.
  */
-final class RcsValidityPeriod extends \Dmorenof\SdkRuntime\DTO
+final class RcsValidityPeriod extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

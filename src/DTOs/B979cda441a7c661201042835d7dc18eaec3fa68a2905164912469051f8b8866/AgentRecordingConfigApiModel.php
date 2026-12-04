@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469
  * AgentRecordingConfigApiModel
  * Example: {"agentId":"05261D01CC88F5A8C0C7C3A1EF74E430","inbound":true,"outbound":true,"mediaType":"AUDIO_AND_VIDEO","useDefault":true,"enabled":false,"enabledChangedAt":1622024333000}
  */
-final class AgentRecordingConfigApiModel extends \Dmorenof\SdkRuntime\DTO
+final class AgentRecordingConfigApiModel extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'agentId',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N49f1996e051117ce119ddfc3e07857856b24a0d3f7351242fd9c4
  *
  * Voice preferences for text-to-speech.
  */
-final class VoicePreferences extends \Dmorenof\SdkRuntime\DTO
+final class VoicePreferences extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Voice name in which text would be synthesized. More info about available languages and voices can be found [here](https://www.infobip.com/docs/voice-and-video/reference#available-voices-by-language). Use value from Name column in the table.

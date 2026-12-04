@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348
 /**
  * BaselineBoxComponent
  */
-final class BaselineBoxComponent extends \Dmorenof\SdkRuntime\DTO
+final class BaselineBoxComponent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'contents',

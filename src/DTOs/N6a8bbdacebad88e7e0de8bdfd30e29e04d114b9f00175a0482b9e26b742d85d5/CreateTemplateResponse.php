@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e
  *
  * Response from Zalo API after creating a ZBS template.
  */
-final class CreateTemplateResponse extends \Dmorenof\SdkRuntime\DTO
+final class CreateTemplateResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'templateType',

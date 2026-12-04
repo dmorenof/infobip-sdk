@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328
 /**
  * BiometricReference
  */
-final class BiometricReference extends \Dmorenof\SdkRuntime\DTO
+final class BiometricReference extends \SDKGenerator\Runtime\DTO
 {
     /**
      * 36-character unique identifier of a biometric vector associated with the end user. Used, if Infobip needs to store the vector in enrolment phase and return reference in result.

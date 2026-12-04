@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487
 /**
  * QueryAggregateDataRequest
  */
-final class QueryAggregateDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class QueryAggregateDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'callbackUrl',

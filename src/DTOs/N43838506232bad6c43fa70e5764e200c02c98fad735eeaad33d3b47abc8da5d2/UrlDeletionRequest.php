@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N43838506232bad6c43fa70e5764e200c02c98fad735eeaad33d3b
 /**
  * UrlDeletionRequest
  */
-final class UrlDeletionRequest extends \Dmorenof\SdkRuntime\DTO
+final class UrlDeletionRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'url',

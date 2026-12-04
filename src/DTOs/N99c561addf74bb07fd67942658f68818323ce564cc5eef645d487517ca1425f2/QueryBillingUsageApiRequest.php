@@ -11,7 +11,7 @@ namespace InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487
  * Contains filter criteria, aggregation dimensions, and query options for the billing usage report.
  *
  */
-final class QueryBillingUsageApiRequest extends \Dmorenof\SdkRuntime\DTO
+final class QueryBillingUsageApiRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'filterBy',

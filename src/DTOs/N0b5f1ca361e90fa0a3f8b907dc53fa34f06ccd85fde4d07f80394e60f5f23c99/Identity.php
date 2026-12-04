@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N0b5f1ca361e90fa0a3f8b907dc53fa34f06ccd85fde4d07f80394
  *
  * Information about the identity of the end user.
  */
-final class Identity extends \Dmorenof\SdkRuntime\DTO
+final class Identity extends \SDKGenerator\Runtime\DTO
 {
     protected const array WRITE_ONLY_FIELDS = [
         'acknowledged',

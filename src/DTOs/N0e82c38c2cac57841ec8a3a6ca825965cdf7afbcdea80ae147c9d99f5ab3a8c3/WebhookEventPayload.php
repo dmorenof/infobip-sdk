@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N0e82c38c2cac57841ec8a3a6ca825965cdf7afbcdea80ae147c9d
 /**
  * WebhookEventPayload
  */
-final class WebhookEventPayload extends \Dmorenof\SdkRuntime\DTO
+final class WebhookEventPayload extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\CallDetails $callDetails;
     /**

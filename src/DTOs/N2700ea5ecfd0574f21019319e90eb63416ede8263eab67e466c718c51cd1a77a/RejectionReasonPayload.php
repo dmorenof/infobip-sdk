@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c71
  *
  * The rejection reasons details. This field is present only when new campaign registration status is 'REJECTED'.
  */
-final class RejectionReasonPayload extends \Dmorenof\SdkRuntime\DTO
+final class RejectionReasonPayload extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Rejection reason.

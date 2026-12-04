@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N40143f8c1273929a779db5eeca48aaeec6583ec5c7f80b29e546f
 /**
  * SearchResult
  */
-final class SearchResult extends \Dmorenof\SdkRuntime\DTO
+final class SearchResult extends \SDKGenerator\Runtime\DTO
 {
     /**
      * User's action.

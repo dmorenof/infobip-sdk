@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N6ac22f6f3346b6db1d4c8464d58b1329c30df516bb4206699a93f
  *
  * Error response object.
  */
-final class ErrorResponse extends \Dmorenof\SdkRuntime\DTO
+final class ErrorResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Details of the error, if the request fails.

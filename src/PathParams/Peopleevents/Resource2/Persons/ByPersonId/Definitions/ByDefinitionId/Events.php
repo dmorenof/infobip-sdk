@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Peopleevents\Resource2\Persons\ByPersonId\Definitions\ByDefinitionId;
 
-final class Events extends \Dmorenof\SdkRuntime\DTO
+final class Events extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'definitionId',

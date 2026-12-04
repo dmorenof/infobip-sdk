@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\D2eeca5070e19d116b5e48cb8dbc21132490d09f32a707af8c3632
  *
  * List of available products.
  */
-final class AvailableProduct extends \Dmorenof\SdkRuntime\DTO
+final class AvailableProduct extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Product identifier.

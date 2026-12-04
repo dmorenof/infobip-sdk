@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31
  * NoteApiResponse
  * Example: {"agentId":"1367466e-7e5d-40d7-a78a-ace2780ed3dd","content":"Sample Note content"}
  */
-final class NoteApiResponse extends \Dmorenof\SdkRuntime\DTO
+final class NoteApiResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Id of the author agent.

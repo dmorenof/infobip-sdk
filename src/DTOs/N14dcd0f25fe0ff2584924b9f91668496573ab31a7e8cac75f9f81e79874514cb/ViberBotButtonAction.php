@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81
 /**
  * ViberBotButtonAction
  */
-final class ViberBotButtonAction extends \Dmorenof\SdkRuntime\DTO
+final class ViberBotButtonAction extends \SDKGenerator\Runtime\DTO
 {
     public string $actionBody;
     public \InfobipSDK\Enums\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotActionType $actionType;

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\Api;
  *
  * List of violations that caused the error.
  */
-final class ErrorViolation extends \Dmorenof\SdkRuntime\DTO
+final class ErrorViolation extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Request property that caused the error.

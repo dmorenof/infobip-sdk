@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487
  *
  * Time period for billing data in UTC. sentSince is inclusive and sentUntil is exclusive.
  */
-final class DateInterval extends \Dmorenof\SdkRuntime\DTO
+final class DateInterval extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'sentSince',

@@ -10,7 +10,7 @@ namespace InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c15
  * Call endpoint. Represents the callee for a call.
  * Example: {"phoneNumber":"41792030000","type":"PHONE"}
  */
-class BulkEndpoint extends \Dmorenof\SdkRuntime\DTO
+class BulkEndpoint extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\BulkEndpointType $type;
 

@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a714
 /**
  * RcsInboundFileContent
  */
-final class RcsInboundFileContent extends \Dmorenof\SdkRuntime\DTO
+final class RcsInboundFileContent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'contentType',

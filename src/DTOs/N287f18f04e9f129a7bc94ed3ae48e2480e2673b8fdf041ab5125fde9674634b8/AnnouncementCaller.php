@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
  *
  * Announcement to be played to a caller before they dial in to the callee.
  */
-final class AnnouncementCaller extends \Dmorenof\SdkRuntime\DTO
+final class AnnouncementCaller extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of an audio file to be played to a caller. Required if `fileUrl` is not provided.

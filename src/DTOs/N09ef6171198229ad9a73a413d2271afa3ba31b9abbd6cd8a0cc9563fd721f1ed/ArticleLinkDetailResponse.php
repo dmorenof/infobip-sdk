@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc95
  *
  * List of Articles Or Attachments linked to the article.
  */
-final class ArticleLinkDetailResponse extends \Dmorenof\SdkRuntime\DTO
+final class ArticleLinkDetailResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

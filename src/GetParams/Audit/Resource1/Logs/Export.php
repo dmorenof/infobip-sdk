@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Audit\Resource1\Logs;
 
-final class Export extends \Dmorenof\SdkRuntime\DTO
+final class Export extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

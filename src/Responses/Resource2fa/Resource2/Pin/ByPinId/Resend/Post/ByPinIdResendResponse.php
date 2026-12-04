@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Responses\Resource2fa\Resource2\Pin\ByPinId\Resend\Post;
 
-final class ByPinIdResendResponse extends \Dmorenof\SdkRuntime\DTO
+final class ByPinIdResendResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Call status, e.g. `PENDING_ACCEPTED`.

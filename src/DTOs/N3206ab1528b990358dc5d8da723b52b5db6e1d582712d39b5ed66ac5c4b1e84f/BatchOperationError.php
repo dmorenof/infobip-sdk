@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N3206ab1528b990358dc5d8da723b52b5db6e1d582712d39b5ed66
 /**
  * BatchOperationError
  */
-final class BatchOperationError extends \Dmorenof\SdkRuntime\DTO
+final class BatchOperationError extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Error message

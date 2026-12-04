@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82
  *
  * List of other configured actions on this keyword. Ignored in POST/PUT calls.
  */
-class MoNonForwardAction extends \Dmorenof\SdkRuntime\DTO
+class MoNonForwardAction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226
  *
  * A list of item field values. Maximum <code>1000</code> values.
  */
-final class CreateCatalogValueDto extends \Dmorenof\SdkRuntime\DTO
+final class CreateCatalogValueDto extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'value',

@@ -8,7 +8,7 @@ namespace InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469
  * AgentConfigWrapUpApiModel
  * Example: {"wrapUpSeconds":30}
  */
-final class AgentConfigWrapUpApiModel extends \Dmorenof\SdkRuntime\DTO
+final class AgentConfigWrapUpApiModel extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'wrapUpSeconds' => [

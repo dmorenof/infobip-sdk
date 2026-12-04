@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\B19dbfd240ca6293d80ae57437ec266d186a81682210bc56a1b7636c4c62d0e7\CommonPushContact;
 
-/** @extends \Dmorenof\SdkRuntime\Map<\InfobipSDK\DTOs\B19dbfd240ca6293d80ae57437ec266d186a81682210bc56a1b7636c4c62d0e7\CommonPushContact\DataValueDTO> */
-final class AdditionalDataMap extends \Dmorenof\SdkRuntime\Map
+/** @extends \SDKGenerator\Runtime\Map<\InfobipSDK\DTOs\B19dbfd240ca6293d80ae57437ec266d186a81682210bc56a1b7636c4c62d0e7\CommonPushContact\DataValueDTO> */
+final class AdditionalDataMap extends \SDKGenerator\Runtime\Map
 {
     protected const string VALUE_TYPE = '\\InfobipSDK\\DTOs\\B19dbfd240ca6293d80ae57437ec266d186a81682210bc56a1b7636c4c62d0e7\\CommonPushContact\\DataValueDTO';
     protected const bool VALUE_NULLABLE = false;

@@ -10,7 +10,7 @@ namespace InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c15
  * Information about a call diversion/forwarding hop, containing the original destination and the reason for forwarding.
  * Example: "forwardedFrom=[ForwardingInfo(number=41793026727, reason=unconditional)]"
  */
-final class ForwardingInfo extends \Dmorenof\SdkRuntime\DTO
+final class ForwardingInfo extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The phone number from which the call was forwarded.

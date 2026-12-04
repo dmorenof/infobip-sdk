@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\GetParams\Whatsapp\Resource1\Senders;
 
-final class Quality extends \Dmorenof\SdkRuntime\DTO
+final class Quality extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'senders',

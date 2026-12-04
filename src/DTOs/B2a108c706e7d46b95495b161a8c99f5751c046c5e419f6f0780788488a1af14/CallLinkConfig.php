@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f078078
  *
  * Call link configuration.
  */
-final class CallLinkConfig extends \Dmorenof\SdkRuntime\DTO
+final class CallLinkConfig extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\CallOptions $callOptions;
     /**

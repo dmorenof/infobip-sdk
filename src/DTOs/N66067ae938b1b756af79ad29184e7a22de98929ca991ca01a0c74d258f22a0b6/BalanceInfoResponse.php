@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\N66067ae938b1b756af79ad29184e7a22de98929ca991ca01a0c74
 /**
  * BalanceInfoResponse
  */
-final class BalanceInfoResponse extends \Dmorenof\SdkRuntime\DTO
+final class BalanceInfoResponse extends \SDKGenerator\Runtime\DTO
 {
     public float $allowedMinus;
     public float $balance;

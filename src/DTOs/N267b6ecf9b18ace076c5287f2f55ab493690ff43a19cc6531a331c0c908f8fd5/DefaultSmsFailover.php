@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331
  *
  * Failover SMS message to be sent if the original message could not be delivered.
  */
-final class DefaultSmsFailover extends \Dmorenof\SdkRuntime\DTO
+final class DefaultSmsFailover extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'text',

@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N08fdb52de63aac13de3ed81c2cf06532bc7e9a861dae97f83fafd
  *
  * Outbound call request.
  */
-final class CallRequest extends \Dmorenof\SdkRuntime\DTO
+final class CallRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'callsConfigurationId',

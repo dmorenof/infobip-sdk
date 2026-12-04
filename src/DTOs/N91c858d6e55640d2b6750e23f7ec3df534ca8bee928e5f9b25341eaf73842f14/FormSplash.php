@@ -9,7 +9,7 @@ namespace InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341
  *
  * Shown at the start of the form.
  */
-final class FormSplash extends \Dmorenof\SdkRuntime\DTO
+final class FormSplash extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'buttonTitle' => [

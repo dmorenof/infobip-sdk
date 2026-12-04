@@ -7,7 +7,7 @@ namespace InfobipSDK\DTOs\D1778b306237beb41d9922fd3fd38c085ddcf463c618d1f8ceed14
 /**
  * whatsappSystemReportsSystemEventResponse
  */
-final class SystemEventResponse extends \Dmorenof\SdkRuntime\DTO
+final class SystemEventResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Content of the event.
